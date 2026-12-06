@@ -4,21 +4,14 @@ title: Viêm phổi mắc phải cộng đồng ở người lớn
 
 # Viêm phổi mắc phải cộng đồng ở người lớn
 
-<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Hô hấp – Truyền nhiễm</span>
-
-**Nguồn:** Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn, **QĐ 2147/QĐ-BYT ngày 15/07/2026**, thay thế QĐ 4815/QĐ-BYT (2020). Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-2147-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-phoi-mac-phai-cong-dong-440770-d1.html){ .md-button .md-button--primary target=_blank }
-
 !!! tomtat "Tóm tắt 30 giây"
     - **CURB-65** (mỗi tiêu chí 1 điểm): lú lẫn; urê > 7 mmol/L; nhịp thở ≥ 30; HATT < 90 và/hoặc HATTr ≤ 60 mmHg; tuổi ≥ 65.
     - **0–1 điểm:** ngoại trú · **2:** nội trú ngắn hoặc ngoại trú có giám sát · **≥ 3:** nội trú, **4–5** cân nhắc ICU.
     - **ICU (ATS):** ≥ 1 tiêu chuẩn chính (thở máy; sốc cần vận mạch) hoặc ≥ 3 tiêu chuẩn phụ.
     - **Procalcitonin:** đo trong 24 giờ đầu, ngày 3, ngày 5–7; cân nhắc ngưng/xuống thang khi < 0,25 hoặc giảm 80% so với ban đầu, kèm đáp ứng lâm sàng.
     - **Kháng sinh kinh nghiệm: chưa nhập** (xem dưới).
-
-!!! warning "Phần chưa đọc được"
-    Phác đồ kháng sinh kinh nghiệm theo nhóm, thời gian điều trị, chuyển đường uống, corticoid và tiêu chuẩn xuất viện nằm ở phần cuối văn bản, công cụ đọc web không lấy được. **Cần PDF gốc** để nhập.
+    - **Tử vong 30 ngày theo CURB-65:** 0–1 điểm 1,5%; 2 điểm 9,2%; 3–5 điểm 22%.
+    - **Nguy cơ MRSA, P. aeruginosa:** từng nhiễm, hoặc nằm viện và dùng kháng sinh tĩnh mạch trong 90 ngày.
 
 ## 1. Chẩn đoán
 
@@ -71,3 +64,14 @@ title: Viêm phổi mắc phải cộng đồng ở người lớn
 ## 4. Kháng sinh, thời gian, corticoid
 
 **Chưa nhập.** Cần PDF gốc QĐ 2147/QĐ-BYT.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Hô hấp – Truyền nhiễm</span>
+
+**Nguồn:** Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn, **QĐ 2147/QĐ-BYT ngày 15/07/2026**, thay thế QĐ 4815/QĐ-BYT (2020). Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-2147-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-phoi-mac-phai-cong-dong-440770-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! warning "Phần chưa đọc được"
+    Phác đồ kháng sinh kinh nghiệm theo nhóm, thời gian điều trị, chuyển đường uống, corticoid và tiêu chuẩn xuất viện nằm ở phần cuối văn bản, công cụ đọc web không lấy được. **Cần PDF gốc** để nhập.

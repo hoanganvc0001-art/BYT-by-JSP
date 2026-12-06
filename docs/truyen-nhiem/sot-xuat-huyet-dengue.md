@@ -4,15 +4,6 @@ title: Sốt xuất huyết Dengue
 
 # Sốt xuất huyết Dengue
 
-<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
-
-**Nguồn:** Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue, ban hành kèm **QĐ 2760/QĐ-BYT ngày 04/07/2023**, thay thế QĐ 3705/QĐ-BYT (2019). Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://soyte.laichau.gov.vn/upload/81345/20230721/2760_QD-BYT_b2ef21fbba.pdf){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về nguồn và số trang"
-    Toàn bộ nội dung đã đối chiếu với **bản PDF có chữ ký** (Số 2760/QĐ-BYT, ký ngày 04/07/2023, 104 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó (tính cả 7 trang quyết định và mục lục ở đầu), không phải số in ở chân trang.
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Phân độ:** SXHD → có dấu hiệu cảnh báo → nặng (sốc, xuất huyết nặng, suy tạng). Phân độ lại liên tục.
     - **Ngoại trú:** paracetamol đơn chất 10–15 mg/kg/lần, cách 4–6 giờ, **≤ 60 mg/kg/24 giờ**. **Không** aspirin, analgin, ibuprofen.
@@ -21,6 +12,8 @@ title: Sốt xuất huyết Dengue
     - **Hct ≤ 35% hoặc giảm > 20%** khi còn sốc → nghĩ xuất huyết, truyền máu.
     - **Gan:** AST/ALT ≥ 400 là dấu hiệu cảnh báo; **≥ 1000 U/L = tổn thương gan nặng/suy gan cấp** → tránh Ringer lactate và paracetamol, cân nhắc NAC (Phụ lục 26).
     - **Tổng dịch sốc** thường 120–150 ml/kg. Thường ngưng dịch 24 giờ sau khi hết sốc.
+    - **Dấu hiệu cảnh báo** (≥ 1): vật vã, lừ đừ; đau bụng nhiều, liên tục; nôn ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ; xuất huyết niêm mạc; gan to > 2 cm; tiểu ít; Hct tăng kèm tiểu cầu giảm nhanh; AST/ALT ≥ 400 U/L; tràn dịch màng phổi, màng bụng <small>(tr. 38–39)</small>.
+    - **Nhóm B có chỉ định truyền:** trẻ em bắt đầu 6–7 ml/kg/giờ; người lớn 6 ml/kg/giờ <small>(tr. 13–15)</small>.
 
 ## 1. Chẩn đoán
 
@@ -323,3 +316,14 @@ title: Sốt xuất huyết Dengue
 ## Chưa nhập
 
 Suy hô hấp cấp (Phụ lục 7), tiêu chuẩn hội chẩn (Phụ lục 13), dinh dưỡng (Phụ lục 19), theo dõi hồi sức (Phụ lục 20), xử trí tuyến cơ sở khi có dịch (Phụ lục 21), chăm sóc điều dưỡng và quy trình kỹ thuật (Phụ lục 22–24), tư vấn bà mẹ (Phụ lục 25). Xem văn bản gốc.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
+
+**Nguồn:** Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue, ban hành kèm **QĐ 2760/QĐ-BYT ngày 04/07/2023**, thay thế QĐ 3705/QĐ-BYT (2019). Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://soyte.laichau.gov.vn/upload/81345/20230721/2760_QD-BYT_b2ef21fbba.pdf){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về nguồn và số trang"
+    Toàn bộ nội dung đã đối chiếu với **bản PDF có chữ ký** (Số 2760/QĐ-BYT, ký ngày 04/07/2023, 104 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó (tính cả 7 trang quyết định và mục lục ở đầu), không phải số in ở chân trang.

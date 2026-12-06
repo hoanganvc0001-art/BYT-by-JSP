@@ -87,3 +87,9 @@
 .pd-card.pd-has{border-left:4px solid #185FA5}
 .pd-card .pd-note{font-size:.7rem;color:#8a5a00;margin-top:.15rem}
 .pd-foot{font-size:.7rem;color:var(--md-default-fg-color--light);margin-top:1.5rem;line-height:1.5}
+.md-typeset .pd-toc > ul > li{margin-top:.35rem !important}
+.md-typeset .pd-toc > ul > li > a{font-weight:600}
+.md-typeset .pd-toc ul ul{margin:.1rem 0 .2rem .9rem !important;columns:1 !important}
+.md-typeset .pd-toc ul ul li{font-size:.74rem}
+.md-typeset .pd-toc li{break-inside:avoid}
+.md-typeset .pd-num{color:#185FA5}

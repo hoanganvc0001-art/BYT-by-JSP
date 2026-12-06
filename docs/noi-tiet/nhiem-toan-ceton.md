@@ -4,24 +4,15 @@ title: Nhiễm toan ceton do đái tháo đường
 
 # Nhiễm toan ceton do đái tháo đường
 
-<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
-
-**Nguồn:** bài "Nhiễm toan ceton - hôn mê nhiễm toan ceton do đái tháo đường" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
-
-!!! warning "Văn bản 2014"
-    Chưa tìm thấy bài BYT riêng mới hơn cho mục này. QĐ 5481/QĐ-BYT (2020) về đái tháo đường típ 2 có thể đề cập biến chứng cấp, **chưa đối chiếu**. Một số khuyến cáo quốc tế đã thay đổi sau 2014; dùng kèm phác đồ bệnh viện.
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Chẩn đoán:** glucose > 13,9 mmol/L, HCO3- < 15 mEq/L, pH động mạch < 7,2, ceton máu/niệu (+). β-hydroxybutyrat máu > 3 mmol/L = nhiễm toan ceton.
     - **Dịch giờ 1:** NaCl 0,9% hoặc Ringer lactat **15–20 ml/kg**. Giờ 2: 15 ml/kg. Giờ 3: 7,5 ml/kg/giờ (trẻ nhỏ 2–2,5).
     - **Insulin thường TM:** 0,1–0,15 UI/kg, rồi **0,1 UI/kg/giờ**. **Không** insulin TM khi **K+ < 3,3 mmol/L**.
     - Glucose ≈ 13,9 mmol/L → thêm glucose 5%, giảm insulin, giữ glucose 11,1–13,9 mmol/L.
     - **Bicarbonat chỉ khi pH < 7,0** (dùng 1,4%, không dùng 8,4%).
+    - **Kali:** K+ > 5,5 không bù; 3,5–5,5 bù **20 mmol/L dịch**; < 3,5 bù **40 mmol/L dịch**; giữ K+ 3,5–5,5 <small>(tr. 193–194)</small>.
+    - **Chuyển insulin dưới da** khi pH > 7,3, HCO3- > 18, ăn được; tiêm dưới da **1–2 giờ trước** khi ngừng truyền TM <small>(tr. 192–195)</small>.
+    - **Theo dõi:** glucose và sinh hiệu mỗi giờ; K+, pH mỗi 1–2 giờ <small>(tr. 190–191)</small>.
 
 ## 1. Chẩn đoán
 
@@ -74,3 +65,17 @@ title: Nhiễm toan ceton do đái tháo đường
 | β-hydroxybutyrat | Mỗi 2 giờ (không có: ceton niệu mỗi 2–4 giờ) |
 | Phosphat, Mg, ure/creatinin | Mỗi 4–6 giờ |
 | Dịch vào ra | Mỗi 1–2 giờ; ổn định: mỗi 4 giờ |
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
+
+**Nguồn:** bài "Nhiễm toan ceton - hôn mê nhiễm toan ceton do đái tháo đường" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
+
+!!! warning "Văn bản 2014"
+    Chưa tìm thấy bài BYT riêng mới hơn cho mục này. QĐ 5481/QĐ-BYT (2020) về đái tháo đường típ 2 có thể đề cập biến chứng cấp, **chưa đối chiếu**. Một số khuyến cáo quốc tế đã thay đổi sau 2014; dùng kèm phác đồ bệnh viện.

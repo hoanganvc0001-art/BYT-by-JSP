@@ -4,21 +4,15 @@ title: Nhiễm khuẩn huyết
 
 # Nhiễm khuẩn huyết
 
-<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
-
-**Nguồn:** bài "Nhiễm khuẩn huyết" trong Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm, **QĐ 5642/QĐ-BYT ngày 31/12/2015**. Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Cấy máu trước kháng sinh:** ít nhất **2 mẫu ở 2 vị trí**, mỗi mẫu **≥ 10 mL**. Cấy âm tính không loại trừ.
     - **Kháng sinh TM phổ rộng ngay trong giờ đầu**, liều cao, phối hợp khi cần; xuống thang theo kháng sinh đồ.
     - **Kinh nghiệm (cộng đồng, miễn dịch bình thường):** piperacillin/tazobactam hoặc cephalosporin thế hệ 3–4 **+** quinolon hoặc aminoglycosid. Nghi tụ cầu: thêm thuốc chống tụ cầu; nghi kỵ khí: thêm metronidazol.
     - **Kiểm soát ổ nhiễm:** dẫn lưu ổ áp xe, rút dụng cụ là đường vào.
     - **Sốc nhiễm khuẩn (theo văn bản):** HATT < 90 mmHg, hoặc giảm > 40 mmHg so với nền, hoặc HA trung bình < 70 mmHg.
+    - **Gợi ý xét nghiệm:** bạch cầu > 12 hoặc < 4 G/L; CRP thường > 150 mg/L; procalcitonin > 1,5 ng/mL <small>(tr. 80–81)</small>.
+    - **Gan mật** (*K. pneumoniae* là chính ở Việt Nam): cephalosporin thế hệ 3–4 hoặc carbapenem khi nguy cơ ESBL <small>(tr. 83)</small>.
+    - **ESBL:** ertapenem 1 g/ngày <small>(tr. 84)</small>.
 
 !!! warning "Văn bản 2015, trước định nghĩa Sepsis-3"
     Bài này ban hành 12/2015, trước định nghĩa Sepsis-3 (2016). Tiêu chuẩn và ngưỡng dưới đây là **theo văn bản 2015**. Chưa tìm thấy bài BYT riêng mới hơn cho nhiễm khuẩn huyết. Phần hồi sức sốc nhiễm khuẩn chi tiết sẽ nhập ở đợt Hồi sức cấp cứu.
@@ -78,3 +72,14 @@ title: Nhiễm khuẩn huyết
 
 - Dẫn lưu ổ áp xe, màng phổi, màng tim, túi mật; lấy sỏi khi tắc mật. **Rút dụng cụ** là đường vào khi có chỉ định.
 - Phòng và điều trị sốc nhiễm khuẩn; oxy, NKQ, thở máy khi cần; cân bằng nước, điện giải, kiềm toan; lọc máu liên tục khi có chỉ định; điều trị đông máu nội mạch rải rác; dinh dưỡng, chống loét.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
+
+**Nguồn:** bài "Nhiễm khuẩn huyết" trong Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm, **QĐ 5642/QĐ-BYT ngày 31/12/2015**. Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.

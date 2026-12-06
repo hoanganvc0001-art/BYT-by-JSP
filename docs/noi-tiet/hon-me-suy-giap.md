@@ -4,24 +4,14 @@ title: Hôn mê suy giáp
 
 # Hôn mê suy giáp
 
-<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
-
-**Nguồn:** bài "Hôn mê do suy chức năng tuyến giáp" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
-
-!!! warning "Văn bản 2014"
-    Chưa tìm thấy bài BYT riêng mới hơn.
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Nghĩ đến** ở người suy giáp (thường nữ > 50 tuổi) có rối loạn ý thức, **hạ thân nhiệt** (gặp 80%), nhịp chậm, Na máu giảm, toan hô hấp. Tử vong khoảng 50%.
     - **Điều trị ngay tại hồi sức**, không chờ đủ xét nghiệm.
     - **Levothyroxin TM 50–100 µg mỗi 6–8 giờ trong 24 giờ**, sau đó 70–100 µg/ngày đến khi uống được.
     - **Hydrocortison hemisuccinat** TM (ngày đầu 100–1200 mg chia 2–4 lần) để phòng suy thượng thận.
     - Ủ ấm **thụ động**; hỗ trợ hô hấp sớm; **không dùng lợi tiểu**; hạ Na: hạn chế nước.
+    - **Xét nghiệm:** TSH tăng, FT4 giảm; **Na có thể < 110 mmol/L**; toan hô hấp <small>(tr. 97)</small>.
+    - **Khởi phát thường gặp:** nhiễm trùng (nhất là hô hấp), nhiễm lạnh, thuốc an thần, ngừng hormon thay thế <small>(tr. 96)</small>.
 
 ## 1. Chẩn đoán
 
@@ -47,3 +37,17 @@ title: Hôn mê suy giáp
 | Khác | Glucose TM; truyền hồng cầu khi thiếu máu rõ; tìm và điều trị nhiễm trùng, thuốc quá liều |
 
 **Tiên lượng xấu <small>(tr. 100)</small>:** tuổi cao, nhịp rất chậm, thân nhiệt ban đầu < 30°C hoặc không tăng khi xử trí, suy tuần hoàn nặng, hỗ trợ hô hấp chậm, lạm dụng T3 hoặc lợi tiểu.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
+
+**Nguồn:** bài "Hôn mê do suy chức năng tuyến giáp" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
+
+!!! warning "Văn bản 2014"
+    Chưa tìm thấy bài BYT riêng mới hơn.

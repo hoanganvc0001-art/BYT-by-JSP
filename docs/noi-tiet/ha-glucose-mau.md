@@ -4,23 +4,14 @@ title: Hạ glucose máu
 
 # Hạ glucose máu
 
-<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
-
-**Nguồn:** bài "Hạ glucose máu" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
-
-!!! warning "Văn bản 2014"
-    Chưa tìm thấy bài BYT riêng mới hơn. Một số cách phân mức hạ glucose máu quốc tế đã thay đổi sau 2014.
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Hạ glucose máu:** < 3,9 mmol/L (70 mg/dL). **Nặng:** < 2,8 mmol/L (50 mg/dL).
     - **Nhẹ, tỉnh:** uống **10–15 g carbohydrat** (đường, nước đường); không dùng sô cô la, kem.
     - **Nặng, mất ý thức:** **glucose 50% 10–25 g** hoặc **glucose 30% 50–100 ml TM**, sau đó truyền **5–10 g/giờ**; và/hoặc **glucagon** TB/dưới da.
     - **Glucagon:** < 5 tuổi 0,25–0,4 mg; 5–10 tuổi 0,5–1 mg; > 10 tuổi 1 mg. **Không tiêm TM.**
+    - **Nặng: không cho uống** (nguy cơ sặc). Glucose TM cải thiện sau 1–5 phút, glucagon sau 10–15 phút <small>(tr. 204)</small>.
+    - Glucagon **chỉ hiệu quả khi gan còn glycogen** <small>(tr. 204–205)</small>.
+    - **Sau cơn:** thêm bữa phụ, tìm nguyên nhân (liều insulin/thuốc kích thích tiết, bữa ăn, luyện tập, rượu) <small>(tr. 204, 206)</small>.
 
 ## 1. Chẩn đoán và mức độ
 
@@ -44,3 +35,17 @@ title: Hạ glucose máu
 | Sau cơn | Tăng bữa phụ (~10% tổng calo); tìm nguyên nhân: liều insulin/thuốc kích thích tiết, bữa ăn, luyện tập, rượu <small>(tr. 204, 206)</small> |
 
 **Hiệu ứng Somogyi <small>(tr. 206)</small>:** tăng glucose phản ứng sau cơn hạ (kháng insulin 12–48 giờ). Phòng hạ glucose về đêm: giảm liều insulin tối hoặc ăn bữa phụ trước ngủ.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
+
+**Nguồn:** bài "Hạ glucose máu" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
+
+!!! warning "Văn bản 2014"
+    Chưa tìm thấy bài BYT riêng mới hơn. Một số cách phân mức hạ glucose máu quốc tế đã thay đổi sau 2014.

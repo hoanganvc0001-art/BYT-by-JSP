@@ -4,21 +4,15 @@ title: Sởi
 
 # Sởi
 
-<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
-
-**Nguồn:** Hướng dẫn chẩn đoán và điều trị bệnh Sởi, **QĐ 1019/QĐ-BYT ngày 26/03/2025**, thay thế QĐ 1327/QĐ-BYT (2014). Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-1019-qd-byt-2025-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-benh-soi-395950-d1.html){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về số trang"
-    Đã đối chiếu với **bản PDF có chữ ký số** của Bộ Y tế (ký 26/03/2025, 21 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Xác định:** ca nghi ngờ/lâm sàng + **IgM (+)** hoặc **PCR (+)**. IgM lấy từ **ngày 3 sau phát ban**; PCR sớm ở giai đoạn viêm long hoặc **72 giờ đầu** phát ban.
     - **Vitamin A uống, 2 liều cách 24 giờ:** < 6 tháng **50.000 IU**; 6–11 tháng **100.000 IU**; ≥ 12 tháng **200.000 IU**.
     - **Không dùng corticoid toàn thân** khi chưa loại trừ sởi.
     - **Cách ly** từ khi nghi ngờ đến ít nhất **4 ngày sau phát ban**.
     - **Dự phòng sau phơi nhiễm:** vắc xin trong **72 giờ**; globulin miễn dịch trong **3–6 ngày** cho nhóm nguy cơ.
+    - **Nguy cơ nặng:** trẻ < 12 tháng, chưa tiêm đủ vắc xin, suy giảm miễn dịch, suy dinh dưỡng nặng <small>(tr. 8)</small>. **Viêm phổi là nguyên nhân tử vong hàng đầu** <small>(tr. 9–11)</small>.
+    - **Viêm phổi:** SpO2 < 94% → oxy gọng → NCPAP → thở máy; kháng sinh ban đầu amoxicillin-clavulanat uống hoặc cefotaxim/ceftriaxon TM <small>(tr. 14)</small>.
+    - **IVIG** 0,25 g/kg/ngày × 3 ngày khi suy hô hấp tiến triển nhanh, viêm não, nhiễm trùng nặng <small>(tr. 15)</small>.
 
 ## 1. Chẩn đoán
 
@@ -93,3 +87,14 @@ title: Sởi
 ## Chưa nhập
 
 Lưu đồ phân loại sàng lọc <small>(Phụ lục 1, tr. 19, dạng hình)</small>, chăm sóc điều dưỡng <small>(Phụ lục 3, tr. 21)</small>. Xem văn bản gốc.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
+
+**Nguồn:** Hướng dẫn chẩn đoán và điều trị bệnh Sởi, **QĐ 1019/QĐ-BYT ngày 26/03/2025**, thay thế QĐ 1327/QĐ-BYT (2014). Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-1019-qd-byt-2025-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-benh-soi-395950-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đã đối chiếu với **bản PDF có chữ ký số** của Bộ Y tế (ký 26/03/2025, 21 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.

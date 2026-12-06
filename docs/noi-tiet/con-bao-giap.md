@@ -4,23 +4,13 @@ title: Cơn bão giáp
 
 # Cơn bão giáp
 
-<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
-
-**Nguồn:** bài "Chẩn đoán và điều trị cơn nhiễm độc giáp cấp" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
-
-!!! warning "Văn bản 2014"
-    Chưa tìm thấy bài BYT riêng mới hơn.
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Nghĩ đến** khi người cường giáp có sốt cao, tim rất nhanh, rối loạn tiêu hóa, kích thích hoặc rối loạn ý thức. **Điều trị ngay, không chờ xét nghiệm.**
     - **Điểm Burch–Wartofsky:** < 25 ít khả năng; 25–44 có khả năng; **≥ 45 nhiều khả năng**.
     - **Thứ tự:** kháng giáp (PTU 150–250 mg mỗi 6 giờ hoặc methimazol 20–30 mg mỗi 12 giờ) → **iod sau 2 giờ** → propranolol → corticoid (hydrocortison 50 mg TM mỗi 6 giờ hoặc dexamethason 2 mg mỗi 6 giờ).
     - Hạ sốt bằng acetaminophen; **không dùng aspirin**.
+    - **Propranolol** 0,5–1 mg TM chậm mỗi 10 phút hoặc 40–80 mg uống mỗi 6 giờ; dịch **4–5 lít/ngày** những ngày đầu <small>(tr. 77–78)</small>.
+    - **Không đáp ứng:** lọc huyết tương. T3 thường về bình thường sau **24–48 giờ** <small>(tr. 79)</small>.
 
 ## 1. Chẩn đoán
 
@@ -62,3 +52,17 @@ title: Cơn bão giáp
 
 !!! warning "Thuốc kháng giáp"
     Mất bạch cầu hạt (methimazol 0,1%, PTU 0,5%): ngừng thuốc bắt buộc, dùng kháng sinh, G-CSF. Ngừng khi bạch cầu trung tính < 1.200/mm³ nếu đe dọa mất bạch cầu hạt <small>(tr. 76)</small>.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Nội tiết</span>
+
+**Nguồn:** bài "Chẩn đoán và điều trị cơn nhiễm độc giáp cấp" trong Hướng dẫn chẩn đoán và điều trị bệnh Nội tiết – Chuyển hóa, **QĐ 3879/QĐ-BYT ngày 30/09/2014**. Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
+
+!!! warning "Văn bản 2014"
+    Chưa tìm thấy bài BYT riêng mới hơn.

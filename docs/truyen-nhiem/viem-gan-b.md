@@ -4,12 +4,6 @@ title: Viêm gan vi rút B
 
 # Viêm gan vi rút B
 
-<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
-
-**Nguồn:** Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B, **QĐ 1740/QĐ-BYT ngày 16/06/2026**, thay thế QĐ 3310/QĐ-BYT (2019). Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-1740-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-gan-vi-rut-b-437918-d1.html){ .md-button .md-button--primary target=_blank }
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Mạn:** HBsAg (+) ≥ 6 tháng (người lớn: HBsAg (+) là đủ).
     - **Điều trị (≥ 12 tuổi), chỉ cần 1:** xơ hóa ≥ F2 (APRI > 0,5 hoặc FibroScan > 7 kPa) hoặc xơ gan; **HBV DNA > 2000 IU/mL + ALT > ULN**; HBV DNA phát hiện được + yếu tố nguy cơ; không làm được HBV DNA mà ALT > ULN kéo dài 6–12 tháng.
@@ -17,9 +11,9 @@ title: Viêm gan vi rút B
     - **Thuốc:** TDF 300 mg, TAF 25 mg, ETV 0,5 mg (1 mg nếu từng dùng lamivudin hoặc xơ gan mất bù), uống 1 lần/ngày.
     - **Có thai:** dùng TDF hoặc TAF; không dùng ETV.
     - **Tầm soát HCC:** siêu âm + chỉ dấu ung thư gan mỗi 12–24 tuần.
-
-!!! note "Phần chưa đọc được"
-    Ngưỡng HBV DNA/HBeAg, tuần thai bắt đầu và thời điểm ngưng thuốc dự phòng lây truyền mẹ con, và bảng chỉnh liều theo chức năng thận (Phụ lục 4) chưa trích được.
+    - **Viêm gan B cấp:** chỉ điều trị khi có ≥ 2 trong: bệnh não gan; bilirubin toàn phần > 3 mg/dL; INR > 1,5.
+    - **Theo dõi khi điều trị:** HBV DNA tuần 12, 24, 48 rồi mỗi 24–48 tuần; creatinin tháng đầu.
+    - **Sau ngưng thuốc:** điều trị lại khi HBV DNA > 10.000 IU/mL.
 
 ## 1. Chẩn đoán
 
@@ -83,3 +77,14 @@ title: Viêm gan vi rút B
 - HBcrAg < 2 log U/mL và HBV DNA dưới ngưỡng.
 
 **Sau ngưng:** theo dõi hằng tháng 6 tháng đầu, sau đó 12 tuần/lần trong 1–2 năm. Tái hoạt khi HBV DNA ≥ 2000 IU/mL; **điều trị lại khi HBV DNA > 10.000 IU/mL**.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
+
+**Nguồn:** Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B, **QĐ 1740/QĐ-BYT ngày 16/06/2026**, thay thế QĐ 3310/QĐ-BYT (2019). Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-1740-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-gan-vi-rut-b-437918-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! note "Phần chưa đọc được"
+    Ngưỡng HBV DNA/HBeAg, tuần thai bắt đầu và thời điểm ngưng thuốc dự phòng lây truyền mẹ con, và bảng chỉnh liều theo chức năng thận (Phụ lục 4) chưa trích được.

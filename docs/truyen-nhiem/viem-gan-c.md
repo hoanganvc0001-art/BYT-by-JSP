@@ -4,12 +4,6 @@ title: Viêm gan vi rút C
 
 # Viêm gan vi rút C
 
-<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
-
-**Nguồn:** Hướng dẫn chẩn đoán và điều trị viêm gan vi rút C, **QĐ 2855/QĐ-BYT ngày 25/09/2024**, thay thế QĐ 2065/QĐ-BYT (2021). Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://hoatieu.vn/phap-luat/quyet-dinh-2855-qd-byt-2024-226477){ .md-button .md-button--primary target=_blank }
-
 !!! tomtat "Tóm tắt 30 giây"
     - **Mạn:** anti-HCV (+) và HCV RNA (+) (hoặc HCVcAg (+)), nhiễm > 6 tháng.
     - **Điều trị mọi người bệnh mạn.** Ưu tiên sớm khi xơ hóa ≥ F2, biểu hiện ngoài gan, đồng nhiễm HIV/HBV, tiêm chích ma túy, phụ nữ định có thai.
@@ -17,6 +11,8 @@ title: Viêm gan vi rút C
     - **Xơ gan mất bù:** SOF/DAC, SOF/VEL hoặc SOF/LED **24 tuần**, hoặc 12 tuần kèm ribavirin.
     - **Khỏi bệnh (SVR12):** HCV RNA âm tính 12 tuần sau kết thúc điều trị.
     - **Chống chỉ định DAA:** trẻ < 3 tuổi, phụ nữ có thai. Rà soát tương tác thuốc (ARV, amiodaron).
+    - **Trẻ 3–17 tuổi:** cùng phác đồ, liều theo cân nặng; trẻ < 3 tuổi trì hoãn đến 3 tuổi.
+    - **Ribavirin:** ngưng khi Hb < 8,5 g/dL; chống chỉ định khi có thai hoặc không tránh thai.
 
 ## 1. Chẩn đoán
 
@@ -51,3 +47,11 @@ title: Viêm gan vi rút C
 
 - **SVR12:** HCV RNA ở tuần 12 sau kết thúc điều trị (không làm được thì trong tuần 12–24).
 - Trẻ < 3 tuổi: trì hoãn điều trị đến 3 tuổi. Trẻ 3–17 tuổi: cùng phác đồ, liều theo cân nặng.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-full">Bản mới nhất (kiểm tra 12/2026)</span> <span class="pd-badge">Truyền nhiễm</span>
+
+**Nguồn:** Hướng dẫn chẩn đoán và điều trị viêm gan vi rút C, **QĐ 2855/QĐ-BYT ngày 25/09/2024**, thay thế QĐ 2065/QĐ-BYT (2021). Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://hoatieu.vn/phap-luat/quyet-dinh-2855-qd-byt-2024-226477){ .md-button .md-button--primary target=_blank }

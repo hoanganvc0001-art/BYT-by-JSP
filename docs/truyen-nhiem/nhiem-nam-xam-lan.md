@@ -4,15 +4,6 @@ title: Nhiễm nấm xâm lấn
 
 # Nhiễm nấm xâm lấn
 
-<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
-
-**Nguồn:** Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn, **QĐ 3429/QĐ-BYT ngày 14/07/2021**. Đối chiếu ngày 06/12/2026.
-
-[Mở văn bản gốc](https://vnras.com/huong-dan-chan-doan-va-dieu-tri-nhiem-nam-xam-lan-theo-bo-y-te-quyet-dinh-so-3429-qd-byt-ngay-14-07-2021/){ .md-button .md-button--primary target=_blank }
-
-!!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (96 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF (số in ở chân trang nhỏ hơn 2). Dấu * trong văn bản đánh dấu thuốc (ví dụ anidulafungin, isavuconazole, amphotericin B liposomal) mà văn bản lưu ý riêng; xem văn bản gốc.
-
 !!! warning "Người nhiễm HIV"
     Nấm Cryptococcus và Talaromyces ở người nhiễm HIV còn được hướng dẫn trong văn bản HIV/AIDS của BYT (có thể mới hơn 2021). **Phần đó chưa đối chiếu**; nên xem thêm văn bản HIV hiện hành.
 
@@ -22,6 +13,10 @@ title: Nhiễm nấm xâm lấn
     - **Cryptococcus (HIV âm, nặng/TKTW):** amphotericin B + flucytosin 100 mg/kg/ngày × 2 tuần → fluconazol 400–800 mg × 8 tuần → duy trì 200 mg/ngày. **Echinocandin không tác dụng.**
     - **Pneumocystis:** TMP 15–20 mg/kg/ngày + SMX 75–100 mg/kg/ngày, chia 4 lần, thường **3 tuần**; thêm prednison khi PaO2 < 70 mmHg.
     - **Talaromyces trung bình–nặng:** amphotericin B lipid 3–5 mg/kg/ngày × 2 tuần → itraconazol 200 mg × 2 lần/ngày × 10 tuần.
+    - **Candida máu:** xuống thang sang fluconazol (thường sau 7 ngày) khi ổn định, chủng nhạy; điều trị **2 tuần sau cấy máu âm tính** và hết triệu chứng.
+    - **Phụ nữ có thai nhiễm Cryptococcus:** an toàn nhất là amphotericin B lipid; flucytosin và fluconazol > 400 mg/ngày có thể gây dị tật.
+
+## Điều trị theo loại nấm
 
 === "Candida"
 
@@ -137,3 +132,14 @@ title: Nhiễm nấm xâm lấn
 ## Chưa nhập
 
 Tiêu chuẩn chẩn đoán (chương 2), dược lý thuốc kháng nấm (chương 3), Coccidioides, Histoplasma, Sporothrix, Blastomyces, liều và cách pha (Phụ lục 1–2), dự phòng phản ứng truyền amphotericin B (Phụ lục 3), tương tác azol (Phụ lục 4). Xem văn bản gốc.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
+
+**Nguồn:** Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn, **QĐ 3429/QĐ-BYT ngày 14/07/2021**. Đối chiếu ngày 06/12/2026.
+
+[Mở văn bản gốc](https://vnras.com/huong-dan-chan-doan-va-dieu-tri-nhiem-nam-xam-lan-theo-bo-y-te-quyet-dinh-so-3429-qd-byt-ngay-14-07-2021/){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đã đối chiếu với file PDF toàn văn (96 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF (số in ở chân trang nhỏ hơn 2). Dấu * trong văn bản đánh dấu thuốc (ví dụ anidulafungin, isavuconazole, amphotericin B liposomal) mà văn bản lưu ý riêng; xem văn bản gốc.
