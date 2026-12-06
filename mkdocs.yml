@@ -42,34 +42,10 @@ extra_css:
 extra_javascript:
   - javascripts/tra-cuu.js
   - javascripts/len-dau.js
+not_in_nav: |
+  /*/*.md
+  dong-gop.md
 nav:
   - Tra cứu: index.md
   - Chuyên khoa: chuyen-khoa/index.md
   - Danh mục văn bản BYT: nguon-tham-khao.md
-  - Trang đã nhập nội dung:
-      - Sốt xuất huyết Dengue: truyen-nhiem/sot-xuat-huyet-dengue.md
-      - Sởi: truyen-nhiem/soi.md
-      - Viêm gan vi rút B: truyen-nhiem/viem-gan-b.md
-      - Lao: truyen-nhiem/lao.md
-      - Viêm màng não nhiễm khuẩn: truyen-nhiem/viem-mang-nao-nhiem-khuan.md
-      - Uốn ván: truyen-nhiem/uon-van.md
-      - Sốt mò: truyen-nhiem/sot-mo.md
-      - Thương hàn: truyen-nhiem/thuong-han.md
-      - Thủy đậu: truyen-nhiem/thuy-dau.md
-      - Lỵ trực khuẩn: truyen-nhiem/ly-truc-khuan.md
-      - Nhiễm khuẩn huyết: truyen-nhiem/nhiem-khuan-huyet.md
-      - Tiêu chảy do vi khuẩn: truyen-nhiem/tieu-chay-vi-khuan.md
-      - Viêm gan vi rút C: truyen-nhiem/viem-gan-c.md
-      - Bệnh Whitmore: truyen-nhiem/whitmore.md
-      - Nhiễm nấm xâm lấn: truyen-nhiem/nhiem-nam-xam-lan.md
-      - Viêm phổi cộng đồng người lớn: ho-hap/viem-phoi-cong-dong.md
-      - Đái tháo đường típ 2: noi-tiet/dai-thao-duong-tip-2.md
-      - Nhiễm toan ceton do ĐTĐ: noi-tiet/nhiem-toan-ceton.md
-      - Tăng áp lực thẩm thấu do ĐTĐ: noi-tiet/tang-ap-luc-tham-thau.md
-      - Hạ glucose máu: noi-tiet/ha-glucose-mau.md
-      - Cơn bão giáp: noi-tiet/con-bao-giap.md
-      - Hôn mê suy giáp: noi-tiet/hon-me-suy-giap.md
-      - Suy thượng thận cấp: noi-tiet/suy-thuong-than-cap.md
-      - Tăng huyết áp: tim-mach/tang-huyet-ap.md
-      - Hội chứng thực bào máu: huyet-hoc/hoi-chung-thuc-bao-mau.md
-  - Quy tắc đóng góp: dong-gop.md

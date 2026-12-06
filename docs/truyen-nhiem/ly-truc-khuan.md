@@ -5,39 +5,97 @@ title: Lỵ trực khuẩn
 # Lỵ trực khuẩn
 
 !!! tomtat "Tóm tắt 30 giây"
-    - **Chẩn đoán:** soi phân có hồng cầu, bạch cầu đa nhân; cấy phân xác định *Shigella*.
-    - **Người lớn, 5 ngày:** ciprofloxacin 500 mg × 2 lần/ngày (hoặc ofloxacin 200 mg × 2, levofloxacin 500 mg × 1).
-    - **Nơi vi khuẩn còn nhạy:** ampicillin 50–100 mg/kg/ngày chia 4 lần (trẻ em thường 100); hoặc co-trimoxazol (trẻ em TMP 8 mg/kg/ngày chia 2 lần).
-    - **Thay thế:** ceftriaxon 50–100 mg/kg/ngày × 5 ngày hoặc azithromycin 0,5 g/ngày × 3 ngày.
-    - **Bù dịch:** nhẹ uống oresol; trung bình–nặng, kèm nôn: truyền TM, chọn dịch theo điện giải đồ <small>(tr. 46–47)</small>.
-    - **Biến chứng:** sốc giảm thể tích, thủng ruột già, hội chứng tán huyết urê huyết cao, sa trực tràng ở người già <small>(tr. 47)</small>.
+    - **Hội chứng lỵ:** sốt cao đột ngột, đau quặn, **mót rặn**, phân nhày máu mũi 20–40 lần/ngày, như nước rửa thịt <small>(tr. 44–45)</small>.
+    - **Xét nghiệm:** bạch cầu tăng; soi phân có hồng cầu, bạch cầu đa nhân; **cấy phân** xác định *Shigella* <small>(tr. 45)</small>.
+    - **Kháng sinh 5 ngày (người lớn):** ciprofloxacin **500 mg × 2 lần/ngày** (hoặc ofloxacin 200 mg × 2, levofloxacin 500 mg × 1) <small>(tr. 46)</small>.
+    - **Nơi còn nhạy:** ampicillin 50–100 mg/kg/ngày chia 4 lần; co-trimoxazol (trẻ em TMP 8 mg/kg/ngày chia 2 lần) <small>(tr. 46)</small>.
+    - **Thay thế:** ceftriaxon 50–100 mg/kg/ngày × 5 ngày hoặc azithromycin 0,5 g/ngày × 3 ngày <small>(tr. 76)</small>.
+    - **Bù dịch:** nhẹ uống oresol; trung bình–nặng, kèm nôn: truyền TM, chọn dịch theo điện giải đồ <small>(tr. 46)</small>.
+    - **Nguy cơ biến chứng** ở người già, trẻ nhỏ: sốc giảm thể tích, sa trực tràng, thủng ruột già, hội chứng tán huyết urê huyết cao <small>(tr. 47)</small>.
+    - **Thông báo dịch** theo quy định; cách ly người bệnh <small>(tr. 46–47)</small>.
 
-## Chẩn đoán
+## 1. Đại cương <small>(tr. 44)</small>
 
-Soi phân (hồng cầu, bạch cầu đa nhân), cấy phân, soi trực tràng (ổ loét 3–7 mm).
+- Viêm nhiễm cấp đường tiêu hóa do **trực khuẩn *Shigella*** (Gram âm, họ Enterobacteriaceae; 4 nhóm: *S. dysenteriae, S. flexneri, S. boydii, S. sonnei*).
+- **Hội chứng lỵ:** đau quặn bụng, mót rặn, phân lỏng như **nước rửa thịt**. Từ tiêu chảy nhẹ đến thể nặng có sốt, nhiễm trùng nhiễm độc.
+- Thường tự khỏi trong vài ngày; **kháng sinh sớm** giúp hồi phục nhanh, rút ngắn thời gian thải vi khuẩn.
+- Lây trực tiếp qua tay hoặc qua thức ăn, nước uống. Tử vong: ***S. dysenteriae* 1 có thể 10–30%**; *S. sonnei* khoảng 1%.
 
-## Kháng sinh (5 ngày)
+## 2. Chẩn đoán
 
-| Thuốc | Liều |
+### Lâm sàng <small>(tr. 44–45)</small>
+
+| Giai đoạn | Biểu hiện |
 |---|---|
-| Ciprofloxacin | 500 mg × 2 lần/ngày <small>(tr. 46)</small> |
-| Pefloxacin | 400 mg × 2 lần/ngày <small>(tr. 46)</small> |
-| Ofloxacin | 200 mg × 2 lần/ngày <small>(tr. 46)</small> |
-| Levofloxacin | 500 mg × 1 lần/ngày <small>(tr. 46)</small> |
-| Ampicillin | 50–100 mg/kg/ngày chia 4 lần (trẻ em thường 100 mg/kg/ngày) <small>(tr. 46)</small> |
-| Co-trimoxazol | Người lớn: TMP 80/SMX 400 mg, 2 viên × 2 lần/ngày. Trẻ em: TMP 8 mg/kg/ngày chia 2 lần <small>(tr. 46)</small> |
+| Ủ bệnh | 12–72 giờ (trung bình 1–5 ngày), không triệu chứng |
+| Khởi phát (1–3 ngày) | Đột ngột: **sốt 39–40°C**, ớn lạnh, đau cơ, mệt, buồn nôn/nôn; trẻ nhỏ có thể **co giật do sốt cao**. Tiêu chảy phân lỏng toàn nước, đau bụng |
+| Toàn phát | **Đau quặn từng cơn**; suy sụp nhanh, môi khô, lưỡi vàng bẩn. **Mót rặn**, đau trực tràng, có thể **sa trực tràng**. Phân **nhày máu mũi**, 20–40 lần/ngày, lượng ít dần, điển hình như nước rửa thịt. Bụng đau, chướng, nhất là hố chậu trái (đại tràng sigma) |
+| Lui bệnh | Hết sốt, đỡ đau, hết mót rặn; phân sệt rồi thành khuôn; tiểu nhiều |
 
-## Thuốc thay thế <small>(bài Tiêu chảy do vi khuẩn, tr. 76)</small>
+### Cận lâm sàng <small>(tr. 45)</small>
 
-Ceftriaxon TM **50–100 mg/kg/ngày × 5 ngày**, hoặc azithromycin **0,5 g/ngày × 3 ngày**. Xem [Tiêu chảy do vi khuẩn](tieu-chay-vi-khuan.md).
+| Xét nghiệm | Kết quả |
+|---|---|
+| Công thức máu | **Bạch cầu thường tăng**, ưu thế đa nhân trung tính; hồng cầu bình thường hoặc giảm nhẹ |
+| Soi phân | Hồng cầu, bạch cầu đa nhân |
+| **Cấy phân** | Phân lập *Shigella* |
+| Soi trực tràng | Viêm lan tỏa cấp, nhiều **loét nông 3–7 mm**, có thể xuất huyết |
 
-## Bù dịch và điều trị triệu chứng <small>(tr. 46–47)</small>
+### Chẩn đoán xác định <small>(tr. 45)</small>
 
-- Mất nước nhẹ, không nôn: oresol uống. Trung bình đến nặng, kèm nôn: truyền TM (mặn ngọt, Ringer lactate hoặc Ringer acetate), chọn dịch theo điện giải đồ.
-- Theo dõi mạch, HA, nước tiểu để chỉnh tốc độ dịch.
-- Hạ sốt paracetamol; giảm đau co thắt (atropin, buscopan); chống nôn primperan.
+Sốt, triệu chứng toàn thân + **hội chứng lỵ** (đau quặn, mót rặn, phân nhày máu mũi) + **cấy phân ra *Shigella***.
 
-**Biến chứng <small>(tr. 47)</small>:** sốc giảm thể tích, suy thận, sa trực tràng (người già), thủng ruột già, nhiễm khuẩn huyết, hội chứng tán huyết urê huyết cao; muộn: suy dinh dưỡng, hội chứng Reiter.
+## 3. Điều trị
+
+### Nguyên tắc <small>(tr. 46)</small>
+
+- Kháng sinh **sớm, thích hợp**.
+- Bù nước, điện giải sớm để tránh sốc.
+- Điều trị triệu chứng (đau bụng, sốt, trợ tim mạch).
+- Phòng lây nhiễm, **thông báo dịch** theo quy định.
+
+### Bù nước, điện giải <small>(tr. 46)</small>
+
+- Mất nước nhẹ, không nôn: **oresol** uống.
+- Trung bình đến nặng, kèm nôn: **truyền TM** mặn ngọt, Ringer lactate hoặc Ringer acetate; chọn dịch theo **điện giải đồ** để bù đủ Na, K.
+- Theo dõi mạch, HA, nước tiểu để chỉnh lượng và tốc độ dịch.
+
+### Kháng sinh: 5 ngày <small>(tr. 46)</small>
+
+Chọn theo độ nhạy của *Shigella* tại chỗ.
+
+| Nhóm | Thuốc | Liều |
+|---|---|---|
+| **Khuyến cáo hiện nay** | Ciprofloxacin | **500 mg × 2 lần/ngày** |
+| | Pefloxacin | 400 mg × 2 lần/ngày |
+| | Ofloxacin | 200 mg × 2 lần/ngày |
+| | Levofloxacin | 500 mg × 1 lần/ngày |
+| Nơi vi khuẩn còn nhạy | Ampicillin | 50–100 mg/kg/ngày chia 4 lần (trẻ em thường 100 mg/kg/ngày) |
+| | Co-trimoxazol (TMP 80/SMX 400 mg) | Người lớn 2 viên × 2 lần/ngày; trẻ em TMP 8 mg/kg/ngày chia 2 lần |
+
+**Thay thế** <small>(bài Tiêu chảy do vi khuẩn, tr. 76)</small>: ceftriaxon TM **50–100 mg/kg/ngày × 5 ngày**, hoặc azithromycin **0,5 g/ngày × 3 ngày**. Xem [Tiêu chảy do vi khuẩn](tieu-chay-vi-khuan.md).
+
+### Điều trị triệu chứng <small>(tr. 47)</small>
+
+| Mục đích | Thuốc |
+|---|---|
+| Hạ sốt | Paracetamol 60 mg/kg/ngày, mỗi lần 10 mg/kg; hoặc hạ nhiệt không dùng thuốc |
+| Giảm đau quặn | Atropin 1/4 mg × 2 ống/lần (dưới da/TB); Visceralgin 40 mg 1 ống TB/TM chậm hoặc 2 viên/lần (4–6 viên/ngày); Buscopan 10 mg × 2 viên/lần, 2–4 lần/ngày |
+| Chống nôn, điều hòa nhu động | Primperan 10 mg TB/TM chậm, hoặc uống 10–20 mg/lần, 2–3 lần/ngày |
+
+## 4. Biến chứng <small>(tr. 47)</small>
+
+Ít gặp, kể cả khi không điều trị, **trừ ở người già và trẻ nhỏ**.
+
+| Loại | Biến chứng |
+|---|---|
+| Sớm | **Sốc giảm thể tích**; suy thận cơ năng → thực thể; **sa trực tràng** (người già); **thủng ruột già** (cơ địa suy kiệt); nhiễm khuẩn huyết *E. coli*, viêm màng não, viêm phổi, viêm tuyến mang tai, viêm thần kinh ngoại biên, **hội chứng tán huyết urê huyết cao** |
+| Muộn | Suy dinh dưỡng; hội chứng Reiter |
+
+## 5. Phòng bệnh <small>(tr. 47)</small>
+
+- Vệ sinh thực phẩm, ăn uống, nguồn nước; rửa tay trước ăn và chế biến; xử lý nước thải; diệt ruồi.
+- Phát hiện, **cách ly người bệnh**; khử khuẩn chất thải.
 
 ## Nguồn và văn bản gốc
 
