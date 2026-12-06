@@ -10,8 +10,11 @@ title: Sởi
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-1019-qd-byt-2025-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-benh-soi-395950-d1.html){ .md-button .md-button--primary target=_blank }
 
+!!! note "Về số trang"
+    Đã đối chiếu với **bản PDF có chữ ký số** của Bộ Y tế (ký 26/03/2025, 21 trang). Cột "Trang" là số trang trong file PDF đó.
+
 !!! tomtat "Tóm tắt 30 giây"
-    - **Xác định:** ca nghi ngờ/lâm sàng + **IgM (+)** hoặc **PCR (+)**. IgM lấy từ **ngày 3 sau phát ban**; PCR tốt nhất ở giai đoạn khởi phát hoặc **72 giờ đầu** phát ban.
+    - **Xác định:** ca nghi ngờ/lâm sàng + **IgM (+)** hoặc **PCR (+)**. IgM lấy từ **ngày 3 sau phát ban**; PCR sớm ở giai đoạn viêm long hoặc **72 giờ đầu** phát ban.
     - **Vitamin A uống, 2 liều cách 24 giờ:** < 6 tháng **50.000 IU**; 6–11 tháng **100.000 IU**; ≥ 12 tháng **200.000 IU**.
     - **Không dùng corticoid toàn thân** khi chưa loại trừ sởi.
     - **Cách ly** từ khi nghi ngờ đến ít nhất **4 ngày sau phát ban**.
@@ -21,45 +24,72 @@ title: Sởi
 
 | Nội dung | Tiêu chuẩn | Trang |
 |---|---|---|
-| Ca nghi ngờ | Tiếp xúc ca sởi trong 7–21 ngày, hoặc sống ở vùng có dịch, kèm sốt và viêm long đường hô hấp trên | – |
-| Ca lâm sàng | Sốt, kèm ho hoặc chảy mũi hoặc viêm kết mạc, kèm hạt Koplik hoặc phát ban dạng sởi | – |
-| Ca xác định | Ca nghi ngờ/lâm sàng có **IgM sởi (+)** hoặc **PCR (+)** | – |
-| IgM | Từ ngày 3 sau phát ban. IgM âm mà vẫn nghi ngờ: làm lại sau 72 giờ hoặc PCR dịch tỵ hầu | – |
+| Ca nghi ngờ | Tiếp xúc ca sởi trong 7–21 ngày, hoặc sống ở vùng có dịch, kèm sốt và viêm long đường hô hấp trên | 8 |
+| Ca lâm sàng | Sốt, kèm ho hoặc chảy mũi hoặc viêm kết mạc, kèm hạt Koplik hoặc phát ban dạng sởi | 8 |
+| Ca xác định | Ca nghi ngờ/lâm sàng có **IgM sởi (+)** hoặc **PCR (+)** | 8 |
+| IgM | Từ ngày 3 sau phát ban. IgM âm mà vẫn nghi ngờ: làm lại sau 72 giờ hoặc PCR dịch tỵ hầu | 8 |
+| Xét nghiệm khác | Công thức máu (giảm bạch cầu, lympho, có thể giảm tiểu cầu); X-quang phổi; khí máu khi suy hô hấp; ferritin, LDH, interleukin khi biến chứng nhiễm khuẩn nặng | 7–8 |
+| Chẩn đoán phân biệt | Rubella, Kawasaki, enterovirus, Mycoplasma, sốt mò, ban dị ứng, EBV; có biến chứng thần kinh: phân biệt viêm màng não mủ | 9 |
 
-**Nguy cơ diễn tiến nặng:** trẻ < 12 tháng; chưa tiêm hoặc tiêm chưa đủ vắc xin; suy giảm miễn dịch bẩm sinh hoặc mắc phải; bệnh nền nặng; suy dinh dưỡng nặng; thiếu vitamin A; phụ nữ có thai.
+**Diễn tiến điển hình (tr. 6–7):** ủ bệnh 7–21 ngày → khởi phát 2–4 ngày (sốt cao, viêm long, viêm kết mạc, Koplik xuất hiện 1 ngày trước ban) → toàn phát 2–5 ngày (ban dát sẩn từ sau tai, mặt lan xuống thân, chi) → hồi phục (vết thâm "vằn da hổ").
+
+**Nguy cơ diễn tiến nặng (tr. 8):** trẻ < 12 tháng; chưa tiêm hoặc tiêm chưa đủ vắc xin; suy giảm miễn dịch; bệnh nền nặng; suy dinh dưỡng nặng; thiếu vitamin A; phụ nữ có thai.
+
+**Biến chứng (tr. 9–11):** viêm tai giữa (thường gặp nhất), viêm thanh quản, viêm loét miệng, **viêm phổi (nguyên nhân tử vong hàng đầu)**, tiêu chảy cấp, viêm não/ADEM, nhiễm khuẩn huyết, viêm kết mạc, loét giác mạc, SSPE (sau 7–10 năm).
 
 ## 2. Điều trị
+
+### Sởi không biến chứng (tr. 11–13)
+
+- Có thể điều trị ngoại trú, cách ly tại nhà, đeo khẩu trang.
+- **Hạ sốt** khi > 38,5°C: paracetamol 10–15 mg/kg × 4 lần/ngày (uống hoặc hậu môn), hoặc ibuprofen 5–10 mg/kg/lần × 3 lần/ngày.
+- Dinh dưỡng đủ, tiếp tục bú mẹ; vệ sinh da, mắt, mũi, miệng.
+- **Tái khám mỗi 2–3 ngày** đến khi hết sốt. **Tái khám ngay** khi có ≥ 1: không ăn uống được/bỏ bú, nôn mọi thứ, tím tái, thở nhanh, rối loạn tri giác.
 
 ### Vitamin A (uống, liều cao)
 
 | Tuổi | Liều | Trang |
 |---|---|---|
-| < 6 tháng | 50.000 IU × 2 liều, cách 24 giờ | – |
-| 6–11 tháng | 100.000 IU × 2 liều, cách 24 giờ | – |
-| ≥ 12 tháng | 200.000 IU × 2 liều, cách 24 giờ | – |
-| Suy dinh dưỡng nặng, thiếu vitamin A, biến chứng nặng | Thêm liều thứ 3 sau 4–6 tuần, theo tuổi | – |
-| Phụ nữ tuổi sinh đẻ nghi thiếu vitamin A | 5.000 IU/ngày, ít nhất 4 tuần | – |
+| < 6 tháng | 50.000 IU × 2 liều, cách 24 giờ | 11 |
+| 6–11 tháng | 100.000 IU × 2 liều, cách 24 giờ | 12 |
+| ≥ 12 tháng | 200.000 IU × 2 liều, cách 24 giờ | 12 |
+| Suy dinh dưỡng nặng, thiếu vitamin A, biến chứng nặng | Thêm liều thứ 3 sau 4–6 tuần, theo tuổi | 12 |
+| Phụ nữ tuổi sinh đẻ nghi thiếu vitamin A | 5.000 IU/ngày, ít nhất 4 tuần (tránh nguy cơ quái thai). Phụ nữ có thai: chỉ cân nhắc khi có biểu hiện thiếu (quáng gà, retinol thấp) | 12 |
 
 ### Điều trị biến chứng
 
 | Biến chứng | Xử trí | Trang |
 |---|---|---|
-| Viêm phổi | Kháng sinh ban đầu: amoxicillin-clavulanat uống, hoặc cefotaxim/ceftriaxon TM. Thất bại thở oxy qua gọng: thêm oxacillin/cloxacillin (nghi MSSA) hoặc vancomycin (nghi MRSA). Đánh giá lại kháng sinh sau 48 giờ. Hỗ trợ hô hấp: oxy gọng → NCPAP (HFNC nếu không có NCPAP) → đặt NKQ thở máy. *Văn bản không ghi liều kháng sinh trong đoạn đọc được.* | – |
-| Viêm não | Co giật: diazepam TM chậm 0,25 mg/kg. Tăng áp lực nội sọ: đầu cao 30°, NaCl 3% 3–5 ml/kg trong 30 phút (lặp mỗi 6–8 giờ) hoặc mannitol 20% 0,5–1 g/kg trong 15–30 phút. Đặt NKQ khi GCS < 10 | – |
-| IVIG | Chỉ định: nhiễm trùng nặng có tăng phản ứng viêm; suy hô hấp tiến triển nhanh (PaO2/FiO2 < 300); viêm não. Liều **0,25 g/kg/ngày × 3 ngày** (tổng tối đa 1 g/kg trong 2–4 ngày), truyền 8–10 giờ | – |
-| Corticoid | Có thể cân nhắc trong viêm não; văn bản không ghi liều. Không dùng corticoid toàn thân khi chưa loại trừ sởi | – |
+| Viêm tai giữa | Rửa, làm khô tai; giảm đau hạ sốt; amoxicillin hoặc amoxicillin-clavulanat uống | 13 |
+| Viêm kết mạc mủ | Rửa mắt NaCl 0,9%; nhỏ/tra ciprofloxacin, ofloxacin hoặc levofloxacin | 13 |
+| Loét giác mạc | Chuyển chuyên khoa mắt; amoxicillin-clavulanat uống hoặc cefotaxim/ceftriaxon TM; kháng sinh nhỏ mắt như trên. **Không** dùng thuốc mắt chứa corticoid | 13 |
+| Viêm loét miệng | Vệ sinh miệng NaCl 0,9%; loét: amoxicillin uống + **metronidazol 7,5 mg/kg/lần × 3 lần/ngày × 5 ngày**; nấm Candida: nystatin 7 ngày | 13 |
+| Viêm thanh khí phế quản | Hỗ trợ hô hấp; khí dung adrenalin khi co thắt, phù nề thanh quản; khí dung corticoid (±) | 13–14 |
+| Viêm phổi – hô hấp | SpO2 < 94% → oxy gọng → NCPAP (không có: HFNC) → NKQ thở máy (Phụ lục 2) | 14, 20 |
+| Viêm phổi – kháng sinh ban đầu | Amoxicillin-clavulanat uống, hoặc cefotaxim/ceftriaxon TM. Thất bại oxy gọng: thêm oxacillin/cloxacillin (nghi MSSA) hoặc vancomycin (nghi MRSA) | 14 |
+| Viêm phổi – sau 48 giờ không đáp ứng | Cefotaxim/ceftriaxon + vancomycin; hoặc ceftazidim/cefepim/levofloxacin/imipenem/meropenem + vancomycin (linezolid nếu đã dùng vancomycin) | 14 |
+| Viêm phổi bệnh viện (đa kháng) | 1 kháng sinh kháng Pseudomonas (ceftazidim, cefepim hoặc levofloxacin) + amikacin hoặc tobramycin, + vancomycin. Xấu hơn sau 48 giờ: thêm colistin nếu nghi Acinetobacter, hoặc đổi kháng sinh; cấy lại | 14–15 |
+| Viêm phổi nặng | IVIG khi ARDS tiến triển nhanh (PaO2/FiO2 < 300). ECMO khi hồi sức thông thường thất bại | 15 |
+| Viêm não | Co giật: **diazepam 0,25 mg/kg** TM chậm. Đầu cao 30°, oxy 2–6 lít/phút; NKQ khi **GCS < 10**, giữ PaO2 80–100, PaCO2 35–40 mmHg; hạn chế dịch **75% nhu cầu**. **NaCl 3% 3–5 ml/kg** trong 30 phút, lặp mỗi 6–8 giờ (hoặc liên tục 0,5–1,5 ml/kg/giờ, giữ Na 145–150, tăng Na ≤ 0,5 mEq/L/giờ), hoặc **mannitol 20% 0,5–1 g/kg** trong 15–30 phút. IVIG; cân nhắc corticoid toàn thân | 15 |
+| IVIG | Chỉ định: nhiễm trùng nặng có tăng phản ứng viêm; suy hô hấp tiến triển nhanh; viêm não. Liều **0,25 g/kg/ngày × 3 ngày** (tổng có thể 1 g/kg, trong 2–4 ngày), truyền chậm 8–10 giờ | 15 |
 
-## 3. Phân tuyến
+*Văn bản không ghi liều cụ thể của các kháng sinh trên.*
 
-| Tuyến | Phạm vi | Trang |
-|---|---|---|
-| Trạm y tế xã, phòng khám tư | Điều trị ngoại trú ca không biến chứng. Chuyển ca có biến chứng, suy giảm miễn dịch, bệnh nền nặng | – |
-| Bệnh viện huyện, tư nhân | Điều trị ca không và có biến chứng. Chuyển viêm phổi cần oxy, viêm não, nhiễm khuẩn huyết, suy giảm miễn dịch, bệnh nền nặng | – |
-| Bệnh viện tỉnh, khu vực, chuyên khoa | Điều trị mọi ca, hội chẩn và hướng dẫn tuyến dưới | – |
+## 3. Phân tuyến (tr. 15–16)
 
-## 4. Cách ly và dự phòng
+| Tuyến | Phạm vi |
+|---|---|
+| Trạm y tế xã, phòng khám tư | Điều trị ngoại trú ca không biến chứng. Chuyển ca có biến chứng, suy giảm miễn dịch, bệnh nền nặng |
+| Bệnh viện huyện, tư nhân | Điều trị ca không và có biến chứng. Chuyển viêm phổi cần oxy, viêm não, nhiễm khuẩn huyết, suy giảm miễn dịch, bệnh nền nặng |
+| Bệnh viện tỉnh, khu vực, chuyên khoa Nhiễm/Nhi | Điều trị mọi ca, hội chẩn và hướng dẫn tuyến dưới |
 
-- **Cách ly:** từ khi nghi ngờ đến ít nhất 4 ngày sau phát ban (người suy giảm miễn dịch có thể lâu hơn). Trẻ nghỉ học 4 ngày sau phát ban.
-- **Phơi nhiễm:** tiếp xúc mặt đối mặt bất kỳ thời gian, hoặc ở chung phòng ≥ 15 phút, trong khoảng 4 ngày trước đến 4 ngày sau phát ban; vào phòng trong vòng 2 giờ sau khi người bệnh rời đi.
+## 4. Cách ly và dự phòng (tr. 16–17)
+
+- **Cách ly:** từ khi nghi ngờ đến ít nhất 4 ngày sau phát ban (người suy giảm miễn dịch có thể lâu hơn). Trẻ nghỉ học 4 ngày sau phát ban. Khử khuẩn bề mặt bằng clo hoạt tính 0,05%.
+- **Phơi nhiễm:** tiếp xúc ca sởi trong vòng 4 ngày trước hoặc sau phát ban, và: tiếp xúc mặt đối mặt bất kể thời gian; hoặc ở chung phòng ≥ 15 phút (người suy giảm miễn dịch: không cần ngưỡng thời gian); hoặc vào phòng trong vòng 2 giờ sau khi người bệnh rời đi.
 - **Vắc xin sau phơi nhiễm:** trong 72 giờ, cho người > 9 tháng khỏe mạnh chưa tiêm, hoặc đã tiêm 1 mũi cách > 28 ngày.
-- **Globulin miễn dịch:** trong 3–6 ngày, cho người suy giảm miễn dịch nặng (mới ghép tế bào gốc, suy giảm miễn dịch tiên phát nặng, IgG < 3 g/L), trẻ < 9 tháng có bệnh nền nặng tiến triển; cân nhắc ở phụ nữ có thai. Không dùng nếu đã truyền IVIG trong 1 tháng hoặc trẻ đã tiêm 2 mũi vắc xin. Liều theo nhà sản xuất.
+- **Globulin miễn dịch:** trong 3–6 ngày, cho người suy giảm miễn dịch nặng (ghép tế bào gốc trong 12 tháng, suy giảm miễn dịch nguyên phát nặng, IgG < 3 g/L), trẻ < 9 tháng có bệnh nền nặng tiến triển; xem xét ở phụ nữ có thai. Không dùng nếu đã truyền IVIG trong 1 tháng hoặc đã tiêm đủ 2 mũi vắc xin. Liều theo nhà sản xuất; trẻ suy giảm miễn dịch có thể gấp đôi.
+
+## Chưa nhập
+
+Lưu đồ phân loại sàng lọc (Phụ lục 1, tr. 19, dạng hình), chăm sóc điều dưỡng (Phụ lục 3, tr. 21). Xem văn bản gốc.

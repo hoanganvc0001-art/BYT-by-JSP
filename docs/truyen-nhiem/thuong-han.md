@@ -10,6 +10,9 @@ title: Thương hàn
 
 [Mở văn bản gốc](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
 
+!!! note "Về số trang"
+    Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Cột "Trang" là số trang trong file PDF đó.
+
 !!! tomtat "Tóm tắt 30 giây"
     - **Widal (+):** hiệu giá > 1:160, hoặc tăng ≥ 4 lần ở mẫu thứ hai. Cấy máu là tiêu chuẩn xác định.
     - **Kháng sinh 5–7 ngày** (10–14 ngày nếu biến chứng): fluoroquinolon (ciprofloxacin/ofloxacin 15 mg/kg/ngày, có thể 20); hoặc ceftriaxon/cefotaxim 2–3 g/ngày; hoặc azithromycin 1 g/ngày.
@@ -17,22 +20,22 @@ title: Thương hàn
     - **Biến chứng cần theo dõi:** xuất huyết tiêu hóa, thủng ruột.
 
 !!! warning "Văn bản 2015"
-    Chưa tìm thấy bản BYT mới hơn. Liều trẻ em riêng chưa trích được.
+    Chưa tìm thấy bản BYT mới hơn. Văn bản không ghi liều trẻ em riêng cho cephalosporin và azithromycin. Vi khuẩn đã kháng ampicillin, amoxicillin, chloramphenicol, co-trimoxazol (tr. 41).
 
 ## 1. Chẩn đoán
 
 | Nội dung | Tiêu chuẩn | Trang |
 |---|---|---|
-| Widal | Hiệu giá > 1:160 (mẫu 1), hoặc tăng ≥ 4 lần ở mẫu 2 so với mẫu 1 | – |
+| Widal | Hiệu giá > 1:160 (mẫu 1), hoặc tăng ≥ 4 lần ở mẫu 2 so với mẫu 1 || 40 |
 
 ## 2. Kháng sinh
 
 | Thuốc | Liều | Trang |
 |---|---|---|
-| Ciprofloxacin hoặc ofloxacin | 15 mg/kg/ngày, có thể đến 20 mg/kg/ngày | – |
-| Cefotaxim, ceftriaxon | 2–3 g/ngày | – |
-| Azithromycin | 1 g/ngày | – |
-| **Thời gian** | 5–7 ngày; 10–14 ngày nếu có biến chứng | – |
+| Ciprofloxacin hoặc ofloxacin | 15 mg/kg/ngày, có thể đến 20 mg/kg/ngày || 41 |
+| Cefotaxim, ceftriaxon | 2–3 g/ngày || 41 |
+| Azithromycin | 1 g/ngày || 41 |
+| **Thời gian** | 5–7 ngày; 10–14 ngày nếu có biến chứng || 41 |
 
 **Thể nặng:** dexamethason 3 mg/kg TM chậm trong 30 phút, sau đó 1 mg/kg mỗi 6 giờ, đủ 8 liều.
 
@@ -40,9 +43,9 @@ title: Thương hàn
 
 | Phác đồ | Thời gian | Trang |
 |---|---|---|
-| Ampicillin/amoxicillin 100 mg/kg/ngày + probenecid 30 mg/kg/ngày | 3 tháng | – |
-| Co-trimoxazol 480 mg × 2 lần/ngày | 3 tháng | – |
-| Ciprofloxacin 750 mg × 2 lần/ngày | 4 tuần | – |
+| Ampicillin/amoxicillin 100 mg/kg/ngày + probenecid 30 mg/kg/ngày | 3 tháng || 41 |
+| Co-trimoxazol 480 mg × 2 lần/ngày | 3 tháng || 41 |
+| Ciprofloxacin 750 mg × 2 lần/ngày | 4 tuần || 41 |
 
 ## 4. Biến chứng
 
