@@ -52,11 +52,15 @@
   thay: ["3310/QĐ-BYT (29/07/2019)"]
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-1740-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-gan-vi-rut-b-437918-d1.html
   benh: ["Viêm gan vi rút B | HBV, viêm gan B, VGB"]
-- so: 2065/QĐ-BYT
-  ngay: 29/04/2021
-  ten: Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút C
+- so: 2855/QĐ-BYT
+  moi: true
+  chi_tiet: truyen-nhiem/viem-gan-c.md
+  ngay: 25/09/2024
+  ten: Hướng dẫn chẩn đoán và điều trị viêm gan vi rút C
   ck: Truyền nhiễm
-  xm: false
+  xm: true
+  thay: ["2065/QĐ-BYT (29/04/2021)"]
+  nguon: https://hoatieu.vn/phap-luat/quyet-dinh-2855-qd-byt-2024-226477
   benh: ["Viêm gan vi rút C | HCV, viêm gan C"]
 - so: 5447/QĐ-BYT
   ngay: 30/12/2014
@@ -89,6 +93,9 @@
     "Viêm màng não nhiễm khuẩn": truyen-nhiem/viem-mang-nao-nhiem-khuan.md
     "Uốn ván": truyen-nhiem/uon-van.md
     "Sốt mò": truyen-nhiem/sot-mo.md
+    "Thương hàn": truyen-nhiem/thuong-han.md
+    "Thủy đậu": truyen-nhiem/thuy-dau.md
+    "Lỵ trực khuẩn": truyen-nhiem/ly-truc-khuan.md
   ngay: 31/12/2015
   ten: Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm
   ck: Truyền nhiễm
@@ -122,10 +129,12 @@
   xm: false
   benh: ["Bạch hầu | diphtheria"]
 - so: 6101/QĐ-BYT
+  chi_tiet: truyen-nhiem/whitmore.md
   ngay: 30/12/2019
   ten: Hướng dẫn chẩn đoán, điều trị bệnh Whitmore
   ck: Truyền nhiễm
-  xm: false
+  xm: true
+  nguon: https://hethongphapluat.com/quyet-dinh-6101-qd-byt-nam-2019-ve-huong-dan-chan-doan-dieu-tri-benh-whitmore-do-bo-y-te-ban-hanh.html
   benh: ["Bệnh Whitmore | melioidosis, Burkholderia pseudomallei"]
 - so: 2099/QĐ-BYT
   ngay: 29/07/2022
