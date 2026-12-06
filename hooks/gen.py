@@ -153,9 +153,15 @@ self.addEventListener("activate", e => {{
 }});
 self.addEventListener("fetch", e => {{
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
-  e.respondWith(fetch(e.request).then(r => {{
-    const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); return r;
-  }}).catch(() => caches.match(e.request, {{ ignoreSearch: true }})));
+  // Mở nhanh: trả bản đã lưu ngay, cập nhật bản mới ở nền (lần mở sau sẽ thấy).
+  const net = fetch(e.request).then(r => {{
+    if (r.ok) {{ const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }}
+    return r;
+  }});
+  e.respondWith(caches.match(e.request, {{ ignoreSearch: true }}).then(hit => {{
+    if (hit) {{ e.waitUntil(net.catch(() => {{}})); return hit; }}
+    return net.catch(() => e.request.mode === "navigate" ? caches.match("./") : Response.error());
+  }}));
 }});
 """
     (site / "sw.js").write_text(sw, encoding="utf-8")

@@ -10,6 +10,7 @@ theme:
   favicon: assets/icons/favicon-48.png
   logo: assets/icons/icon-192.png
   language: vi
+  font: false
   features:
     - navigation.tabs
     - navigation.sections
