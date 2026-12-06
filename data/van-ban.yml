@@ -25,6 +25,7 @@
   nguon: https://hoatieu.vn/phap-luat/tai-quyet-dinh-292-qd-byt-2024-224435
   benh: ["Tay chân miệng | TCM, EV71, enterovirus"]
 - so: 1019/QĐ-BYT
+  chi_tiet: truyen-nhiem/soi.md
   moi: true
   ngay: 26/03/2025
   ten: Hướng dẫn chẩn đoán và điều trị bệnh Sởi
@@ -42,6 +43,7 @@
   nguon: https://bvdkbaclieu.gov.vn/van-ban-phap-quy/quyet-dinh-1840-qd-byt-2025-cua-bo-y-te-ve-viec-ban-hanh-tai.html
   benh: ["Cúm mùa | influenza, cúm A, cúm B"]
 - so: 1740/QĐ-BYT
+  chi_tiet: truyen-nhiem/viem-gan-b.md
   moi: true
   ngay: 16/06/2026
   ten: Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B
@@ -83,6 +85,10 @@
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-493-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-do-vi-rut-nipah-426556-d1.html
   benh: ["Bệnh do vi rút Nipah | Nipah"]
 - so: 5642/QĐ-BYT
+  chi_tiet_map:
+    "Viêm màng não nhiễm khuẩn": truyen-nhiem/viem-mang-nao-nhiem-khuan.md
+    "Uốn ván": truyen-nhiem/uon-van.md
+    "Sốt mò": truyen-nhiem/sot-mo.md
   ngay: 31/12/2015
   ten: Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm
   ck: Truyền nhiễm
@@ -141,6 +147,7 @@
   xm: false
   benh: ["HIV/AIDS | HIV, AIDS, ARV"]
 - so: 162/QĐ-BYT
+  chi_tiet: truyen-nhiem/lao.md
   moi: true
   ngay: 19/01/2024
   ten: Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao
@@ -280,6 +287,7 @@
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-2131-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-phoi-tac-nghen-man-tinh-441140-d1.html
   benh: ["Bệnh phổi tắc nghẽn mạn tính | COPD, BPTNMT"]
 - so: 2147/QĐ-BYT
+  chi_tiet: ho-hap/viem-phoi-cong-dong.md
   moi: true
   ngay: 15/07/2026
   ten: Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn

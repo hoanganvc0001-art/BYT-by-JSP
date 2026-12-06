@@ -87,7 +87,7 @@ def on_pre_build(config, **kw):
                 link = cmap.get(ten) or v.get("chi_tiet")
                 index.append({**base, "ten": ten, "kw": kw_,
                               "url": link.replace(".md", "/") if link else base["url"],
-                              "noi_dung": bool(link)})
+                              "noi_dung": bool(link) and "!!! tomtat" in (DOCS / link).read_text(encoding="utf-8")})
         else:
             index.append({**base, "ten": v["ten"], "kw": [], "noi_dung": False, "nhom": True})
 
