@@ -5,10 +5,10 @@ title: Nhiễm khuẩn huyết
 # Nhiễm khuẩn huyết
 
 !!! tomtat "Tóm tắt 30 giây"
-    - **Cấy máu trước kháng sinh:** ít nhất **2 mẫu ở 2 vị trí**, mỗi mẫu **≥ 10 mL**. Cấy âm tính không loại trừ.
-    - **Kháng sinh TM phổ rộng ngay trong giờ đầu**, liều cao, phối hợp khi cần; xuống thang theo kháng sinh đồ.
-    - **Kinh nghiệm (cộng đồng, miễn dịch bình thường):** piperacillin/tazobactam hoặc cephalosporin thế hệ 3–4 **+** quinolon hoặc aminoglycosid. Nghi tụ cầu: thêm thuốc chống tụ cầu; nghi kỵ khí: thêm metronidazol.
-    - **Kiểm soát ổ nhiễm:** dẫn lưu ổ áp xe, rút dụng cụ là đường vào.
+    - **Cấy máu trước kháng sinh:** ít nhất **2 mẫu ở 2 vị trí**, mỗi mẫu **≥ 10 mL**. Cấy âm tính không loại trừ <small>(tr. 81)</small>.
+    - **Kháng sinh TM phổ rộng ngay trong giờ đầu**, liều cao, phối hợp khi cần; xuống thang theo kháng sinh đồ <small>(tr. 81)</small>.
+    - **Kinh nghiệm (cộng đồng, miễn dịch bình thường):** piperacillin/tazobactam hoặc cephalosporin thế hệ 3–4 **+** quinolon hoặc aminoglycosid <small>(tr. 81)</small>. Nghi tụ cầu: thêm thuốc chống tụ cầu; nghi kỵ khí: thêm metronidazol <small>(tr. 81–82)</small>.
+    - **Kiểm soát ổ nhiễm:** dẫn lưu ổ áp xe, rút dụng cụ là đường vào <small>(tr. 85)</small>.
     - **Sốc nhiễm khuẩn (theo văn bản):** HATT < 90 mmHg, hoặc giảm > 40 mmHg so với nền, hoặc HA trung bình < 70 mmHg.
     - **Gợi ý xét nghiệm:** bạch cầu > 12 hoặc < 4 G/L; CRP thường > 150 mg/L; procalcitonin > 1,5 ng/mL <small>(tr. 80–81)</small>.
     - **Gan mật** (*K. pneumoniae* là chính ở Việt Nam): cephalosporin thế hệ 3–4 hoặc carbapenem khi nguy cơ ESBL <small>(tr. 83)</small>.
@@ -17,18 +17,81 @@ title: Nhiễm khuẩn huyết
 !!! warning "Văn bản 2015, trước định nghĩa Sepsis-3"
     Bài này ban hành 12/2015, trước định nghĩa Sepsis-3 (2016). Tiêu chuẩn và ngưỡng dưới đây là **theo văn bản 2015**. Chưa tìm thấy bài BYT riêng mới hơn cho nhiễm khuẩn huyết. Phần hồi sức sốc nhiễm khuẩn chi tiết sẽ nhập ở đợt Hồi sức cấp cứu.
 
-## 1. Nhận diện
+## 1. Đại cương <small>(tr. 79)</small>
 
-| Nội dung | Tiêu chuẩn |
+- Nhiễm trùng cấp tính nặng do **vi khuẩn lưu hành trong máu**, biểu hiện toàn thân, có thể dẫn đến **sốc nhiễm khuẩn, suy đa tạng**; tử vong **20–50%**.
+
+**Yếu tố nguy cơ:**
+
+- Người già, trẻ sơ sinh, đẻ non.
+- Ức chế miễn dịch: corticoid kéo dài, thuốc chống thải ghép, hóa trị, xạ trị.
+- Bệnh mạn tính: đái tháo đường, HIV/AIDS, xơ gan, bệnh van tim, tim bẩm sinh, bệnh phổi mạn, suy thận mạn.
+- Cắt lách, nghiện rượu, bệnh máu ác tính, giảm bạch cầu hạt.
+- Dụng cụ xâm nhập: đinh nội tủy, catheter, ống nội khí quản.
+- Vi khuẩn độc lực cao: *N. meningitidis*, *S. suis*.
+
+**Căn nguyên thường gặp:**
+
+| Nhóm | Vi khuẩn |
 |---|---|
-| Yếu tố nguy cơ | Người già, sơ sinh/đẻ non; ức chế miễn dịch (corticoid kéo dài, chống thải ghép, hóa xạ trị); bệnh mạn (đái tháo đường, HIV, xơ gan, bệnh van tim, phổi mạn, suy thận); cắt lách, nghiện rượu, bệnh máu ác tính, giảm bạch cầu hạt; dụng cụ xâm nhập; *N. meningitidis*, *S. suis* <small>(tr. 79)</small> |
-| Lâm sàng | Sốt ± rét run (nặng có thể hạ thân nhiệt), tim nhanh, thở nhanh, thay đổi ý thức, phù, gan lách to; tìm **ổ nhiễm khởi điểm** (tiêu hóa-gan mật, tiết niệu, tiểu khung, hô hấp dưới, catheter, tim, da) <small>(tr. 80)</small> |
-| Sốc nhiễm khuẩn | HATT < 90 mmHg, hoặc giảm > 40 mmHg so với nền, hoặc HATB < 70 mmHg <small>(tr. 80)</small> |
-| Suy đa tạng | PaO2/FiO2 < 300; nước tiểu < 0,5 ml/kg/giờ ≥ 2 giờ dù đủ dịch; creatinin tăng > 0,5 mg/dL (44,2 µmol/L); INR > 1,5 hoặc aPTT > 60 giây; tiểu cầu < 100.000/µL; liệt ruột; bilirubin TP > 4 mg/dL (70 µmol/L) <small>(tr. 80)</small> |
-| Xét nghiệm | Bạch cầu > 12 G/L hoặc < 4 G/L hoặc bạch cầu non > 10%; CRP thường > 150 mg/L; procalcitonin > 1,5 ng/mL <small>(tr. 80–81)</small> |
-| Chẩn đoán xác định | Lâm sàng gợi ý + **cấy máu dương tính** (tiêu chuẩn vàng): ≥ 2 mẫu, 2 vị trí, ≥ 10 mL/mẫu. Cấy cả bệnh phẩm ổ nhiễm <small>(tr. 81)</small> |
+| Gram âm | Họ Enterobacteriaceae (*Salmonella*, *E. coli*, *Klebsiella*, *Serratia*, *Enterobacter*…); *P. aeruginosa*; *B. pseudomallei* |
+| Gram dương | *S. pneumoniae*, *S. aureus*, *S. suis* |
+| Kỵ khí | *Clostridium perfringens*, *Bacteroides fragilis* |
 
-## 2. Kháng sinh kinh nghiệm
+## 2. Chẩn đoán
+
+### Lâm sàng <small>(tr. 79–80)</small>
+
+- **Sốt** rất thường gặp, ± rét run; nặng có thể **hạ thân nhiệt**. Tim nhanh, thở nhanh, thay đổi ý thức, phù, gan lách to.
+- **Tìm ổ nhiễm khởi điểm:**
+
+| Vị trí | Ví dụ |
+|---|---|
+| Tiêu hóa | Áp xe gan, viêm túi mật, viêm ruột, viêm đại tràng, thủng ruột, ổ áp xe khác |
+| Sinh dục – tiết niệu | Viêm đài bể thận, áp xe thận, sỏi thận biến chứng, áp xe tiền liệt tuyến |
+| Tiểu khung | Viêm phúc mạc tiểu khung, áp xe buồng trứng – vòi trứng |
+| Hô hấp dưới | Viêm phổi, mủ màng phổi, áp xe phổi |
+| Mạch máu | Đường truyền, catheter, thiết bị nhân tạo nhiễm trùng |
+| Tim | Viêm nội tâm mạc nhiễm khuẩn, áp xe cơ tim, áp xe cạnh van |
+| Da, niêm mạc | Nhiễm trùng da, niêm mạc |
+
+- Rối loạn chức năng cơ quan: suy gan, suy thận…
+
+### Biến chứng nặng <small>(tr. 80)</small>
+
+| Biến chứng | Tiêu chuẩn theo văn bản |
+|---|---|
+| **Sốc nhiễm khuẩn** | HATT < 90 mmHg, hoặc HATT giảm > 40 mmHg so với nền, hoặc HA trung bình < 70 mmHg |
+| **Suy đa tạng** (≥ 1 biểu hiện) | PaO2/FiO2 < 300 |
+| | Thiểu niệu cấp: nước tiểu < 0,5 ml/kg/giờ ít nhất 2 giờ dù đã bù đủ dịch |
+| | Tăng creatinin > 0,5 mg/dL (44,2 µmol/L) |
+| | Rối loạn đông máu: INR > 1,5 hoặc aPTT > 60 giây |
+| | Tiểu cầu < 100.000/µL |
+| | Bụng chướng, không nghe nhu động ruột |
+| | Bilirubin toàn phần > 4 mg/dL (70 µmol/L) |
+
+### Cận lâm sàng <small>(tr. 80–81)</small>
+
+- **Huyết học:** bạch cầu > 12 G/L hoặc < 4 G/L, hoặc bạch cầu non > 10%; tiểu cầu < 100 G/L; INR > 1,5 hoặc aPTT > 60 giây.
+- **Sinh hóa:** PaO2/FiO2 < 300; tăng creatinin, bilirubin, men gan; **CRP thường > 150 mg/L**; **procalcitonin > 1,5 ng/mL**.
+- Xét nghiệm theo ổ nhiễm: dịch não tủy, nước tiểu, X-quang ngực, siêu âm…
+
+### Chẩn đoán xác định <small>(tr. 81)</small>
+
+- **Lâm sàng gợi ý:** sốt cao, gan lách to, có ổ nhiễm khởi điểm, hoặc nhiễm khuẩn nặng ± sốc.
+- **Cấy máu dương tính là tiêu chuẩn vàng:** ít nhất **2 mẫu ở 2 vị trí**, mỗi mẫu **≥ 10 mL**. **Cấy âm tính không loại trừ.**
+- Cấy bệnh phẩm ổ nhiễm khởi điểm hoặc thứ phát (mủ áp xe…).
+
+## 3. Điều trị
+
+### Nguyên tắc <small>(tr. 81)</small>
+
+1. **Điều trị ngay** khi nghĩ đến nhiễm khuẩn huyết, **sau khi đã cấy máu**.
+2. Kháng sinh **liều cao, đủ thời gian**, phối hợp khi cần.
+3. **Ưu tiên đường tĩnh mạch.**
+4. Điều chỉnh theo đáp ứng và kháng sinh đồ.
+
+### Kháng sinh kinh nghiệm
 
 | Tình huống | Phác đồ |
 |---|---|
@@ -40,7 +103,7 @@ title: Nhiễm khuẩn huyết
 | Nghi MRSA (bệnh viện) | Thêm vancomycin, teicoplanin hoặc daptomycin <small>(tr. 82)</small> |
 | Nghi Gram âm kháng carbapenem | Carbapenem chống *Pseudomonas* và/hoặc piperacillin/tazobactam hoặc ampicillin/sulbactam **+ colistin** <small>(tr. 82)</small> |
 
-## 3. Theo ổ nhiễm khởi điểm <small>(tr. 83)</small>
+### Theo ổ nhiễm khởi điểm <small>(tr. 83)</small>
 
 | Ổ nhiễm | Phác đồ |
 |---|---|
@@ -52,7 +115,7 @@ title: Nhiễm khuẩn huyết
 | Sinh dục nữ | Ceftriaxon 1 g/ngày + azithromycin 500 mg/ngày TM + metronidazol 1 g/ngày. Nghi bệnh viện: carbapenem hoặc piperacillin/tazobactam + azithromycin + metronidazol; nghi đa kháng thêm colistin |
 | Da | Như tim mạch (chống tụ cầu). Tổn thương da rộng (bỏng): cân nhắc nhiễm khuẩn bệnh viện, dùng thuốc chống *Pseudomonas* |
 
-## 4. Theo vi khuẩn <small>(tr. 84–85)</small>
+### Theo vi khuẩn <small>(tr. 84–85)</small>
 
 | Vi khuẩn | Đề nghị | Thay thế |
 |---|---|---|
@@ -68,10 +131,29 @@ title: Nhiễm khuẩn huyết
 
 \* Văn bản in là "imipenem + cisplatin"; đây là lỗi in, đúng là imipenem + **cilastatin**. Dòng metronidazol trong văn bản có cụm "không quá 4 ngày" sau liều tấn công. (Thông tin không rõ ràng) - Kết quả do AI suy luận: có thể là lỗi in của giới hạn liều; chưa đưa vào.
 
-## 5. Kiểm soát ổ nhiễm và hồi sức <small>(tr. 85)</small>
+### Xử trí ổ nhiễm khởi điểm <small>(tr. 85)</small>
 
-- Dẫn lưu ổ áp xe, màng phổi, màng tim, túi mật; lấy sỏi khi tắc mật. **Rút dụng cụ** là đường vào khi có chỉ định.
-- Phòng và điều trị sốc nhiễm khuẩn; oxy, NKQ, thở máy khi cần; cân bằng nước, điện giải, kiềm toan; lọc máu liên tục khi có chỉ định; điều trị đông máu nội mạch rải rác; dinh dưỡng, chống loét.
+- Dẫn lưu ổ áp xe, màng phổi, màng tim, túi mật; lấy sỏi đường mật khi tắc mật.
+- **Rút dụng cụ, thiết bị** là đường vào của nhiễm trùng khi có chỉ định.
+
+### Hỗ trợ và hồi sức <small>(tr. 85)</small>
+
+- Phòng và điều trị **sốc nhiễm khuẩn**.
+- Hô hấp: thông khí, oxy, đặt nội khí quản và thở máy khi cần.
+- Cân bằng nước, điện giải, kiềm toan.
+- Suy thận: truyền đủ dịch, lợi tiểu; **lọc máu liên tục** khi có chỉ định.
+- Điều trị xuất huyết và đông máu nội mạch rải rác.
+- Hạ sốt, dinh dưỡng; vệ sinh, chống loét.
+
+## 4. Tiến triển và biến chứng <small>(tr. 85)</small>
+
+Ở người có **bệnh mạn tính hoặc suy giảm miễn dịch**, nhiễm khuẩn huyết có thể dẫn tới sốc nhiễm khuẩn, suy đa tạng, **tử vong cao**.
+
+## 5. Dự phòng <small>(tr. 85)</small>
+
+- Kiểm soát, điều trị bệnh mạn tính.
+- Thực hiện quy trình **chống nhiễm khuẩn bệnh viện**.
+
 
 ## Nguồn và văn bản gốc
 
