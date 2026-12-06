@@ -1,0 +1,729 @@
+# Danh mục văn bản hướng dẫn chẩn đoán, điều trị của Bộ Y tế.
+# xm: true  = đã đối chiếu số QĐ, ngày, văn bản thay thế với trang văn bản gốc (link "nguon").
+# moi: true = bản mới nhất tại thời điểm kiểm tra (12/2026).
+# xm: false = lấy từ danh mục tổng hợp thứ cấp, CHƯA đối chiếu; có thể đã có bản mới hơn.
+# benh: mỗi dòng "Tên bệnh | từ khóa, viết tắt"
+# muc_luc: false = văn bản nhiều bệnh nhưng chưa nhập mục lục.
+
+- so: 2760/QĐ-BYT
+  ngay: 04/07/2023
+  ten: Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue
+  ck: Truyền nhiễm
+  xm: true
+  nguon: https://cdn.haiphong.gov.vn/gov-hpg/SiteFolders/Root/6458/tintuc/2024/6/cap-nhat-chan-doan-va-dieu-tri-dhf-qd-2670-2023.pdf
+  chi_tiet: truyen-nhiem/sot-xuat-huyet-dengue.md
+  benh: ["Sốt xuất huyết Dengue | SXH, SXHD, dengue, sốt xuất huyết"]
+- so: 292/QĐ-BYT
+  moi: true
+  ngay: 06/02/2024
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh tay chân miệng
+  ck: Truyền nhiễm
+  xm: true
+  thay: ["1003/QĐ-BYT (30/03/2012)"]
+  nguon: https://hoatieu.vn/phap-luat/tai-quyet-dinh-292-qd-byt-2024-224435
+  benh: ["Tay chân miệng | TCM, EV71, enterovirus"]
+- so: 1019/QĐ-BYT
+  moi: true
+  ngay: 26/03/2025
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh Sởi
+  ck: Truyền nhiễm
+  xm: true
+  thay: ["1327/QĐ-BYT (18/04/2014)"]
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-1019-qd-byt-2025-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-benh-soi-395950-d1.html
+  benh: ["Sởi | measles"]
+- so: 1840/QĐ-BYT
+  moi: true
+  ngay: 03/06/2025
+  ten: Hướng dẫn chẩn đoán và điều trị cúm mùa
+  ck: Truyền nhiễm
+  xm: true
+  nguon: https://bvdkbaclieu.gov.vn/van-ban-phap-quy/quyet-dinh-1840-qd-byt-2025-cua-bo-y-te-ve-viec-ban-hanh-tai.html
+  benh: ["Cúm mùa | influenza, cúm A, cúm B"]
+- so: 1740/QĐ-BYT
+  moi: true
+  ngay: 16/06/2026
+  ten: Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B
+  ck: Truyền nhiễm
+  xm: true
+  thay: ["3310/QĐ-BYT (29/07/2019)"]
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-1740-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-gan-vi-rut-b-437918-d1.html
+  benh: ["Viêm gan vi rút B | HBV, viêm gan B, VGB"]
+- so: 2065/QĐ-BYT
+  ngay: 29/04/2021
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút C
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Viêm gan vi rút C | HCV, viêm gan C"]
+- so: 5447/QĐ-BYT
+  ngay: 30/12/2014
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút A
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Viêm gan vi rút A | HAV, viêm gan A"]
+- so: 5449/QĐ-BYT
+  ngay: 30/12/2014
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút D
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Viêm gan vi rút D | HDV, viêm gan D"]
+- so: 5450/QĐ-BYT
+  ngay: 30/12/2014
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút E
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Viêm gan vi rút E | HEV, viêm gan E"]
+- so: 493/QĐ-BYT
+  moi: true
+  ngay: 13/02/2026
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Nipah
+  ck: Truyền nhiễm
+  xm: true
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-493-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-do-vi-rut-nipah-426556-d1.html
+  benh: ["Bệnh do vi rút Nipah | Nipah"]
+- so: 5642/QĐ-BYT
+  ngay: 31/12/2015
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm
+  ck: Truyền nhiễm
+  xm: true
+  nguon: https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf
+  ghi_chu: Một số bài (cúm mùa, sốt rét kháng thuốc...) có thể đã có văn bản riêng mới hơn; xem danh mục.
+  benh:
+    - "Viêm não do vi rút Herpes simplex | HSV, viêm não herpes"
+    - "Viêm màng não nhiễm khuẩn | viêm màng não mủ, VMN"
+    - "Thủy đậu | varicella, trái rạ"
+    - "Uốn ván | tetanus"
+    - "Sốt rét kháng thuốc | malaria"
+    - "Thương hàn | typhoid, Salmonella"
+    - "Lỵ trực khuẩn | Shigella"
+    - "Viêm màng não tăng bạch cầu ái toan | eosinophilic meningitis"
+    - "Sốt mò | scrub typhus, Orientia, Rickettsia"
+    - "Nhiễm trùng da và mô mềm | viêm mô tế bào, cellulitis"
+    - "Dịch hạch | plague"
+    - "Tiêu chảy do vi khuẩn | tiêu chảy nhiễm khuẩn"
+    - "Nhiễm khuẩn huyết | sepsis, nhiễm trùng huyết"
+- so: 2699/QĐ-BYT
+  ngay: 26/06/2020
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh sốt rét
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Sốt rét | malaria, Plasmodium"]
+- so: 2957/QĐ-BYT
+  ngay: 10/07/2020
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh bạch hầu
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Bạch hầu | diphtheria"]
+- so: 6101/QĐ-BYT
+  ngay: 30/12/2019
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh Whitmore
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Bệnh Whitmore | melioidosis, Burkholderia pseudomallei"]
+- so: 2099/QĐ-BYT
+  ngay: 29/07/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh đậu mùa khỉ ở người
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Đậu mùa khỉ | mpox, monkeypox"]
+- so: 3429/QĐ-BYT
+  ngay: 14/07/2021
+  ten: Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn
+  ck: Truyền nhiễm
+  xm: true
+  nguon: https://kcb.vn/phac-do/quyet-dinh-so-3429-qd-byt-ngay-14-7-2021-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-nhiem-nam-.html
+  benh: ["Nhiễm nấm xâm lấn | Candida, Aspergillus, nấm"]
+- so: 5968/QĐ-BYT
+  ngay: 31/12/2021
+  ten: Hướng dẫn điều trị và chăm sóc HIV/AIDS
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["HIV/AIDS | HIV, AIDS, ARV"]
+- so: 162/QĐ-BYT
+  moi: true
+  ngay: 19/01/2024
+  ten: Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao
+  ck: Truyền nhiễm
+  xm: true
+  nguon: https://thuviennhadat.vn/van-ban-phap-luat-viet-nam/quyet-dinh-162-qd-byt-2024-tai-lieu-huo%CC%81ng-da%CC%83n-chan-doan-dieu-tri-va-du-phong-benh-lao-596460.html
+  benh: ["Lao | tuberculosis, TB, lao phổi, lao tiềm ẩn"]
+- so: 3875/QĐ-BYT
+  ngay: 07/09/2020
+  ten: Hướng dẫn tạm thời chẩn đoán, điều trị ngộ độc Botulinum
+  ck: Hồi sức cấp cứu, chống độc
+  xm: false
+  benh: ["Ngộ độc Botulinum | botulism, Clostridium botulinum"]
+- so: 250/QĐ-BYT
+  ngay: 28/01/2022
+  ten: Hướng dẫn chẩn đoán và điều trị COVID-19
+  ck: Truyền nhiễm
+  xm: false
+  ghi_chu: Có nhiều văn bản sửa đổi; cần kiểm tra văn bản COVID-19 mới nhất.
+  benh: ["COVID-19 | SARS-CoV-2, corona"]
+- so: 439/QĐ-BYT
+  ngay: 05/02/2016
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Zika
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Bệnh do vi rút Zika | Zika"]
+- so: 4600/QĐ-BYT
+  ngay: 05/11/2014
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh do vi rút Ebola
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Bệnh do vi rút Ebola | Ebola"]
+- so: 3014/QĐ-BYT
+  ngay: 13/08/2014
+  ten: Hướng dẫn chẩn đoán, điều trị hội chứng viêm đường hô hấp vùng Trung Đông do vi rút Corona (MERS-CoV)
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["MERS-CoV | hội chứng hô hấp Trung Đông"]
+- so: 1176/QĐ-BYT
+  ngay: 10/04/2013
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng lây nhiễm cúm A (H7N9) ở người
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Cúm A (H7N9) | cúm gia cầm, H7N9"]
+- so: 5464/QĐ-BYT
+  ngay: 31/12/2014
+  ten: Hướng dẫn chẩn đoán, xử trí và phòng lây nhiễm cúm A (H5N6) ở người
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Cúm A (H5N6) | cúm gia cầm, H5N6"]
+- so: 2354/QĐ-BYT
+  ngay: 04/07/2013
+  ten: Hướng dẫn chẩn đoán và điều trị Rubella
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Rubella | sởi Đức"]
+- so: 4178/QĐ-BYT
+  ngay: 31/10/2007
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh tả
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Tả | cholera, Vibrio cholerae"]
+- so: 4991/QĐ-BYT
+  ngay: 14/12/2012
+  ten: Hướng dẫn chẩn đoán, điều trị bệnh viêm não, màng não do đơn bào Naegleria fowleri
+  ck: Truyền nhiễm
+  xm: false
+  benh: ["Viêm não màng não do Naegleria fowleri | amip ăn não"]
+- so: 1172/QĐ-BYT
+  ngay: 13/05/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá gan nhỏ
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Sán lá gan nhỏ | Clonorchis, Opisthorchis"]
+- so: 1203/QĐ-BYT
+  ngay: 16/05/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá gan lớn
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Sán lá gan lớn | Fasciola"]
+- so: 1202/QĐ-BYT
+  ngay: 16/05/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán dây
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Sán dây | Taenia"]
+- so: 1383/QĐ-BYT
+  ngay: 30/05/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng sán dây lợn
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Ấu trùng sán dây lợn | cysticercosis, sán lợn"]
+- so: 1384/QĐ-BYT
+  ngay: 30/05/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh giun lươn
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Giun lươn | Strongyloides"]
+- so: 1385/QĐ-BYT
+  ngay: 30/05/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đũa chó/mèo
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Ấu trùng giun đũa chó mèo | Toxocara"]
+- so: 1572/QĐ-BYT
+  ngay: 17/06/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá ruột nhỏ
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Sán lá ruột nhỏ"]
+- so: 1573/QĐ-BYT
+  ngay: 17/06/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá phổi
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Sán lá phổi | Paragonimus"]
+- so: 1574/QĐ-BYT
+  ngay: 17/06/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đầu gai
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Ấu trùng giun đầu gai | Gnathostoma"]
+- so: 1803/QĐ-BYT
+  ngay: 30/06/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh viêm da do ấu trùng giun móc chó/mèo ở người
+  ck: Ký sinh trùng
+  xm: false
+  benh: ["Viêm da do ấu trùng giun móc chó mèo | larva migrans"]
+
+- so: 2131/QĐ-BYT
+  moi: true
+  ngay: 14/07/2026
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính
+  ck: Hô hấp
+  xm: true
+  thay: ["2767/QĐ-BYT (04/07/2023)"]
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-2131-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-phoi-tac-nghen-man-tinh-441140-d1.html
+  benh: ["Bệnh phổi tắc nghẽn mạn tính | COPD, BPTNMT"]
+- so: 2147/QĐ-BYT
+  moi: true
+  ngay: 15/07/2026
+  ten: Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn
+  ck: Hô hấp
+  xm: true
+  thay: ["4815/QĐ-BYT (20/11/2020)"]
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-2147-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-phoi-mac-phai-cong-dong-440770-d1.html
+  benh: ["Viêm phổi mắc phải cộng đồng ở người lớn | CAP, viêm phổi"]
+- so: 1851/QĐ-BYT
+  ngay: 24/04/2020
+  ten: Hướng dẫn chẩn đoán và điều trị hen phế quản người lớn và trẻ em ≥ 12 tuổi
+  ck: Hô hấp
+  xm: false
+  benh: ["Hen phế quản người lớn | hen, asthma"]
+- so: 4235/QĐ-BYT
+  ngay: 31/10/2012
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh hô hấp
+  ck: Hô hấp
+  xm: false
+  muc_luc: false
+  benh: []
+
+- so: 3192/QĐ-BYT
+  ngay: 31/08/2010
+  ten: Hướng dẫn chẩn đoán và điều trị tăng huyết áp
+  ck: Tim mạch
+  xm: true
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-3192-qd-byt-bo-y-te-84669-d1.html
+  ghi_chu: Chưa tìm thấy văn bản BYT thay thế (kiểm tra 12/2026).
+  chi_tiet: tim-mach/tang-huyet-ap.md
+  benh: ["Tăng huyết áp | THA, cao huyết áp, hypertension"]
+- so: 1857/QĐ-BYT
+  ngay: 05/07/2022
+  ten: Hướng dẫn chẩn đoán và điều trị suy tim cấp và mạn
+  ck: Tim mạch
+  xm: true
+  nguon: https://kcb.vn/phac-do/quyet-dinh-1857-qd-byt-ngay-05-07-2022-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-suy-tim-cap-.html
+  benh: ["Suy tim cấp và mạn | heart failure, suy tim"]
+- so: 2248/QĐ-BYT
+  ngay: 19/05/2023
+  ten: Hướng dẫn chẩn đoán và điều trị hội chứng mạch vành mạn
+  ck: Tim mạch
+  xm: true
+  nguon: https://vnras.com/quyet-dinh-so-2248-qd-byt-ngay-19-thang-5-nam-2023-cua-bo-y-te-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-hoi-chung-mach-vanh-man/
+  benh: ["Hội chứng mạch vành mạn | CCS, đau thắt ngực ổn định, bệnh mạch vành"]
+- so: 2187/QĐ-BYT
+  ngay: 03/06/2019
+  ten: Hướng dẫn chẩn đoán và xử trí hội chứng mạch vành cấp
+  ck: Tim mạch
+  xm: false
+  benh: ["Hội chứng mạch vành cấp | ACS, nhồi máu cơ tim, NMCT, STEMI, NSTEMI"]
+- so: 2475/QĐ-BYT
+  ngay: 09/09/2022
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh động mạch chi dưới
+  ck: Tim mạch
+  xm: false
+  benh: ["Bệnh động mạch ngoại biên | PAD, bệnh động mạch chi dưới"]
+- so: 3908/QĐ-BYT
+  ngay: 20/10/2023
+  ten: Hướng dẫn điều trị dự phòng thuyên tắc huyết khối tĩnh mạch
+  ck: Tim mạch
+  xm: true
+  nguon: https://kcb.vn/phac-do/quyet-dinh-3908-qd-byt-cua-bo-y-te-ngay-20-10-2023-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-dieu-tri-du-phong-thuy.html
+  benh: ["Dự phòng thuyên tắc huyết khối tĩnh mạch | VTE, DVT, huyết khối tĩnh mạch sâu, thuyên tắc phổi"]
+
+- so: 3312/QĐ-BYT
+  moi: true
+  ngay: 05/11/2024
+  ten: Hướng dẫn chẩn đoán và điều trị đột quỵ não
+  ck: Thần kinh
+  xm: true
+  thay: ["5331/QĐ-BYT (23/12/2020)"]
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-3312-qd-byt-2024-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-dot-quy-nao-397568-d1.html
+  benh: ["Đột quỵ não | tai biến mạch máu não, nhồi máu não, xuất huyết não, stroke"]
+
+- so: 5481/QĐ-BYT
+  ngay: 30/12/2020
+  ten: Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2
+  ck: Nội tiết
+  xm: true
+  nguon: https://caselaw.vn/van-ban-phap-luat/369321-quyet-dinh-so-5481-qd-byt-ngay-30-12-2020-ve-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-dai-thao-duong-tip-2-ban-hanh-boi-bo-truong-bo-y-te
+  ghi_chu: Được sửa đổi, bổ sung ngày 23/02/2021.
+  chi_tiet: noi-tiet/dai-thao-duong-tip-2.md
+  benh: ["Đái tháo đường típ 2 | ĐTĐ, DTD, tiểu đường, diabetes, T2DM"]
+- so: 3087/QĐ-BYT
+  ngay: 16/07/2020
+  ten: Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường
+  ck: Nội tiết
+  xm: false
+  benh: ["Tiền đái tháo đường | prediabetes, tiền tiểu đường"]
+- so: 3879/QĐ-BYT
+  ngay: 30/09/2014
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa
+  ck: Nội tiết
+  xm: false
+  muc_luc: false
+  benh: []
+
+- so: 2388/QĐ-BYT
+  moi: true
+  ngay: 12/08/2024
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh thận mạn và một số bệnh lý thận
+  ck: Thận – tiết niệu
+  xm: true
+  nguon: https://kcb.vn/phac-do/quyet-dinh-so-2388-qd-byt-ngay-12-8-2024-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-benh-than-.html
+  muc_luc: false
+  benh: ["Bệnh thận mạn | CKD, suy thận mạn"]
+- so: 3931/QĐ-BYT
+  ngay: 21/09/2015
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh về thận – tiết niệu
+  ck: Thận – tiết niệu
+  xm: false
+  muc_luc: false
+  benh: []
+
+- so: 1832/QĐ-BYT
+  ngay: 01/07/2022
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học
+  ck: Huyết học
+  xm: true
+  thay: ["1494/QĐ-BYT (22/04/2015)"]
+  nguon: https://caselaw.vn/van-ban-phap-luat/508729-quyet-dinh-so-1832-qd-byt-ngay-01-07-2022-cua-bo-truong-bo-y-te-ve-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-mot-so-benh-ly-huyet-hoc
+  benh:
+    - "Thiếu máu: phân loại, chẩn đoán, điều trị | anemia"
+    - "Thiếu máu thiếu sắt | IDA, thiếu sắt"
+    - "Bệnh huyết sắc tố (thalassemia) | thalassemia, tan máu bẩm sinh"
+    - "Suy tủy xương | aplastic anemia"
+    - "Đái huyết sắc tố kịch phát ban đêm | PNH"
+    - "Thiếu máu tan máu tự miễn | AIHA"
+    - "Hội chứng Evans | Evans"
+    - "Giảm tiểu cầu miễn dịch nguyên phát | ITP, xuất huyết giảm tiểu cầu"
+    - "Rối loạn chức năng tiểu cầu"
+    - "Đông máu rải rác trong lòng mạch | DIC"
+    - "Hội chứng antiphospholipid | APS, kháng phospholipid"
+    - "Hemophilia mắc phải"
+    - "Bệnh von Willebrand | vWD"
+    - "Rối loạn chảy máu bẩm sinh hiếm gặp"
+    - "Hội chứng TTP-HUS | TTP, HUS, ban xuất huyết giảm tiểu cầu huyết khối"
+    - "Hội chứng thực bào tế bào máu | HLH, thực bào máu, hemophagocytic"
+    - "Sốt giảm bạch cầu hạt | febrile neutropenia, sốt giảm bạch cầu trung tính"
+    - "Hồi sức huyết học"
+    - "Nhiễm nấm xâm nhập ở bệnh nhân huyết học | nấm"
+    - "Lơ xê mi cấp | bạch cầu cấp, AML, ALL, leukemia"
+    - "Lơ xê mi lympho cấp ở trẻ em | ALL trẻ em"
+    - "Lơ xê mi tủy cấp ở trẻ em | AML trẻ em"
+    - "Lơ xê mi tủy mạn | CML, bạch cầu tủy mạn"
+    - "Lơ xê mi tủy-mono mạn | CMML"
+    - "Đa hồng cầu nguyên phát | PV, polycythemia vera"
+    - "Tăng tiểu cầu tiên phát | ET"
+    - "Xơ tủy nguyên phát | PMF, myelofibrosis"
+    - "Hội chứng rối loạn sinh tủy | MDS"
+    - "U lympho Hodgkin | Hodgkin lymphoma"
+    - "U lympho không Hodgkin | NHL, lymphoma"
+    - "U lympho Hodgkin ở trẻ em"
+    - "U lympho không Hodgkin ở trẻ em"
+    - "Lơ xê mi lympho mạn | CLL"
+    - "Lơ xê mi tế bào tóc | hairy cell leukemia"
+    - "Lơ xê mi tế bào plasma | PCL"
+    - "Bệnh Waldenström | macroglobulinemia"
+    - "Đa u tủy xương | multiple myeloma, đa u tủy"
+    - "U plasma đơn độc | plasmacytoma"
+    - "Chỉ định sử dụng máu và chế phẩm máu | truyền máu"
+    - "Gạn tách thành phần máu trong điều trị | apheresis"
+    - "Xử trí tai biến truyền máu | phản ứng truyền máu"
+    - "Ghép tế bào gốc tự thân | ghép tủy"
+    - "Ghép tế bào gốc đồng loài | ghép tủy"
+  chi_tiet_map:
+    "Hội chứng thực bào tế bào máu": huyet-hoc/hoi-chung-thuc-bao-mau.md
+- so: 4984/QĐ-BYT
+  ngay: 16/09/2016
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh Hemophilia (sửa đổi)
+  ck: Huyết học
+  xm: false
+  benh: ["Hemophilia | hemophilia A, hemophilia B, máu khó đông"]
+
+- so: 1514/QĐ-BYT
+  ngay: 01/04/2020
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh ung bướu
+  ck: Ung bướu
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 3127/QĐ-BYT
+  ngay: 17/07/2020
+  ten: Hướng dẫn chẩn đoán và điều trị ung thư dạ dày
+  ck: Ung bướu
+  xm: false
+  benh: ["Ung thư dạ dày | gastric cancer"]
+- so: 3128/QĐ-BYT
+  ngay: 17/07/2020
+  ten: Hướng dẫn chẩn đoán và điều trị ung thư vú
+  ck: Ung bướu
+  xm: true
+  nguon: https://kcb.vn/phac-do/quyet-dinh-so-3128-qd_byt-ngay-17-thang-07-nam-2020-ve-viec-.html
+  benh: ["Ung thư vú | breast cancer"]
+- so: 3129/QĐ-BYT
+  ngay: 17/07/2020
+  ten: Hướng dẫn chẩn đoán và điều trị ung thư biểu mô tế bào gan
+  ck: Ung bướu
+  xm: true
+  nguon: https://kcb.vn/phac-do/quyet-dinh-so-3129-qd-byt-ngay-17-thang-07-nam-2020-ve-viec-.html
+  benh: ["Ung thư biểu mô tế bào gan | HCC, ung thư gan"]
+- so: 3130/QĐ-BYT
+  ngay: 17/07/2020
+  ten: Hướng dẫn chẩn đoán và điều trị ung thư tuyến tiền liệt
+  ck: Ung bướu
+  xm: true
+  nguon: https://kcb.vn/phac-do/quyet-dinh-so-3130-qd-byt-ngay-17-thang-07-nam-2020-ve-viec-.html
+  benh: ["Ung thư tuyến tiền liệt | prostate cancer"]
+- so: 2549/QĐ-BYT
+  ngay: 19/04/2018
+  ten: Hướng dẫn chẩn đoán và điều trị ung thư đại – trực tràng
+  ck: Ung bướu
+  xm: false
+  benh: ["Ung thư đại trực tràng | colorectal cancer, ung thư ruột"]
+- so: 4825/QĐ-BYT
+  ngay: 06/08/2018
+  ten: Hướng dẫn chẩn đoán và điều trị ung thư phổi không tế bào nhỏ
+  ck: Ung bướu
+  xm: false
+  ghi_chu: Có văn bản sửa đổi 1248/QĐ-BYT (04/04/2019).
+  benh: ["Ung thư phổi không tế bào nhỏ | NSCLC, ung thư phổi"]
+
+- so: 361/QĐ-BYT
+  ngay: 25/01/2014
+  ten: Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp
+  ck: Cơ xương khớp
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 3592/QĐ-BYT
+  moi: true
+  ngay: 20/11/2026
+  ten: Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng
+  ck: Dị ứng – Miễn dịch
+  xm: true
+  thay: ["3942/QĐ-BYT (02/10/2014)"]
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html
+  muc_luc: false
+  benh: []
+- so: 51/2017/TT-BYT
+  ngay: 29/12/2017
+  ten: Thông tư hướng dẫn phòng, chẩn đoán và xử trí phản vệ
+  ck: Dị ứng – Miễn dịch
+  xm: false
+  benh: ["Phản vệ | anaphylaxis, sốc phản vệ"]
+
+- so: 1493/QĐ-BYT
+  ngay: 22/04/2015
+  ten: Hướng dẫn chẩn đoán và xử trí hồi sức tích cực
+  ck: Hồi sức cấp cứu, chống độc
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 3610/QĐ-BYT
+  ngay: 31/08/2015
+  ten: Hướng dẫn chẩn đoán và xử trí ngộ độc
+  ck: Hồi sức cấp cứu, chống độc
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 5152/QĐ-BYT
+  ngay: 12/12/2014
+  ten: Hướng dẫn chẩn đoán và điều trị rắn lục xanh đuôi đỏ cắn
+  ck: Hồi sức cấp cứu, chống độc
+  xm: false
+  benh: ["Rắn lục xanh đuôi đỏ cắn | rắn cắn"]
+- so: 1548/QĐ-BYT
+  ngay: 10/05/2012
+  ten: Hướng dẫn chẩn đoán và điều trị ngộ độc chì
+  ck: Hồi sức cấp cứu, chống độc
+  xm: false
+  benh: ["Ngộ độc chì | lead poisoning"]
+
+- so: 315/QĐ-BYT
+  ngay: 29/01/2015
+  ten: Hướng dẫn chẩn đoán và điều trị các bệnh sản phụ khoa
+  ck: Sản phụ khoa
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 1154/QĐ-BYT
+  moi: true
+  ngay: 04/05/2024
+  ten: Hướng dẫn sàng lọc, chẩn đoán và xử trí tăng huyết áp ở phụ nữ mang thai, tiền sản giật và sản giật
+  ck: Sản phụ khoa
+  xm: true
+  thay: ["1911/QĐ-BYT (19/04/2021)"]
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-1154-qd-byt-2024-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-xu-tri-tang-huyet-ap-o-phu-nu-mang-thai-393881-d1.html
+  benh: ["Tăng huyết áp thai kỳ, tiền sản giật, sản giật | TSG, preeclampsia, THA thai kỳ"]
+- so: 5306/QĐ-BYT
+  ngay: 07/11/2019
+  ten: Hướng dẫn chẩn đoán và điều trị lạc nội mạc tử cung
+  ck: Sản phụ khoa
+  xm: false
+  benh: ["Lạc nội mạc tử cung | endometriosis"]
+
+- so: 3312/QĐ-BYT (2015)
+  ngay: 07/08/2015
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em
+  ck: Nhi khoa
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 4888/QĐ-BYT
+  ngay: 12/09/2016
+  ten: Hướng dẫn chẩn đoán và điều trị hen trẻ em dưới 5 tuổi
+  ck: Nhi khoa
+  xm: false
+  benh: ["Hen trẻ em dưới 5 tuổi | hen, asthma trẻ em"]
+- so: 4487/QĐ-BYT
+  ngay: 18/08/2016
+  ten: Hướng dẫn điều trị suy dinh dưỡng cấp tính ở trẻ em từ 0 đến 72 tháng tuổi
+  ck: Nhi khoa
+  xm: false
+  benh: ["Suy dinh dưỡng cấp tính ở trẻ em | SDD, malnutrition"]
+- so: 2322/QĐ-BYT
+  ngay: 30/06/2016
+  ten: Hướng dẫn chẩn đoán và xử trí bệnh viêm não cấp do vi rút ở trẻ em
+  ck: Nhi khoa
+  xm: false
+  benh: ["Viêm não cấp do vi rút ở trẻ em | viêm não Nhật Bản"]
+- so: 1862/QĐ-BYT
+  ngay: 06/07/2022
+  ten: Hướng dẫn chẩn đoán và can thiệp cho trẻ có rối loạn phổ tự kỷ
+  ck: Nhi khoa
+  xm: false
+  benh: ["Rối loạn phổ tự kỷ | tự kỷ, autism, ASD"]
+
+- so: 2058/QĐ-BYT
+  ngay: 14/05/2020
+  ten: Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp
+  ck: Tâm thần
+  xm: false
+  muc_luc: false
+  benh: []
+
+- so: 40/QĐ-BYT
+  ngay: 11/01/2015
+  ten: Hướng dẫn chẩn đoán và điều trị các bệnh về mắt
+  ck: Mắt
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 7328/QĐ-BYT
+  ngay: 10/12/2018
+  ten: Hướng dẫn chẩn đoán và điều trị đục thủy tinh thể
+  ck: Mắt
+  xm: false
+  benh: ["Đục thủy tinh thể | cataract, cườm khô"]
+- so: 4928/QĐ-BYT
+  ngay: 22/10/2019
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh dịch kính võng mạc
+  ck: Mắt
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 2558/QĐ-BYT
+  ngay: 20/09/2022
+  ten: Hướng dẫn chẩn đoán, điều trị và quản lý bệnh võng mạc đái tháo đường
+  ck: Mắt
+  xm: false
+  benh: ["Bệnh võng mạc đái tháo đường | diabetic retinopathy"]
+
+- so: 75/QĐ-BYT
+  ngay: 13/01/2015
+  ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
+  ck: Da liễu
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 5186/QĐ-BYT
+  ngay: 09/11/2021
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh giang mai
+  ck: Da liễu
+  xm: false
+  benh: ["Giang mai | syphilis, Treponema pallidum"]
+- so: 5165/QĐ-BYT
+  ngay: 09/11/2021
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh lậu
+  ck: Da liễu
+  xm: false
+  benh: ["Lậu | gonorrhea, Neisseria gonorrhoeae"]
+- so: 5169/QĐ-BYT
+  ngay: 09/11/2021
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh do Chlamydia trachomatis
+  ck: Da liễu
+  xm: false
+  benh: ["Nhiễm Chlamydia trachomatis | chlamydia"]
+- so: 5183/QĐ-BYT
+  ngay: 09/11/2021
+  ten: Hướng dẫn chẩn đoán và điều trị nhiễm Herpes simplex sinh dục
+  ck: Da liễu
+  xm: false
+  benh: ["Herpes sinh dục | HSV, herpes simplex"]
+- so: 5185/QĐ-BYT
+  ngay: 09/11/2021
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh sùi mào gà
+  ck: Da liễu
+  xm: false
+  benh: ["Sùi mào gà | HPV, mụn cóc sinh dục"]
+
+- so: 5643/QĐ-BYT
+  ngay: 31/12/2015
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh về tai mũi họng
+  ck: Tai mũi họng
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 3108/QĐ-BYT
+  ngay: 28/07/2015
+  ten: Hướng dẫn chẩn đoán và điều trị một số bệnh về răng hàm mặt
+  ck: Răng hàm mặt
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 3109/QĐ-BYT
+  ngay: 19/08/2014
+  ten: Hướng dẫn chẩn đoán và điều trị chuyên ngành phục hồi chức năng
+  ck: Phục hồi chức năng
+  xm: false
+  muc_luc: false
+  benh: []
+
+- so: 5904/QĐ-BYT
+  ngay: 20/12/2019
+  ten: Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã
+  ck: Y tế cơ sở
+  xm: false
+  muc_luc: false
+  benh: []
+- so: 2730/QĐ-BYT
+  ngay: "2026"
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại – Tập III
+  ck: Y học cổ truyền
+  xm: false
+  ghi_chu: Ngày ban hành cụ thể chưa đối chiếu.
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-2730-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-theo-y-hoc-co-truyen-445612-d1.html
+  muc_luc: false
+  benh: []
+- so: 3991/QĐ-BYT
+  ngay: "2025"
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại – Tập II
+  ck: Y học cổ truyền
+  xm: false
+  ghi_chu: Ngày ban hành cụ thể chưa đối chiếu.
+  nguon: https://luatvietnam.vn/y-te/quyet-dinh-3991-qd-byt-2025-huong-dan-chan-doan-va-dieu-tri-benh-theo-y-hoc-co-truyen-ket-hop-hien-dai-422640-d1.html
+  muc_luc: false
+  benh: []

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  <link rel="manifest" href="{{ 'manifest.webmanifest' | url }}">
+  <meta name="theme-color" content="#042C53">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Phác đồ BYT">
+  <link rel="apple-touch-icon" href="{{ 'assets/icons/icon-192.png' | url }}">
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("{{ 'sw.js' | url }}");
+      });
+    }
+  </script>
+{% endblock %}
+{% block content %}
+  {{ super() }}
+  {% if page and not page.is_homepage %}
+  <div class="pd-report">
+    <a class="md-button" target="_blank" rel="noopener"
+       href="https://github.com/hoanganvc0001-art/BYT-by-JSP/issues/new?template=bao-loi.yml&title={{ ('[Báo lỗi] ' ~ page.title) | urlencode }}&trang={{ (config.site_url ~ page.url) | urlencode }}">
+      Báo lỗi nội dung trang này
+    </a>
+  </div>
+  {% endif %}
+{% endblock %}

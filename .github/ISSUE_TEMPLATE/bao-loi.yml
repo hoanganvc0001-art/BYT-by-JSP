@@ -1,0 +1,34 @@
+name: Báo lỗi nội dung
+description: Báo sai sót so với văn bản gốc của Bộ Y tế, hoặc văn bản đã có bản mới
+title: "[Báo lỗi] "
+labels: ["bao-loi"]
+body:
+  - type: input
+    id: trang
+    attributes:
+      label: Trang bị lỗi (link)
+    validations:
+      required: true
+  - type: dropdown
+    id: loai
+    attributes:
+      label: Loại lỗi
+      options:
+        - Nội dung khác văn bản gốc
+        - Đã có văn bản BYT mới hơn
+        - Sai số quyết định / ngày ban hành
+        - Lỗi hiển thị / khó dùng
+        - Khác
+    validations:
+      required: true
+  - type: textarea
+    id: mo_ta
+    attributes:
+      label: Mô tả
+      description: Ghi rõ đoạn sai và nội dung đúng.
+    validations:
+      required: true
+  - type: input
+    id: nguon
+    attributes:
+      label: Nguồn đối chiếu (số QĐ, trang, link)

@@ -1,0 +1,52 @@
+site_name: Phác đồ BYT
+site_description: Tổng hợp phác đồ chẩn đoán và điều trị theo hướng dẫn của Bộ Y tế Việt Nam
+docs_dir: docs
+site_url: https://hoanganvc0001-art.github.io/BYT-by-JSP/
+repo_url: https://github.com/hoanganvc0001-art/BYT-by-JSP
+repo_name: BYT-by-JSP
+theme:
+  name: material
+  custom_dir: overrides
+  favicon: assets/icons/icon-192.png
+  logo: assets/icons/icon-192.png
+  language: vi
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.instant
+    - navigation.top
+    - navigation.indexes
+    - toc.follow
+    - search.suggest
+    - search.highlight
+  palette:
+    primary: custom
+    accent: custom
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+plugins:
+  - search:
+      lang: en
+hooks:
+  - hooks/gen.py
+extra_css:
+  - stylesheets/extra.css
+extra_javascript:
+  - javascripts/tra-cuu.js
+nav:
+  - Tra cứu: index.md
+  - Chuyên khoa: chuyen-khoa/index.md
+  - Danh mục văn bản BYT: nguon-tham-khao.md
+  - Trang đã nhập nội dung:
+      - Sốt xuất huyết Dengue: truyen-nhiem/sot-xuat-huyet-dengue.md
+      - Đái tháo đường típ 2: noi-tiet/dai-thao-duong-tip-2.md
+      - Tăng huyết áp: tim-mach/tang-huyet-ap.md
+      - Hội chứng thực bào máu: huyet-hoc/hoi-chung-thuc-bao-mau.md
+  - Quy tắc đóng góp: dong-gop.md
