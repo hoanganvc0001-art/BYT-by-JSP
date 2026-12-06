@@ -6,11 +6,13 @@
 # muc_luc: false = văn bản nhiều bệnh nhưng chưa nhập mục lục.
 
 - so: 2760/QĐ-BYT
+  moi: true
+  thay: ["3705/QĐ-BYT (22/08/2019)"]
   ngay: 04/07/2023
   ten: Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue
   ck: Truyền nhiễm
   xm: true
-  nguon: https://cdn.haiphong.gov.vn/gov-hpg/SiteFolders/Root/6458/tintuc/2024/6/cap-nhat-chan-doan-va-dieu-tri-dhf-qd-2670-2023.pdf
+  nguon: https://soyte.laichau.gov.vn/upload/81345/20230721/2760_QD-BYT_b2ef21fbba.pdf
   chi_tiet: truyen-nhiem/sot-xuat-huyet-dengue.md
   benh: ["Sốt xuất huyết Dengue | SXH, SXHD, dengue, sốt xuất huyết"]
 - so: 292/QĐ-BYT
