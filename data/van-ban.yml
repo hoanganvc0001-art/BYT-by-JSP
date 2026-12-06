@@ -38,6 +38,7 @@
   moi: true
   ngay: 03/06/2025
   ten: Hướng dẫn chẩn đoán và điều trị cúm mùa
+  chi_tiet: truyen-nhiem/cum-mua.md
   ck: Truyền nhiễm
   xm: true
   nguon: https://bvdkbaclieu.gov.vn/van-ban-phap-quy/quyet-dinh-1840-qd-byt-2025-cua-bo-y-te-ve-viec-ban-hanh-tai.html
@@ -138,12 +139,14 @@
   xm: true
   nguon: https://hethongphapluat.com/quyet-dinh-6101-qd-byt-nam-2019-ve-huong-dan-chan-doan-dieu-tri-benh-whitmore-do-bo-y-te-ban-hanh.html
   benh: ["Bệnh Whitmore | melioidosis, Burkholderia pseudomallei"]
-- so: 2099/QĐ-BYT
-  ngay: 29/07/2022
-  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh đậu mùa khỉ ở người
+- so: 465/QĐ-BYT
+  chi_tiet: truyen-nhiem/mpox.md
+  ngay: 29/02/2024
+  ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh Mpox (đậu mùa khỉ) ở người
   ck: Truyền nhiễm
-  xm: false
-  benh: ["Đậu mùa khỉ | mpox, monkeypox"]
+  xm: true
+  thay: ["2099/QĐ-BYT (29/07/2022)"]
+  benh: ["Mpox (đậu mùa khỉ) | monkeypox, đậu mùa khỉ"]
 - so: 3429/QĐ-BYT
   chi_tiet: truyen-nhiem/nhiem-nam-xam-lan.md
   ngay: 14/07/2021
@@ -542,9 +545,48 @@
   ngay: 25/01/2014
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp
   ck: Cơ xương khớp
-  xm: false
-  muc_luc: false
-  benh: []
+  xm: true
+  ghi_chu: Đã đối chiếu số QĐ, ngày và mục lục với file PDF (218 trang) người dùng cung cấp 06/12/2026. Chưa xác minh có bản mới hơn cho từng bệnh.
+  benh:
+    - "Viêm khớp dạng thấp | VKDT, RA"
+    - "Lupus ban đỏ hệ thống (cơ xương khớp)"
+    - "Xơ cứng bì toàn thể"
+    - "Bệnh Still ở người lớn"
+    - "Viêm da cơ và viêm đa cơ"
+    - "Viêm màng hoạt dịch khớp gối mạn tính không đặc hiệu"
+    - "Viêm cột sống dính khớp | VCSDK, AS"
+    - "Viêm khớp phản ứng"
+    - "Viêm khớp vảy nến"
+    - "Viêm khớp thiếu niên tự phát thể đa khớp"
+    - "Viêm khớp thiếu niên tự phát thể viêm cột sống dính khớp"
+    - "Viêm khớp thiếu niên tự phát thể hệ thống"
+    - "Viêm khớp thiếu niên tự phát thể viêm khớp vảy nến"
+    - "Viêm màng hoạt dịch khớp háng thoáng qua"
+    - "Gút | gout, acid uric"
+    - "Viêm khớp nhiễm khuẩn"
+    - "Viêm cơ, áp xe cơ nhiễm khuẩn"
+    - "Viêm xương tủy nhiễm khuẩn"
+    - "Nhiễm khuẩn da và mô mềm (cơ xương khớp)"
+    - "Hồng ban nút (cơ xương khớp)"
+    - "Loạn dưỡng cơ tiến triển"
+    - "Nhược cơ"
+    - "Thoái hóa khớp gối | THK gối, OA"
+    - "U sụn màng hoạt dịch"
+    - "Thoái hóa cột sống thắt lưng"
+    - "Hội chứng đau thắt lưng"
+    - "Đau thần kinh tọa"
+    - "Thoái hóa cột sống cổ"
+    - "Hội chứng cổ - vai - cánh tay"
+    - "Viêm quanh khớp vai"
+    - "Viêm gân vùng mỏm trâm quay cổ tay"
+    - "Viêm gân gấp ngón tay (ngón tay lò xo)"
+    - "Viêm lồi cầu ngoài xương cánh tay"
+    - "Loãng xương | osteoporosis, DXA"
+    - "Hoại tử vô mạch chỏm xương đùi"
+    - "U tế bào khổng lồ"
+    - "U xương dạng xương"
+    - "Loạn sản xơ xương"
+    - "Ung thư di căn xương"
 - so: 3592/QĐ-BYT
   moi: true
   ngay: 20/11/2026
@@ -679,12 +721,113 @@
   xm: false
   benh: ["Bệnh võng mạc đái tháo đường | diabetic retinopathy"]
 
+- so: 4416/QĐ-BYT
+  ngay: 06/12/2023
+  ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
+  ck: Da liễu
+  xm: true
+  ghi_chu: Đã đối chiếu số QĐ, ngày và mục lục với file PDF có chữ ký số (474 trang) người dùng cung cấp 06/12/2026. File không kèm trang Quyết định nên chưa xác định văn bản này có chính thức thay thế QĐ 75/QĐ-BYT (2015) hay không.
+  benh:
+    - "Bệnh chốc"
+    - "Nhọt, áp xe da"
+    - "Viêm nang lông"
+    - "Hội chứng bong vảy da do tụ cầu"
+    - "Bệnh lao da"
+    - "Bệnh phong"
+    - "Phản ứng phong"
+    - "Phản ứng phong loại 1"
+    - "Phản ứng phong loại 2"
+    - "Bệnh ghẻ"
+    - "Viêm da do Demodex"
+    - "Bệnh lang ben"
+    - "Bệnh da do nấm sợi"
+    - "Bệnh da và niêm mạc do Candida"
+    - "Viêm âm hộ - âm đạo do nấm Candida"
+    - "Nấm da đầu, nấm râu, nấm tóc"
+    - "Nấm móng"
+    - "Bệnh zona"
+    - "Bệnh do Herpes simplex"
+    - "Bệnh thủy đậu"
+    - "Bệnh hạt cơm"
+    - "U mềm lây"
+    - "Bệnh lupus ban đỏ hệ thống"
+    - "Viêm da cơ"
+    - "Bệnh xơ cứng bì hệ thống"
+    - "Hội chứng trùng lắp"
+    - "Bệnh pemphigus"
+    - "Pemphigoid bọng nước"
+    - "Viêm da dạng herpes"
+    - "Bệnh IgA thành dải"
+    - "Viêm da tiếp xúc"
+    - "Viêm da cơ địa"
+    - "Viêm da tiếp xúc do ánh sáng"
+    - "Hồng ban đa dạng"
+    - "Hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc"
+    - "Sẩn ngứa"
+    - "Bệnh mày đay"
+    - "Hồng ban nút"
+    - "Bệnh áp tơ"
+    - "Viêm da dầu"
+    - "Vảy phấn hồng"
+    - "Vảy phấn đỏ nang lông"
+    - "Vảy nến thể thông thường"
+    - "Vảy nến thể mủ"
+    - "Vảy phấn dạng lichen"
+    - "Đỏ da toàn thân"
+    - "Bệnh lichen phẳng"
+    - "Bệnh giang mai"
+    - "Viêm âm đạo do trùng roi"
+    - "Bệnh lậu"
+    - "Nhiễm Herpes simplex sinh dục"
+    - "Bệnh do Chlamydia trachomatis"
+    - "Bệnh sùi mào gà"
+    - "Ung thư biểu mô tế bào đáy"
+    - "Ung thư biểu mô tế bào vảy"
+    - "Ung thư tế bào hắc tố"
+    - "Ung thư biểu mô tế bào vảy dương vật"
+    - "Bệnh Paget"
+    - "U ống tuyến mồ hôi"
+    - "Bớt hắc tố bẩm sinh"
+    - "Bớt sùi thượng bì"
+    - "U lympho b ở da"
+    - "U lympho t ở da"
+    - "U mạch máu trẻ em"
+    - "Bớt rượu vang"
+    - "U mạch sừng hóa"
+    - "Bệnh sarcoidose"
+    - "Dày sừng lòng bàn tay, bàn chân di truyền"
+    - "Ly thượng bì bọng nước bẩm sinh"
+    - "Bệnh khô da sắc tố"
+    - "U xơ thần kinh"
+    - "Dị sừng Darier"
+    - "Bệnh vảy cá"
+    - "Bệnh bạch biến"
+    - "Tăng sắc tố sau viêm"
+    - "Rám má"
+    - "U vàng"
+    - "Bệnh gai đen"
+    - "Viêm da đầu chi ruột"
+    - "Bệnh Pellagra"
+    - "Bệnh porphyrin da chậm"
+    - "Trứng cá"
+    - "Kén thượng bì"
+    - "Rụng tóc mảng"
+    - "Rụng tóc do nội tiết tố nam"
 - so: 75/QĐ-BYT
   ngay: 13/01/2015
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
   ck: Da liễu
   xm: false
   muc_luc: false
+  ghi_chu: Đã có tài liệu cùng tên mới hơn, QĐ 4416/QĐ-BYT ngày 06/12/2023; ưu tiên dùng bản 2023.
+  benh: []
+- so: 3805/QĐ-BYT
+  ngay: 25/09/2014
+  ten: Hướng dẫn quy trình kỹ thuật Nội khoa, chuyên ngành Tiêu hóa
+  ck: Tiêu hóa
+  xm: true
+  muc_luc: false
+  ghi_chu: Tài liệu quy trình kỹ thuật (98 quy trình, nội soi, siêu âm can thiệp, chọc dò...), không phải phác đồ chẩn đoán, điều trị bệnh. Đối chiếu với file PDF (296 trang) người dùng cung cấp 06/12/2026.
   benh: []
 - so: 5186/QĐ-BYT
   ngay: 09/11/2021
