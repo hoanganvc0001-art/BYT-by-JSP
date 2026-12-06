@@ -16,7 +16,105 @@ title: Nhiễm nấm xâm lấn
     - **Candida máu:** xuống thang sang fluconazol (thường sau 7 ngày) khi ổn định, chủng nhạy; điều trị **2 tuần sau cấy máu âm tính** và hết triệu chứng.
     - **Phụ nữ có thai nhiễm Cryptococcus:** an toàn nhất là amphotericin B lipid; flucytosin và fluconazol > 400 mg/ngày có thể gây dị tật.
 
-## Điều trị theo loại nấm
+## 1. Đại cương <small>(tr. 9–16)</small>
+
+- **Định nghĩa:** có mặt nấm sợi hoặc nấm men ở **mô sâu**, xác nhận bằng nuôi cấy hoặc mô bệnh học. Nấm máu và nấm phổi là hai thể phổ biến nhất.
+- **> 90% tử vong** do nấm thuộc 4 chi: ***Candida, Aspergillus, Cryptococcus, Pneumocystis***.
+- **Yếu tố suy giảm miễn dịch:** giảm bạch cầu, ghép tạng, HIV/AIDS, đẻ non, ức chế miễn dịch kéo dài, **kháng sinh phổ rộng**, hóa trị ung thư, suy giảm miễn dịch bẩm sinh.
+
+**Dịch tễ tại Việt Nam <small>(tr. 14)</small>:**
+
+| Nội dung | Số liệu trong văn bản |
+|---|---|
+| Candida máu | ~5/100.000 dân/năm; chủ yếu ***C. albicans* (39,9%)** và ***C. tropicalis* (39,2%)**; *C. glabrata* 7,8% |
+| Bạch Mai 2016 | Nấm chiếm 9,8% căn nguyên nhiễm khuẩn huyết; *C. albicans* 38,2%, *C. tropicalis* 36,1%, *C. parapsilosis* 14,5% |
+| Aspergillus xâm lấn | ~10% ở AML và bệnh máu ác tính khác; ghép phổi 4%, tim 6%, gan 4%, thận 0,5%; COPD nhập viện 3,9% |
+| *Talaromyces* | 4,4% người AIDS nhập viện (BV Nhiệt đới TP.HCM 2004–2009), gây 6,3% tử vong ở nhóm này |
+
+**Kháng thuốc tại Việt Nam <small>(tr. 15)</small>:** *C. albicans, C. glabrata, C. parapsilosis* từ máu còn nhạy cao với mọi nhóm. ***C. tropicalis* giảm nhạy fluconazol (67,1%) và voriconazol (46,7%)**. Các chủng *Candida* chính còn nhạy echinocandin. **Mọi *Aspergillus* đề kháng tự nhiên fluconazol và ketoconazol**; *C. krusei* đề kháng tự nhiên fluconazol.
+
+## 2. Chẩn đoán
+
+### Mức độ chắc chắn (EORTC/MSG 2008) <small>(tr. 17)</small>
+
+| Mức | Tiêu chí |
+|---|---|
+| **Chắc chắn** (proven) | Nấm trên mô bệnh học, hoặc cấy dịch vô khuẩn (+), hoặc **cấy máu (+) với *Candida*** |
+| **Nhiều khả năng** (probable) | Yếu tố nguy cơ + tiêu chuẩn lâm sàng + **huyết thanh hoặc PCR (+)** |
+| **Có thể** (possible) | Yếu tố nguy cơ + tiêu chuẩn lâm sàng |
+
+### Xét nghiệm <small>(tr. 17–19)</small>
+
+| Xét nghiệm | Điểm chính |
+|---|---|
+| **Cấy máu** | Tiêu chuẩn chắc chắn Candida máu; chỉ (+) ở **~50%** Candida xâm lấn. Lấy **≥ 10 ml/chai**, cấy hằng ngày và khi sốt. Cấy máu (+) *Aspergillus* hầu hết là **ngoại nhiễm** |
+| Cấy bệnh phẩm vô trùng | Mô sinh thiết, dịch màng phổi, dịch não tủy (+): chắc chắn |
+| Cấy đờm, dịch phế quản tìm *Aspergillus* | 3 môi trường (SDA, BHI, PDA), 30 và 37°C, 72 giờ; có giá trị khi kèm 1 kết quả khác (galactomannan, soi trực tiếp) |
+| **β-D-glucan** | Không đặc hiệu (Candida, Aspergillus, Pneumocystis…); giá trị cho Candida mô sâu không kèm nấm máu, nhất là **(+) 2 lần liên tiếp**. Dương giả: truyền chế phẩm máu, lọc máu, gạc phẫu thuật, piperacillin-tazobactam, ampicillin-clavulanat |
+| Mannan + anti-mannan | Đặc hiệu *Candida*; phối hợp: nhạy 83%, đặc hiệu 86% |
+| **Galactomannan** | Dùng nhiều nhất cho *Aspergillus*. (+) **2 lần liên tiếp** (huyết thanh hoặc dịch rửa phế quản), hoặc 1 lần kèm LFD, β-D-glucan, PCR, kháng thể. Ngưỡng 0,5: nhạy cao; ngưỡng 1: đặc hiệu cao |
+| PCR | Kỳ vọng nhất cho chẩn đoán sớm Candida. PCR *Aspergillus* (+) 2 lần giúp xác định. T2 Candida: PPV 91,7%, NPV 99,6%, kết quả 3–4 giờ |
+| **CT ngực** | Ưu tiên cho *Aspergillus*. Gợi ý cao (hiếm): **dấu quầng sáng (halo), liềm hơi**. Gợi ý trung bình: đông đặc sát màng phổi, nốt > 1 cm, cắt cụt mạch, hang, quầng sáng ngược, kính mờ, tràn dịch màng phổi |
+| Giải phẫu bệnh | Thấy nấm trong mô sinh thiết: chắc chắn |
+
+### Candida xâm lấn <small>(tr. 19–20)</small>
+
+**Yếu tố nguy cơ:** nằm hồi sức lâu; phẫu thuật bụng (nhất là rò miệng nối, mổ nhiều lần); viêm tụy cấp hoại tử; kháng sinh phổ rộng; lọc máu; **catheter tĩnh mạch trung tâm**; nuôi dưỡng tĩnh mạch toàn phần; corticoid, hóa trị; bệnh máu ác tính, u tạng đặc, ghép tạng; sơ sinh thiếu cân, đẻ non; khuẩn lạc nhiều nơi (chỉ số khuẩn lạc > 0,5 hoặc hiệu chỉnh > 0,4).
+
+- Các thang điểm (chỉ số khuẩn lạc, Candida score…) có **PPV thấp (4–57%) nhưng NPV cao (97–99%)**: dùng để **loại trừ**.
+- **3 thể:** Candida máu không xâm lấn mô sâu; Candida máu có xâm lấn mô sâu; xâm lấn mô sâu không có nấm máu.
+- Candida máu: từ sốt nhẹ đến sốc, suy đa tạng, **không phân biệt được với vi khuẩn**.
+- Mô sâu: **mắt** (viêm màng mạch võng mạc 2–26%, **soi đáy mắt khi nghĩ đến Candida máu**); thần kinh trung ương; hô hấp (**cấy đờm (+) không giúp chẩn đoán**); cơ tim, màng ngoài tim; **nội tâm mạc** (2–4% VNTM, hay sau thay van); ổ bụng; thận; cơ; xương khớp.
+
+[![Sơ đồ 1. Tiếp cận chẩn đoán nhiễm Candida xâm lấn](../assets/nam/so-do-1-candida.png){ .byt-img loading=lazy width=1542 height=1491 }](../assets/nam/so-do-1-candida.png){ target=_blank }
+<small class="byt-cap">Sơ đồ 1 – Tiếp cận chẩn đoán nhiễm Candida xâm lấn, QĐ 3429/QĐ-BYT (tr. 24). Chạm vào hình để phóng to.</small>
+
+### Aspergillus xâm lấn <small>(tr. 20–23)</small>
+
+**Yếu tố nguy cơ:**
+
+- **Cao:** bạch cầu hạt **< 500/mm³ kéo dài** (ghép tế bào máu, ghép tạng, hóa trị bạch cầu cấp).
+- **Trung bình** (ở hồi sức): corticoid (nhất là uống, liều cao, kéo dài), HIV, điều trị giảm lympho T, **COPD** hoặc bệnh hô hấp mạn, **cúm nặng**, xơ gan mất bù, suy gan.
+
+**Lâm sàng gợi ý:**
+
+- **Khả năng cao:** sốt > 3 ngày dù kháng sinh thích hợp; hoặc sốt lại sau 48 giờ hết sốt, không có ổ nhiễm khác.
+- **Khả năng trung bình:** đau ngực kiểu màng phổi, khó thở, **ho máu**, tiếng cọ màng phổi, suy hô hấp tiến triển.
+
+| Bộ tiêu chuẩn | Nội dung chính |
+|---|---|
+| **EORTC/MSG 2008 – có khả năng** (đủ 3) | **Nguy cơ** (1 trong: giảm bạch cầu < 500 trong 110 ngày; ghép tế bào gốc đồng loài; corticoid ≥ prednison 0,3 mg/kg/ngày trong 13 tuần; thuốc ức chế lympho T; suy giảm miễn dịch bẩm sinh nặng; thuốc sinh học) + **CT** (1 trong: tổn thương đặc bờ rõ ± halo; liềm hơi; hang) + **vi sinh** (sợi nấm hoặc cấy (+) đờm, dịch phế quản; hoặc galactomannan (+)) |
+| EORTC/MSG – nghi ngờ | Nguy cơ + CT, vi sinh âm tính |
+| **AspICU – giả định** (đủ 4) | (1) Cấy đường hô hấp dưới (+); (2) lâm sàng phù hợp; (3) bất thường X-quang hoặc CT; (4a) nguy cơ (giảm bạch cầu, ung thư đang hóa trị, corticoid > 20 mg prednison/ngày, suy giảm miễn dịch) hoặc (4b) cấy bán định lượng dịch rửa phế quản (+) không vi khuẩn kèm tế bào học thấy sợi nấm. Thiếu ≥ 1 tiêu chuẩn: **cư trú** |
+| **Bulpa sửa đổi (COPD nặng ở hồi sức)** | GOLD III–IV + corticoid toàn thân hoặc hít ≥ 3 tháng; + 1 triệu chứng; + 1 hình ảnh trong 3 tháng; + 1 dữ liệu nấm (cấy/soi (+); galactomannan (+) 2 lần, hoặc (+) cả huyết thanh và dịch rửa phế quản) |
+
+[![Sơ đồ 2. Tiếp cận chẩn đoán nhiễm Aspergillus xâm lấn](../assets/nam/so-do-2-aspergillus.png){ .byt-img loading=lazy width=1566 height=1308 }](../assets/nam/so-do-2-aspergillus.png){ target=_blank }
+<small class="byt-cap">Sơ đồ 2 – Tiếp cận chẩn đoán nhiễm Aspergillus xâm lấn, QĐ 3429/QĐ-BYT (tr. 25). Chạm vào hình để phóng to.</small>
+
+### Cryptococcus <small>(tr. 25–26)</small>
+
+- Nấm men có vỏ; chủ yếu ở **người suy giảm miễn dịch, nhất là AIDS**. **Viêm màng não** là bệnh cảnh thường gặp nhất.
+- Lây do **hít bào tử**; nhiễm phổi không triệu chứng ở 30% người bình thường; X-quang: nốt đơn độc hoặc nhiều nốt bờ rõ, không vôi hóa.
+- Viêm màng não: dịch não tủy **áp lực tăng**, protein tăng, glucose giảm, lympho tăng; khởi đầu âm ỉ.
+- **Xét nghiệm:** **nhuộm mực tàu** dịch não tủy; cấy (dịch não tủy, đờm, máu, nước tiểu); cấy máu (+) 35–70% người AIDS. **Kháng nguyên (LPA, ELISA)** dịch não tủy, huyết thanh, nước tiểu, BAL rất tin cậy: LPA (+) ở **90%** viêm màng não.
+
+### Pneumocystis jirovecii <small>(tr. 26–27)</small>
+
+- Nguyên nhân viêm phổi **thường gặp nhất ở người AIDS**; **thở nhanh có thể là dấu hiệu duy nhất**.
+- **Không cấy được**; chẩn đoán bằng phát hiện nang hoặc thể tư dưỡng; nhuộm miễn dịch huỳnh quang; sinh học phân tử.
+- Amphotericin B và ketoconazol **không có tác dụng** (màng không có ergosterol) <small>(tr. 13)</small>.
+
+### Talaromyces marneffei <small>(tr. 27)</small>
+
+- Nấm lưỡng hình lưu hành **Đông Nam Á**; nhiễm cơ hội hàng đầu ở người AIDS; có thể gặp ở người khỏe. Ổ chứa: **chuột tre**; tăng gấp đôi mùa mưa.
+- Lâm sàng: **sốt, sụt cân, suy nhược, tổn thương da dạng sẩn nhiều mảng, hạch toàn thân, gan lách to**; tử vong nếu không điều trị.
+- Xét nghiệm: soi (Wright) tủy xương, sinh thiết da, hạch: tế bào tròn, bầu dục, **có vách ngăn**; cấy da, hạch, mủ, tủy, đờm, BAL; **cấy máu (+) > 70%** người AIDS.
+
+### Nấm lưu hành khác <small>(tr. 27–33)</small>
+
+*Coccidioides, Histoplasma, Sporothrix, Blastomyces*: chủ yếu ở châu Mỹ, châu Phi; xem văn bản gốc.
+
+## 3. Điều trị theo loại nấm
 
 === "Candida"
 
@@ -131,7 +229,7 @@ title: Nhiễm nấm xâm lấn
 
 ## Chưa nhập
 
-Tiêu chuẩn chẩn đoán (chương 2), dược lý thuốc kháng nấm (chương 3), Coccidioides, Histoplasma, Sporothrix, Blastomyces, liều và cách pha (Phụ lục 1–2), dự phòng phản ứng truyền amphotericin B (Phụ lục 3), tương tác azol (Phụ lục 4). Xem văn bản gốc.
+Dược lý thuốc kháng nấm (chương 3), chẩn đoán chi tiết và điều trị Coccidioides, Histoplasma, Sporothrix, Blastomyces, liều và cách pha (Phụ lục 1–2), dự phòng phản ứng truyền amphotericin B (Phụ lục 3), tương tác azol (Phụ lục 4). Xem văn bản gốc.
 
 ## Nguồn và văn bản gốc
 
