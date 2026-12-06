@@ -5,35 +5,81 @@ title: Nhiễm toan ceton do đái tháo đường
 # Nhiễm toan ceton do đái tháo đường
 
 !!! tomtat "Tóm tắt 30 giây"
-    - **Chẩn đoán:** glucose > 13,9 mmol/L, HCO3- < 15 mEq/L, pH động mạch < 7,2, ceton máu/niệu (+). β-hydroxybutyrat máu > 3 mmol/L = nhiễm toan ceton.
-    - **Dịch giờ 1:** NaCl 0,9% hoặc Ringer lactat **15–20 ml/kg**. Giờ 2: 15 ml/kg. Giờ 3: 7,5 ml/kg/giờ (trẻ nhỏ 2–2,5).
-    - **Insulin thường TM:** 0,1–0,15 UI/kg, rồi **0,1 UI/kg/giờ**. **Không** insulin TM khi **K+ < 3,3 mmol/L**.
-    - Glucose ≈ 13,9 mmol/L → thêm glucose 5%, giảm insulin, giữ glucose 11,1–13,9 mmol/L.
-    - **Bicarbonat chỉ khi pH < 7,0** (dùng 1,4%, không dùng 8,4%).
+    - **Chẩn đoán:** glucose > 13,9 mmol/L, HCO3- < 15 mEq/L, pH động mạch < 7,2, ceton máu/niệu (+). β-hydroxybutyrat máu > 3 mmol/L = nhiễm toan ceton <small>(tr. 190)</small>.
+    - **Dịch giờ 1:** NaCl 0,9% hoặc Ringer lactat **15–20 ml/kg**. Giờ 2: 15 ml/kg. Giờ 3: 7,5 ml/kg/giờ (trẻ nhỏ 2–2,5) <small>(tr. 191–192)</small>.
+    - **Insulin thường TM:** 0,1–0,15 UI/kg, rồi **0,1 UI/kg/giờ**. **Không** insulin TM khi **K+ < 3,3 mmol/L** <small>(tr. 192, 194)</small>.
+    - Glucose ≈ 13,9 mmol/L → thêm glucose 5%, giảm insulin, giữ glucose 11,1–13,9 mmol/L <small>(tr. 192, 195)</small>.
+    - **Bicarbonat chỉ khi pH < 7,0** (dùng 1,4%, không dùng 8,4%) <small>(tr. 194–195)</small>.
     - **Kali:** K+ > 5,5 không bù; 3,5–5,5 bù **20 mmol/L dịch**; < 3,5 bù **40 mmol/L dịch**; giữ K+ 3,5–5,5 <small>(tr. 193–194)</small>.
     - **Chuyển insulin dưới da** khi pH > 7,3, HCO3- > 18, ăn được; tiêm dưới da **1–2 giờ trước** khi ngừng truyền TM <small>(tr. 192–195)</small>.
     - **Theo dõi:** glucose và sinh hiệu mỗi giờ; K+, pH mỗi 1–2 giờ <small>(tr. 190–191)</small>.
 
-## 1. Chẩn đoán
+## 1. Đại cương <small>(tr. 188–189)</small>
 
-| Nội dung | Tiêu chuẩn |
+- Biến chứng **đe dọa tính mạng** do **thiếu insulin trầm trọng**, gây rối loạn chuyển hóa protid, lipid, carbohydrat.
+- **Bộ ba rối loạn:** tăng glucose máu, nhiễm ceton, nhiễm toan, kèm rối loạn nước, điện giải.
+- **Cấp cứu nội khoa**, theo dõi tại khoa điều trị tích cực.
+
+### Sinh bệnh học <small>(tr. 188)</small>
+
+- **Thiếu insulin + tăng hormon đối kháng** (glucagon, catecholamin, cortisol) → gan tăng sản xuất glucose, mô ngoại vi giảm sử dụng → glucose niệu → **mất nước, mất Na, K**.
+- Ly giải mô mỡ → acid béo tự do → **thể ceton** (aceton thải qua hơi thở; acid acetoacetic, acid β-hydroxybutyric là acid mạnh) → giảm dự trữ kiềm, **toan máu**; nặng thêm do mất nước, giảm tưới máu thận.
+- Mất khoảng **5–7 lít** dịch kèm điện giải: Na 7–10 mEq/kg; K 3–5 mEq/kg; Cl 3–5 mEq/kg; Ca 1–2 mEq/kg; phosphat 5–7 mmol/kg.
+
+### Yếu tố thuận lợi <small>(tr. 189)</small>
+
+- Đôi khi **không rõ nguyên nhân**.
+- ĐTĐ típ 1: **ngừng insulin đột ngột**, hoặc đang dùng insulin nhưng có thêm yếu tố thuận lợi. ĐTĐ típ 2: glucose chưa ổn định kèm yếu tố thuận lợi.
+- Nhiễm trùng (viêm phổi, viêm màng não, tiêu hóa, tiết niệu, cúm…); chấn thương, kể cả stress tinh thần; nhồi máu cơ tim, đột quỵ; thuốc có cocain; sinh đẻ.
+
+## 2. Chẩn đoán
+
+### Lâm sàng <small>(tr. 189)</small>
+
+| Triệu chứng | Dấu hiệu |
 |---|---|
-| Triệu chứng | Buồn nôn, nôn, khát, tiểu nhiều, mệt, chán ăn, đau bụng, nhìn mờ, ngủ gà <small>(tr. 189)</small> |
-| Dấu hiệu | Tim nhanh, hạ HA, mất nước, da khô nóng, **thở Kussmaul**, hơi thở mùi ceton, suy giảm ý thức <small>(tr. 189)</small> |
-| Xét nghiệm | Glucose > 13,9 mmol/L; HCO3- < 15 mEq/L; pH động mạch < 7,2; ceton máu và niệu (+) <small>(tr. 190)</small> |
-| β-hydroxybutyrat máu | < 0,6 bình thường; 0,6–1,5: kiểm tra lại mỗi 2–4 giờ; 1,5–3: nguy cơ, cần can thiệp; > 3: can thiệp tích cực <small>(tr. 190)</small> |
-| Yếu tố thuận lợi | Ngừng insulin, nhiễm trùng, chấn thương/stress, NMCT, đột quỵ, cocain, sinh đẻ <small>(tr. 189)</small> |
+| Buồn nôn, nôn | Tim nhanh |
+| Khát, uống nhiều, tiểu nhiều | Hạ huyết áp |
+| Mệt mỏi, chán ăn | Mất nước, da khô nóng |
+| Đau bụng | **Thở Kussmaul** |
+| Nhìn mờ | **Hơi thở mùi ceton** |
+| Ngủ gà, mơ màng | Suy giảm ý thức, hôn mê; sụt cân |
 
-**Phân độ <small>(tr. 199)</small>:**
+### Cận lâm sàng <small>(tr. 190)</small>
 
-| | Nhẹ | Trung bình | Nặng |
-|---|---|---|---|
-| pH động mạch | 7,25–7,30 | 7,0–< 7,24 | < 7,0 |
-| HCO3- (mEq/L) | 15–18 | 10–< 15 | < 10 |
-| Anion gap | > 10 | > 12 | > 12 |
-| Tri giác | Tỉnh | Tỉnh/lơ mơ | Sững sờ/hôn mê |
+- **Glucose máu > 13,9 mmol/L.**
+- **Bicarbonat huyết tương < 15 mEq/L.**
+- **pH máu động mạch < 7,2.**
+- **Ceton máu và niệu (+).** Ceton niệu (phản ứng nitroprussid) đo acid acetoacetic, chỉ bán định lượng; nay đo được **acid β-hydroxybutyric máu**.
 
-## 2. Điều trị
+| β-hydroxybutyrat máu (mmol/L) | Đánh giá | Xử trí đề xuất |
+|---|---|---|
+| < 0,6 | Bình thường | Không xử trí, theo dõi glucose |
+| 0,6–1,5 | Tăng ceton (> 1,0) | Kiểm tra lại glucose và ceton mỗi 2–4 giờ; điều trị yếu tố nguy cơ |
+| 1,5–3 | Nguy cơ nhiễm toan ceton | Cần can thiệp |
+| > 3,0 | **Nhiễm toan ceton** | **Can thiệp tích cực**, tránh hôn mê |
+
+### Phân độ và phân biệt với tăng áp lực thẩm thấu <small>(tr. 199)</small>
+
+| | DKA nhẹ | DKA trung bình | DKA nặng | Tăng ALTT |
+|---|---|---|---|---|
+| Glucose (mmol/L) | > 13,9 | > 13,9 | > 13,9 | > 33,3 |
+| pH động mạch | 7,25–7,30 | 7,0–< 7,24 | < 7,00 | > 7,3 |
+| HCO3- (mEq/L) | 15–18 | 10–< 15 | < 10 | > 15 |
+| Ceton máu | (+) | (+) | (+) | (+) nhẹ |
+| ALTT máu | Thay đổi | Thay đổi | Thay đổi | > 330 mOsm/kg |
+| Anion gap | > 10 | > 12 | > 12 | Thay đổi |
+| Tri giác | Tỉnh | Tỉnh/lơ mơ | Sững sờ/hôn mê | Sững sờ/hôn mê |
+
+ALTT = 2 (Na + K) + ure + glucose (mmol/L). Anion gap = Na − (Cl + HCO3-).
+
+## 3. Điều trị
+
+### Mục tiêu <small>(tr. 190)</small>
+
+Làm ngay: **chống mất nước, bù đủ insulin, phục hồi điện giải, điều chỉnh toan kiềm**. Mất nước gặp ở **mọi** người bệnh DKA, thường kèm mất điện giải <small>(tr. 191)</small>.
+
+### Bù dịch <small>(tr. 191–192)</small>
 
 <div class="pd-flow" markdown>
 <div class="st main"><b>Giờ 1:</b> NaCl 0,9% hoặc Ringer lactat <b>15–20 ml/kg</b> (500 ml/m²/giờ); ít hơn ở người già, bệnh tim</div>
@@ -45,26 +91,109 @@ title: Nhiễm toan ceton do đái tháo đường
 <div class="st end">Thêm <b>glucose 5%</b> (hoặc mặn ngọt đẳng trương), vẫn truyền insulin; giữ glucose <b>11,1–13,9 mmol/L</b> đến khi ăn được</div>
 </div>
 
-| Nội dung | Hướng dẫn |
-|---|---|
-| Insulin | Chỉ **insulin thường**, đường TM. Tiêm TM **0,1–0,15 UI/kg**, sau đó truyền **0,1 UI/kg/giờ**. Sau 2–4 giờ glucose không giảm 3,9 mmol/L/giờ (đã đủ dịch, đủ insulin): **tăng gấp đôi**. Glucose < 13,9: giảm liều, thêm glucose 5%. Còn toan: duy trì 1–2 UI/giờ <small>(tr. 192, 195)</small> |
-| Kali | **Không dùng insulin TM khi K+ < 3,3 mmol/L.** K+ > 5,5: không bù; 3,5–5,5: **20 mmol/L dịch**; < 3,5: **40 mmol/L dịch**. Giữ K+ 3,5–5,5. Kiểm tra mỗi 2 giờ nếu < 4 hoặc > 6. Nước tiểu giờ đầu ≥ 60 ml: thận còn lọc. Vô niệu: rất thận trọng <small>(tr. 193–194)</small> |
-| Bicarbonat | Chỉ xem xét khi **pH < 7,0** (một số tác giả: < 6,9 kèm đe dọa tính mạng). Dùng loại **đẳng trương 1,4%**, không dùng 8,4%. pH < 6,9: 100 ml NaHCO3 + 400 ml nước cất, 200 ml/giờ đến pH > 7. pH 6,9–7,0: 50 ml + 200 ml nước cất, 200 ml/giờ. Bù thêm kali <small>(tr. 194–195)</small> |
-| Phosphat | Không thường quy; chỉ khi suy tim, thiếu máu, suy hô hấp hoặc phosphat < 1 mg/dL: 20–30 mEq kali phosphat vào dịch truyền <small>(tr. 195)</small> |
-| Chuyển insulin dưới da | Khi lâm sàng ổn, **pH > 7,3, HCO3- > 18**, điện giải bình thường, ăn được không nôn, yếu tố stress đã kiểm soát. Tiêm dưới da **1–2 giờ trước** khi ngừng truyền TM <small>(tr. 192–193, 195)</small> |
-| Khác | Heparin liều thấp ở người nguy cơ huyết khối, già, mất nước nặng. Đề phòng phù não (giữ glucose ~11,1 mmol/L trong 12–24 giờ đầu), sặc, ARDS, hạ glucose, suy tim do dịch <small>(tr. 195–196)</small> |
 
-## 3. Theo dõi <small>(tr. 190–191)</small>
+- Tiếp tục đường truyền tĩnh mạch đến khi **ăn được** (hết nôn, buồn nôn).
+- Phác đồ có thể thay đổi theo người bệnh, nhưng **glucose giảm đến 13,9 mmol/L thì phải bổ sung glucose**.
+- Dịch chọn: **muối đẳng trương** để thay thế lượng mất <small>(tr. 195)</small>.
+
+### Insulin <small>(tr. 192–193)</small>
+
+- Chỉ **insulin tác dụng nhanh (insulin thường, regular)**; tốt nhất đường **tĩnh mạch**.
+- **Liều đầu 0,1–0,15 UI/kg** tiêm TM, sau đó **truyền 0,1 UI/kg/giờ**.
+- Sau **2–4 giờ** glucose không giảm 3,9 mmol/L (70 mg/dL) mỗi giờ: **tăng gấp đôi** liều truyền (trước đó kiểm tra insulin đã vào đủ và đã bù đủ dịch).
+- Glucose < 13,9 mmol/L: **giảm liều**, thêm glucose 5%.
+- Hôn mê, không cân được: chỉ định liều theo glucose huyết tương.
+- Còn toan: duy trì insulin **1–2 đơn vị/giờ** và giữ glucose 11,1–13,9 mmol/L <small>(tr. 195)</small>.
+
+### Kali <small>(tr. 193–194)</small>
+
+- Hạ K máu ở 5% người bệnh, nhưng **tổng lượng K cơ thể luôn thiếu**, dù K máu bình thường hoặc tăng (do toan).
+- Trước khi bù: đo **nước tiểu** (giờ đầu ≥ 60 ml/giờ: thận còn lọc), định lượng K, **điện tim** (T cao nhọn: tăng K; T thấp, có U: hạ K). **Vô niệu: rất thận trọng**, theo dõi K huyết tương, hội chẩn.
+
+| K+ huyết tương (mmol/L) | K bù trong dịch truyền |
+|---|---|
+| > 5,5 | Không truyền kali |
+| 3,5–5,5 | **20 mmol/lít** dịch |
+| < 3,5 | **40 mmol/lít** dịch |
+
+- **Không dùng insulin TM nếu K+ < 3,3 mmol/L.**
+- Kiểm tra K mỗi **2 giờ** nếu < 4,0 hoặc > 6,0 mmol/L. Giữ K **3,5–5,5 mmol/L**.
+- Truyền qua **tĩnh mạch ngoại vi**; dùng KCl.
+- Không kịp làm điện giải: thường bắt đầu bù K **sau truyền insulin 1–2 giờ**.
+- Dùng bicarbonat thì **phải tăng bù K**.
+
+### Bicarbonat <small>(tr. 194–195)</small>
+
+- Chỉ xem xét khi **pH < 7,0**; một số tác giả chỉ dùng khi **pH < 6,9** kèm đe dọa tính mạng (tụt HA, sốc, loạn nhịp, rối loạn tri giác).
+- Tác hại: hạ K, quá tải Na (người già), nặng thêm toan nội bào, **toan nghịch lý thần kinh trung ương**, chậm hồi phục 2,3-DPG (giảm cung cấp oxy mô).
+- Chỉ dùng **NaHCO3 đẳng trương 1,4%**, không dùng loại ưu trương 8,4%.
+
+| pH | Cách pha, truyền |
+|---|---|
+| < 6,9 | 100 ml NaHCO3 + 400 ml nước tinh khiết, **200 ml/giờ** đến pH > 7 |
+| 6,9–7,0 | 50 ml NaHCO3 + 200 ml nước tinh khiết, **200 ml/giờ** |
+
+### Phosphat <small>(tr. 195)</small>
+
+Không thường quy. Chỉ khi **giảm chức năng tim, thiếu máu, suy hô hấp** hoặc phosphat < 1 mg/dL: pha **20–30 mEq kali phosphat** vào dịch đang truyền.
+
+### Chuyển sang insulin dưới da <small>(tr. 192–193, 195–196)</small>
+
+**Điều kiện:**
+
+- Lâm sàng tốt lên: mạch, nhiệt, HA ổn, tỉnh táo.
+- **pH > 7,3, bicarbonat > 18 mEq/L**, điện giải bình thường.
+- Ăn uống được, không nôn.
+- Yếu tố stress (nhiễm trùng, chấn thương) đã kiểm soát.
+
+**Cách chuyển:**
+
+- Mũi dưới da đầu tiên **1–2 giờ trước** khi ngừng truyền TM (insulin dưới da tác dụng chậm hơn).
+- Dùng **đủ liều** để tránh tái nhiễm toan: insulin nhanh trong 24–72 giờ đầu, hoặc insulin bán chậm nếu ổn định.
+- Vài tuần đầu có thể **kháng insulin nhẹ**, liều cao hơn thường lệ; khi hết cần giảm liều để tránh hạ glucose.
+
+### Theo dõi <small>(tr. 190–191)</small>
 
 | Thông số | Tần suất |
 |---|---|
 | Tri giác, sinh hiệu | Mỗi giờ |
+| Nước tiểu | Mỗi giờ trong những giờ đầu, sau đó 24 giờ |
+| Điện tim | Monitor liên tục |
 | Glucose tại giường | Mỗi giờ |
 | Kali, pH | Mỗi 1–2 giờ |
 | Na, Cl, HCO3- | Mỗi 2–4 giờ |
 | β-hydroxybutyrat | Mỗi 2 giờ (không có: ceton niệu mỗi 2–4 giờ) |
 | Phosphat, Mg, ure/creatinin | Mỗi 4–6 giờ |
 | Dịch vào ra | Mỗi 1–2 giờ; ổn định: mỗi 4 giờ |
+| Lượng insulin truyền | Mỗi 1–4 giờ |
+
+**Xét nghiệm khác khi cần:** cấy máu, cấy nước tiểu, công thức máu (bạch cầu), amylase, lipid máu; hút dịch dạ dày để xét nghiệm và tránh sặc.
+
+### Vấn đề khác <small>(tr. 195–196)</small>
+
+- Tìm và điều chỉnh **yếu tố thuận lợi** (stress, nhiễm trùng); chăm sóc toàn diện khi hôn mê.
+- **Heparin liều thấp** ở người nguy cơ bệnh tĩnh mạch, cao tuổi, tiền sử tắc mạch, mất nước nặng.
+
+## 4. Tai biến khi điều trị <small>(tr. 195)</small>
+
+| Tai biến | Phòng ngừa, ghi chú |
+|---|---|
+| **Tái nhiễm toan** | Tiên lượng xấu đi nhiều; dùng đủ liều insulin |
+| **Phù não**, có thể tử vong | Giữ glucose quanh **11,1 mmol/L (200 mg/dL)** trong 12–24 giờ đầu |
+| Sặc do nôn, viêm phổi hít | Hút dịch dạ dày khi cần |
+| Hội chứng rối loạn hô hấp | Xảy ra đột ngột khi lâm sàng "có vẻ" tốt lên: thở nhanh nông, thiếu oxy nặng |
+| **Hạ glucose máu** | Giữ glucose **11,1–13,9 mmol/L**; còn toan: insulin 1–2 đơn vị/giờ |
+| Suy tim ứ huyết | Do dịch thay thế (nhất là muối đẳng trương) |
+
+## 5. Phòng ngừa <small>(tr. 196)</small>
+
+**Người bệnh:**
+
+- Tự theo dõi glucose máu và ceton niệu.
+- Báo ngay thầy thuốc khi mắc bệnh khác, buồn nôn, sốt, đau bụng, tiêu chảy, glucose cao, ceton niệu dai dẳng.
+- **Không bao giờ tự ý giảm hoặc bỏ insulin**, kể cả khi mắc bệnh khác.
+
+**Thầy thuốc:** giải thích bệnh và dấu hiệu nguy hiểm; khám tỉ mỉ; phân loại người bệnh để có kế hoạch chăm sóc phù hợp.
 
 ## Nguồn và văn bản gốc
 
