@@ -60,7 +60,7 @@ title: Sốt xuất huyết Dengue
 
 ## 3. Phân nhóm điều trị <small>(tr. 39)</small>
 
-[![Phụ lục 3 – Sơ đồ phân nhóm điều trị](../assets/sxh/pl03-phan-nhom.png){ .byt-img loading=lazy }](../assets/sxh/pl03-phan-nhom.png){ target=_blank }
+[![Phụ lục 3 – Sơ đồ phân nhóm điều trị](../assets/sxh/pl03-phan-nhom.png){ .byt-img loading=lazy width=1400 height=1713 }](../assets/sxh/pl03-phan-nhom.png){ target=_blank }
 <small class="byt-cap">Phụ lục 3 – Sơ đồ phân nhóm điều trị, QĐ 2760/QĐ-BYT (tr. 39). Chạm vào hình để phóng to.</small>
 
 ## 4. Nhóm A: điều trị ngoại trú
@@ -84,10 +84,10 @@ title: Sốt xuất huyết Dengue
 
     **Chỉ định truyền dịch** khi có ≥ 1: lừ đừ; không uống được nước; nôn ói nhiều; đau bụng nhiều; có dấu hiệu mất nước; Hct tăng cao.
 
-    [![Phụ lục 4 – Xử trí SXHD có dấu hiệu cảnh báo ở trẻ em](../assets/sxh/pl04-canh-bao-tre-em.png){ .byt-img loading=lazy }](../assets/sxh/pl04-canh-bao-tre-em.png){ target=_blank }
+    [![Phụ lục 4 – Xử trí SXHD có dấu hiệu cảnh báo ở trẻ em](../assets/sxh/pl04-canh-bao-tre-em.png){ .byt-img loading=lazy width=1486 height=2085 }](../assets/sxh/pl04-canh-bao-tre-em.png){ target=_blank }
     <small class="byt-cap">Phụ lục 4 – Xử trí SXHD có dấu hiệu cảnh báo ở trẻ em, QĐ 2760/QĐ-BYT (tr. 40). Chạm vào hình để phóng to.</small>
 
-    [![Phụ lục 5 – Xử trí SXHD có dấu hiệu cảnh báo ở trẻ thiếu niên](../assets/sxh/pl05-canh-bao-thieu-nien.png){ .byt-img loading=lazy }](../assets/sxh/pl05-canh-bao-thieu-nien.png){ target=_blank }
+    [![Phụ lục 5 – Xử trí SXHD có dấu hiệu cảnh báo ở trẻ thiếu niên](../assets/sxh/pl05-canh-bao-thieu-nien.png){ .byt-img loading=lazy width=1263 height=1734 }](../assets/sxh/pl05-canh-bao-thieu-nien.png){ target=_blank }
     <small class="byt-cap">Phụ lục 5 – Xử trí SXHD có dấu hiệu cảnh báo ở trẻ thiếu niên, QĐ 2760/QĐ-BYT (tr. 41). Chạm vào hình để phóng to.</small>
 
     - Chi lạnh/ẩm, CRT ≥ 3 giây, lừ đừ hoặc vật vã, bứt rứt, dù HA bình thường hoặc hiệu áp = 25 mmHg → **xử trí như sốc SXHD**.
@@ -98,7 +98,7 @@ title: Sốt xuất huyết Dengue
 
     **Chỉ định truyền dịch** khi nôn nhiều, không uống được và Hct cao, hoặc có dấu hiệu mất nước.
 
-    [![Phụ lục 6 – Xử trí SXHD có dấu hiệu cảnh báo ở người lớn](../assets/sxh/pl06-canh-bao-nguoi-lon.png){ .byt-img loading=lazy }](../assets/sxh/pl06-canh-bao-nguoi-lon.png){ target=_blank }
+    [![Phụ lục 6 – Xử trí SXHD có dấu hiệu cảnh báo ở người lớn](../assets/sxh/pl06-canh-bao-nguoi-lon.png){ .byt-img loading=lazy width=1277 height=1822 }](../assets/sxh/pl06-canh-bao-nguoi-lon.png){ target=_blank }
     <small class="byt-cap">Phụ lục 6 – Xử trí SXHD có dấu hiệu cảnh báo ở người lớn, QĐ 2760/QĐ-BYT (tr. 42). Chạm vào hình để phóng to.</small>
 
     Sơ đồ: Phụ lục 6 <small>(tr. 42)</small>.
@@ -115,10 +115,10 @@ title: Sốt xuất huyết Dengue
 
 === "Sốc – trẻ em <small>(tr. 15–18)</small>"
 
-    [![Phụ lục 8 – Truyền dịch trong sốc SXHD ở trẻ em](../assets/sxh/pl08-soc-tre-em.png){ .byt-img loading=lazy }](../assets/sxh/pl08-soc-tre-em.png){ target=_blank }
+    [![Phụ lục 8 – Truyền dịch trong sốc SXHD ở trẻ em](../assets/sxh/pl08-soc-tre-em.png){ .byt-img loading=lazy width=1642 height=1990 }](../assets/sxh/pl08-soc-tre-em.png){ target=_blank }
     <small class="byt-cap">Phụ lục 8 – Truyền dịch trong sốc SXHD ở trẻ em, QĐ 2760/QĐ-BYT (tr. 46). Chạm vào hình để phóng to.</small>
 
-    [![Phụ lục 11 – Xử trí sốc SXHD ở trẻ thiếu niên 13–16 tuổi](../assets/sxh/pl11-soc-thieu-nien.png){ .byt-img loading=lazy }](../assets/sxh/pl11-soc-thieu-nien.png){ target=_blank }
+    [![Phụ lục 11 – Xử trí sốc SXHD ở trẻ thiếu niên 13–16 tuổi](../assets/sxh/pl11-soc-thieu-nien.png){ .byt-img loading=lazy width=1239 height=1800 }](../assets/sxh/pl11-soc-thieu-nien.png){ target=_blank }
     <small class="byt-cap">Phụ lục 11 – Xử trí sốc SXHD ở trẻ thiếu niên 13–16 tuổi, QĐ 2760/QĐ-BYT (tr. 50). Chạm vào hình để phóng to.</small>
 
     - Không có Dextran/HES 200, hoặc không giảm được CPT xuống 5 ml/kg/giờ, Hct tăng cao → hội chẩn, xét nghiệm albumin, xem xét albumin <small>(tr. 16)</small>.
@@ -136,7 +136,7 @@ title: Sốt xuất huyết Dengue
 
     **Vào nhánh khi:** mạch quay không bắt được, HA không đo được; hoặc HATT < 70 mmHg (trẻ > 1 tuổi); hoặc hiệu áp ≤ 10 mmHg.
 
-    [![Phụ lục 12 – Truyền dịch trong sốc SXHD nặng ở trẻ em](../assets/sxh/pl12-soc-nang-tre-em.png){ .byt-img loading=lazy }](../assets/sxh/pl12-soc-nang-tre-em.png){ target=_blank }
+    [![Phụ lục 12 – Truyền dịch trong sốc SXHD nặng ở trẻ em](../assets/sxh/pl12-soc-nang-tre-em.png){ .byt-img loading=lazy width=1233 height=1854 }](../assets/sxh/pl12-soc-nang-tre-em.png){ target=_blank }
     <small class="byt-cap">Phụ lục 12 – Truyền dịch trong sốc SXHD nặng ở trẻ em, QĐ 2760/QĐ-BYT (tr. 51). Chạm vào hình để phóng to.</small>
 
     **Sau đo CVP <small>(tr. 20–21)</small>:**
@@ -160,7 +160,7 @@ title: Sốt xuất huyết Dengue
 
 === "Sốc – người lớn <small>(tr. 28–30)</small>"
 
-    [![Phụ lục 16.1 – Truyền dịch trong sốc SXHD ở người lớn](../assets/sxh/pl16-1-soc-nguoi-lon.png){ .byt-img loading=lazy }](../assets/sxh/pl16-1-soc-nguoi-lon.png){ target=_blank }
+    [![Phụ lục 16.1 – Truyền dịch trong sốc SXHD ở người lớn](../assets/sxh/pl16-1-soc-nguoi-lon.png){ .byt-img loading=lazy width=1539 height=1883 }](../assets/sxh/pl16-1-soc-nguoi-lon.png){ target=_blank }
     <small class="byt-cap">Phụ lục 16.1 – Truyền dịch trong sốc SXHD ở người lớn, QĐ 2760/QĐ-BYT (tr. 55). Chạm vào hình để phóng to.</small>
 
     - Có cải thiện lâm sàng nhưng Hct xu hướng tăng → đánh giá M, HA mỗi giờ, động học Hct và lactate, điều trị ABCS, hội chẩn chuyên gia SXHD <small>(Phụ lục 16.1, tr. 55)</small>.
@@ -172,14 +172,14 @@ title: Sốt xuất huyết Dengue
 
 === "Sốc nặng – người lớn <small>(tr. 30, 56)</small>"
 
-    [![Phụ lục 16.2 – Truyền dịch trong sốc SXHD nặng ở người lớn](../assets/sxh/pl16-2-soc-nang-nguoi-lon.png){ .byt-img loading=lazy }](../assets/sxh/pl16-2-soc-nang-nguoi-lon.png){ target=_blank }
+    [![Phụ lục 16.2 – Truyền dịch trong sốc SXHD nặng ở người lớn](../assets/sxh/pl16-2-soc-nang-nguoi-lon.png){ .byt-img loading=lazy width=1578 height=2252 }](../assets/sxh/pl16-2-soc-nang-nguoi-lon.png){ target=_blank }
     <small class="byt-cap">Phụ lục 16.2 – Truyền dịch trong sốc SXHD nặng ở người lớn, QĐ 2760/QĐ-BYT (tr. 56). Chạm vào hình để phóng to.</small>
 
     Ở bất kỳ bước giảm dịch nào, không cải thiện thì quay lại nhánh "Không cải thiện" <small>(Phụ lục 16.2, tr. 56)</small>.
 
 ### Sốc không đáp ứng dịch (người lớn, Phụ lục 18) <small>(tr. 59)</small>
 
-[![Phụ lục 18 – Lưu đồ xử trí sốc SXHD không đáp ứng dịch truyền](../assets/sxh/pl18-soc-khong-dap-ung.png){ .byt-img loading=lazy }](../assets/sxh/pl18-soc-khong-dap-ung.png){ target=_blank }
+[![Phụ lục 18 – Lưu đồ xử trí sốc SXHD không đáp ứng dịch truyền](../assets/sxh/pl18-soc-khong-dap-ung.png){ .byt-img loading=lazy width=1391 height=1662 }](../assets/sxh/pl18-soc-khong-dap-ung.png){ target=_blank }
 <small class="byt-cap">Phụ lục 18 – Lưu đồ xử trí sốc SXHD không đáp ứng dịch truyền, QĐ 2760/QĐ-BYT (tr. 59). Chạm vào hình để phóng to.</small>
 
 1. Hội chẩn chuyên gia SXHD. Điều trị ABCS.
@@ -236,7 +236,7 @@ title: Sốt xuất huyết Dengue
 
 ### Lưu đồ suy gan cấp (Phụ lục 26) <small>(tr. 104)</small>
 
-[![Phụ lục 26 – Lưu đồ xử trí suy gan cấp](../assets/sxh/pl26-suy-gan.png){ .byt-img loading=lazy }](../assets/sxh/pl26-suy-gan.png){ target=_blank }
+[![Phụ lục 26 – Lưu đồ xử trí suy gan cấp](../assets/sxh/pl26-suy-gan.png){ .byt-img loading=lazy width=1556 height=2033 }](../assets/sxh/pl26-suy-gan.png){ target=_blank }
 <small class="byt-cap">Phụ lục 26 – Lưu đồ xử trí suy gan cấp, QĐ 2760/QĐ-BYT (tr. 104). Chạm vào hình để phóng to.</small>
 
 \* Văn bản ghi **"NH3 ≥ 150 mmol/L"** ở cả tr. 31 và Phụ lục 26. (Thông tin không rõ ràng) - Kết quả do AI suy luận: đơn vị thường dùng cho amoniac máu là µmol/L; nên xác nhận với chuyên gia.
@@ -285,7 +285,7 @@ title: Sốt xuất huyết Dengue
 
     **Xuất huyết tiêu hóa trên <small>(tr. 58)</small>:**
 
-    [![Phụ lục 17 – Lưu đồ xử trí xuất huyết tiêu hóa trên](../assets/sxh/pl17-xuat-huyet-tieu-hoa.png){ .byt-img loading=lazy }](../assets/sxh/pl17-xuat-huyet-tieu-hoa.png){ target=_blank }
+    [![Phụ lục 17 – Lưu đồ xử trí xuất huyết tiêu hóa trên](../assets/sxh/pl17-xuat-huyet-tieu-hoa.png){ .byt-img loading=lazy width=1356 height=2001 }](../assets/sxh/pl17-xuat-huyet-tieu-hoa.png){ target=_blank }
     <small class="byt-cap">Phụ lục 17 – Lưu đồ xử trí xuất huyết tiêu hóa trên, QĐ 2760/QĐ-BYT (tr. 58). Chạm vào hình để phóng to.</small>
 
 ## 9. Dư dịch, quá tải dịch (trẻ em) <small>(tr. 27–28)</small>

@@ -14,7 +14,6 @@ theme:
     - navigation.tabs
     - navigation.sections
     - navigation.instant
-    - navigation.top
     - navigation.indexes
     - toc.follow
     - search.suggest
@@ -42,6 +41,7 @@ extra_css:
   - stylesheets/extra.css
 extra_javascript:
   - javascripts/tra-cuu.js
+  - javascripts/len-dau.js
 nav:
   - Tra cứu: index.md
   - Chuyên khoa: chuyen-khoa/index.md

@@ -159,3 +159,18 @@ self.addEventListener("fetch", e => {{
 }});
 """
     (site / "sw.js").write_text(sw, encoding="utf-8")
+
+
+def on_page_content(html, page, config, files, **kw):
+    """Chèn mục lục (các mục h2) ngay sau tiêu đề h1 của mỗi bài."""
+    if page.is_homepage or "toc" in (page.meta.get("hide") or []):
+        return html
+    items = [t for top in page.toc for t in (top.children if top.level == 1 else [top])]
+    if len(items) < 3 or "</h1>" not in html:
+        return html
+    import re as _re
+    li = "".join(
+        f'<li><a href="{t.url}">{_re.sub(r"\s*\((?:[^()]*\s)?tr\. [^()]*\)", "", _re.sub(r"<small>.*?</small>", "", t.title)).strip()}</a></li>'
+        for t in items)
+    nav = f'<nav class="pd-toc" aria-label="Mục lục"><div class="pd-toc-h">Mục lục</div><ul>{li}</ul></nav>'
+    return html.replace("</h1>", "</h1>" + nav, 1)
