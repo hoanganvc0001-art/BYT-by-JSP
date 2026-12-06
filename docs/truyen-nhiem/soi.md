@@ -14,6 +14,10 @@ title: Sởi
     - **Viêm phổi:** SpO2 < 94% → oxy gọng → NCPAP → thở máy; kháng sinh ban đầu amoxicillin-clavulanat uống hoặc cefotaxim/ceftriaxon TM <small>(tr. 14)</small>.
     - **IVIG** 0,25 g/kg/ngày × 3 ngày khi suy hô hấp tiến triển nhanh, viêm não, nhiễm trùng nặng <small>(tr. 15)</small>.
 
+
+!!! info "So sánh bệnh dễ nhầm"
+    Xem [bảng so sánh SXH Dengue – sởi – sốt mò](../so-sanh/sot-phat-ban.md): ban, dấu hiệu gợi ý, xét nghiệm, điều trị, có số trang.
+
 ## 1. Chẩn đoán
 
 | Nội dung | Tiêu chuẩn |

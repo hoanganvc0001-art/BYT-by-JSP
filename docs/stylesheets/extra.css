@@ -150,3 +150,74 @@ body:has(.pd-home), body:has(.pd-home) .md-main { background:#F5F9FE; }
 .pd-home .pd-foot { text-align:center; color:#5B8FC7; margin-top:2rem; }
 body:has(.pd-home) #pd-fs{display:none}
 .md-typeset #pd-count.pd-hint{color:#378ADD;margin-left:0}
+
+/* Kết quả tìm trong nội dung bài (trang chủ) */
+.pd-ft-head { margin: 1.1rem 0 .4rem; font-weight: 700; color: #042C53; font-size: .72rem; }
+.pd-ft { background: #fff; border: 1px solid #B5D4F4; border-radius: 12px; padding: .55rem .7rem; margin: 0 0 .55rem; }
+.pd-ft-title { font-weight: 700; color: #042C53 !important; font-size: .78rem; }
+.pd-ft-sec { display: block; border-top: 1px solid #E6F1FB; margin-top: .4rem; padding-top: .35rem; color: #0C447C !important; font-size: .66rem; line-height: 1.45; }
+.pd-ft-sec b { display: block; color: #185FA5; font-size: .66rem; }
+.pd-ft-sec mark { background: #FFF1A8; color: inherit; padding: 0 1px; border-radius: 2px; }
+
+/* Bảng so sánh bệnh: vừa màn hình điện thoại, cột đầu hẹp, không cuộn ngang */
+.md-typeset:has(.pd-cmp-mark) table:not([class]) { display: table; width: 100%; table-layout: fixed; font-size: .6rem; }
+.md-typeset:has(.pd-cmp-mark) .md-typeset__table { width: 100%; }
+.md-typeset:has(.pd-cmp-mark) table:not([class]) th,
+.md-typeset:has(.pd-cmp-mark) table:not([class]) td { padding: .4em .35em; word-break: normal; overflow-wrap: anywhere; hyphens: auto; }
+.md-typeset:has(.pd-cmp-mark) table:not([class]) th:first-child,
+.md-typeset:has(.pd-cmp-mark) table:not([class]) td:first-child { width: 17%; font-weight: 700; color: #042C53; }
+
+/* ===== Chế độ tối (theo máy hoặc bấm nút trên thanh đầu trang) ===== */
+[data-md-color-scheme="slate"] {
+  --pd-navy:#DCEBFA; --pd-blue:#8DC0F2; --pd-mid:#6FAEEB; --pd-line:#2E4E72; --pd-bg:#13263D;
+  --md-default-bg-color:#0B1726; --md-default-fg-color:#E3EEF9; --md-default-fg-color--light:#A9C3DE;
+  --md-typeset-color:#E3EEF9; --md-typeset-a-color:#8DC0F2;
+  --md-primary-fg-color:#0F2238; --md-primary-fg-color--light:#13263D; --md-primary-fg-color--dark:#0B1726;
+  --md-primary-bg-color:#DCEBFA; --md-primary-bg-color--light:#8DC0F2;
+  --md-accent-fg-color:#8DC0F2; --md-code-bg-color:#13263D;
+  --md-typeset-table-color:#2E4E72;
+}
+[data-md-color-scheme="slate"] .md-header { border-bottom-color:#1E3A5A; }
+[data-md-color-scheme="slate"] .md-typeset h1,
+[data-md-color-scheme="slate"] .md-typeset h2 { color:#DCEBFA; }
+[data-md-color-scheme="slate"] .md-typeset h2 { background:#13263D; border-left-color:#6FAEEB; }
+[data-md-color-scheme="slate"] .md-typeset h3,
+[data-md-color-scheme="slate"] .md-typeset h4 { color:#8DC0F2; border-bottom-color:#2E4E72; }
+[data-md-color-scheme="slate"] .md-typeset h3 .pd-num { background:#2E5F93; color:#fff; }
+[data-md-color-scheme="slate"] .md-typeset .pd-num { color:#8DC0F2; }
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) { background:#0F1E31; }
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) th { background:#13263D; color:#BFD9F3; }
+[data-md-color-scheme="slate"] .md-typeset .pd-toc { background:#13263D; border-color:#2E4E72; }
+[data-md-color-scheme="slate"] .md-typeset .pd-toc-h { color:#DCEBFA; }
+[data-md-color-scheme="slate"] .md-typeset .pd-toc a { color:#8DC0F2; }
+[data-md-color-scheme="slate"] .md-typeset .tomtat > .admonition-title { background:#1F4E80; }
+[data-md-color-scheme="slate"] .md-typeset .admonition.tomtat { border-color:#1F4E80; }
+[data-md-color-scheme="slate"] .md-typeset small.byt-cap { color:#8DC0F2; }
+[data-md-color-scheme="slate"] .md-typeset img.byt-img { border-color:#2E4E72; } /* hình gốc giữ nền trắng để đọc rõ */
+[data-md-color-scheme="slate"] .pd-ok { background:#1F3B5C; color:#DCEBFA; }
+[data-md-color-scheme="slate"] .pd-badge { background:#22354B; color:#DCEBFA; }
+[data-md-color-scheme="slate"] .pd-warn { background:#4A3510; color:#FFE2A8; }
+[data-md-color-scheme="slate"] .pd-bad { background:#4E1E1E; color:#FFD0D0; }
+[data-md-color-scheme="slate"] #pd-fs button { background:#13263D; color:#DCEBFA; }
+[data-md-color-scheme="slate"] #pd-fs button+button { border-left-color:#2E4E72; }
+[data-md-color-scheme="slate"] #pd-top { background:#2E5F93; }
+[data-md-color-scheme="slate"] .pd-report { border-top-color:#2E4E72; }
+[data-md-color-scheme="slate"] .md-typeset .md-button--primary { background:#2E5F93; border-color:#2E5F93; color:#fff; }
+/* Trang chủ tối */
+[data-md-color-scheme="slate"] body:has(.pd-home),
+body:has(.pd-home)[data-md-color-scheme="slate"],
+body:has(.pd-home)[data-md-color-scheme="slate"] .md-main { background:#0B1726; }
+[data-md-color-scheme="slate"] .md-typeset .pd-hero h1 { color:#DCEBFA; }
+[data-md-color-scheme="slate"] .md-typeset .pd-sub { color:#A9C9EA; }
+[data-md-color-scheme="slate"] .pd-home .pd-searchbar { background:#0B1726; }
+[data-md-color-scheme="slate"] .pd-home #pd-q { background-color:#13263D; border-color:#2E4E72; color:#E3EEF9; box-shadow:none; }
+[data-md-color-scheme="slate"] .pd-home #pd-q:focus { border-color:#6FAEEB; }
+[data-md-color-scheme="slate"] .pd-home .pd-card,
+[data-md-color-scheme="slate"] .pd-ft { background:#13263D; border-color:#2E4E72; }
+[data-md-color-scheme="slate"] .pd-home .pd-card .pd-name,
+[data-md-color-scheme="slate"] .pd-ft-title,
+[data-md-color-scheme="slate"] .pd-ft-head { color:#DCEBFA !important; }
+[data-md-color-scheme="slate"] .pd-ft-sec { color:#C9DDF1 !important; border-top-color:#2E4E72; }
+[data-md-color-scheme="slate"] .pd-ft-sec b { color:#8DC0F2; }
+[data-md-color-scheme="slate"] .pd-ft-sec mark { background:#6B5A12; color:#FFF6CC; }
+[data-md-color-scheme="slate"] .md-typeset:has(.pd-cmp-mark) table:not([class]) td:first-child { color:#DCEBFA; }

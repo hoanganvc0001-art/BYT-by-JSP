@@ -20,8 +20,24 @@ theme:
     - search.suggest
     - search.highlight
   palette:
-    primary: custom
-    accent: custom
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/brightness-auto
+        name: "Đang theo máy (bấm: sáng)"
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: "Đang sáng (bấm: tối)"
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: "Đang tối (bấm: theo máy)"
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -50,4 +66,5 @@ not_in_nav: |
 nav:
   - Tra cứu: index.md
   - Chuyên khoa: chuyen-khoa/index.md
+  - So sánh bệnh dễ nhầm: so-sanh/index.md
   - Danh mục văn bản BYT: nguon-tham-khao.md
