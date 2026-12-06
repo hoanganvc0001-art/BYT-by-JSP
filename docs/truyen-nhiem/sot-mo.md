@@ -13,10 +13,6 @@ title: Sốt mò
     - **Chloramphenicol** 50 mg/kg/ngày × 5–7 ngày <small>(tr. 63)</small>.
     - Điều trị đúng thường **hết sốt sau 1–3 ngày** <small>(tr. 63)</small>.
 
-
-!!! info "So sánh bệnh dễ nhầm"
-    Xem [bảng so sánh SXH Dengue – sởi – sốt mò](../so-sanh/sot-phat-ban.md): ban, dấu hiệu gợi ý, xét nghiệm, điều trị, có số trang.
-
 ## 1. Đại cương <small>(tr. 60)</small>
 
 - Bệnh truyền nhiễm cấp tính **lưu hành ở Việt Nam**: sốt, vết loét ngoài da, phát ban, sưng hạch, tổn thương nhiều cơ quan, **có thể tử vong** nếu không điều trị kịp thời.

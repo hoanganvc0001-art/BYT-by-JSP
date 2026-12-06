@@ -15,10 +15,6 @@ title: Sốt xuất huyết Dengue
     - **Dấu hiệu cảnh báo** (≥ 1): vật vã, lừ đừ; đau bụng nhiều, liên tục; nôn ≥ 3 lần/1 giờ hoặc ≥ 4 lần/6 giờ; xuất huyết niêm mạc; gan to > 2 cm; tiểu ít; Hct tăng kèm tiểu cầu giảm nhanh; AST/ALT ≥ 400 U/L; tràn dịch màng phổi, màng bụng <small>(tr. 38–39)</small>.
     - **Nhóm B có chỉ định truyền:** trẻ em bắt đầu 6–7 ml/kg/giờ; người lớn 6 ml/kg/giờ <small>(tr. 13–15)</small>.
 
-
-!!! info "So sánh bệnh dễ nhầm"
-    Xem [bảng so sánh SXH Dengue – sởi – sốt mò](../so-sanh/sot-phat-ban.md): ban, dấu hiệu gợi ý, xét nghiệm, điều trị, có số trang.
-
 ## 1. Chẩn đoán
 
 | Nội dung | Tiêu chuẩn |
