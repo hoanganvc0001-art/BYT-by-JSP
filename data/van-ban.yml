@@ -595,8 +595,39 @@
   xm: true
   thay: ["3942/QĐ-BYT (02/10/2014)"]
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html
-  muc_luc: false
-  benh: []
+  ghi_chu: Đã đối chiếu số QĐ, ngày, văn bản thay thế và mục lục với file PDF (244 trang) người dùng cung cấp 06/12/2026.
+  chi_tiet_map:
+    "Dị ứng thuốc": di-ung-mien-dich/di-ung-thuoc.md
+    "Cơn hen phế quản cấp": di-ung-mien-dich/con-hen-phe-quan-cap.md
+    "Hen phế quản – điều trị dài hạn": di-ung-mien-dich/hen-phe-quan-dai-han.md
+    "Mày đay – phù Quincke": di-ung-mien-dich/may-day-phu-quincke.md
+  benh:
+    - "Dị ứng thuốc | SJS, TEN, DRESS, AGEP, phản vệ do thuốc, Stevens-Johnson, Lyell"
+    - "Cơn hen phế quản cấp | hen cấp, cơn hen, asthma exacerbation"
+    - "Hen phế quản – điều trị dài hạn | hen, asthma, GINA, ICS"
+    - "Mày đay – phù Quincke | mề đay, nổi mề đay, urticaria, phù mạch, angioedema"
+    - "Dị ứng thức ăn | food allergy"
+    - "Viêm mũi dị ứng | allergic rhinitis"
+    - "Viêm kết mạc dị ứng | allergic conjunctivitis"
+    - "Viêm da cơ địa | chàm, eczema, atopic dermatitis"
+    - "Phản ứng quá mẫn với vắc xin | dị ứng vắc xin"
+    - "Dị ứng nọc côn trùng | ong đốt, kiến đốt"
+    - "Phù mạch di truyền | HAE, hereditary angioedema"
+    - "Lupus ban đỏ hệ thống | SLE, lupus"
+    - "Xơ cứng bì hệ thống | systemic sclerosis"
+    - "Viêm da cơ, viêm đa cơ | dermatomyositis, polymyositis"
+    - "Hội chứng kháng phospholipid | APS, antiphospholipid"
+    - "Viêm mạch Schönlein – Henoch | IgA vasculitis, Henoch"
+    - "Viêm mạch ANCA | GPA, MPA, EGPA"
+    - "Viêm gan tự miễn | AIH"
+    - "Hội chứng Sjögren | Sjogren, khô mắt khô miệng"
+    - "Bệnh mô liên kết hỗn hợp | MCTD"
+    - "Phương pháp chẩn đoán bệnh dị ứng và tự miễn | test da, IgE đặc hiệu, ANA"
+    - "Thuốc kháng histamine H1 trong bệnh dị ứng | kháng histamin"
+    - "Glucocorticoid trong bệnh dị ứng – tự miễn | corticoid"
+    - "Thuốc ức chế miễn dịch trong bệnh dị ứng và tự miễn | methotrexat, cyclosporin"
+    - "Tiêm phòng vắc xin ở người bệnh tự miễn | vắc xin tự miễn"
+    - "Liệu pháp miễn dịch đặc hiệu dị nguyên | SLIT, SCIT, giảm mẫn cảm"
 - so: 51/2017/TT-BYT
   ngay: 29/12/2017
   ten: Thông tư hướng dẫn phòng, chẩn đoán và xử trí phản vệ
