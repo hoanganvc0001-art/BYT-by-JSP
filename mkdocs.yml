@@ -42,6 +42,7 @@ extra_css:
 extra_javascript:
   - javascripts/tra-cuu.js
   - javascripts/len-dau.js
+  - javascripts/co-chu.js
 not_in_nav: |
   /*/*.md
   dong-gop.md
