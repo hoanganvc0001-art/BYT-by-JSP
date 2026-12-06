@@ -57,7 +57,7 @@
 .pd-flow .st.end { background:#042C53; border-color:#042C53; color:#fff; }
 .pd-flow .st.end b { color:#fff; }
 .pd-flow .st.alert { background:#fff1d6; border-color:#e5b45a; }
-.pd-flow .ar { text-align:center; color:#378ADD; font-size:1.1rem; line-height:1.4; }
+.pd-flow .ar { text-align:center; color:#378ADD; font-size:.8rem; line-height:1.5; margin:.15rem 0; }
 .pd-flow .br { display:grid; grid-template-columns:1fr 1fr; gap:.5rem; }
 .pd-flow .br > div { display:flex; flex-direction:column; }
 .pd-flow .lb { font-size:.7rem; font-weight:700; color:#185FA5; text-transform:uppercase; margin:.2rem 0 .25rem; }
