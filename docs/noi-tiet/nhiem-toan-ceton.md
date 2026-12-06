@@ -107,7 +107,7 @@ Làm ngay: **chống mất nước, bù đủ insulin, phục hồi điện gi�
 
 ### Kali <small>(tr. 193–194)</small>
 
-- Hạ K máu ở 5% người bệnh, nhưng **tổng lượng K cơ thể luôn thiếu**, dù K máu bình thường hoặc tăng (do toan).
+- Hạ K máu ở 5% người bệnh, nhưng người bệnh **thực chất mất nhiều kali**, dù K máu bình thường hoặc tăng (do toan).
 - Trước khi bù: đo **nước tiểu** (giờ đầu ≥ 60 ml/giờ: thận còn lọc), định lượng K, **điện tim** (T cao nhọn: tăng K; T thấp, có U: hạ K). **Vô niệu: rất thận trọng**, theo dõi K huyết tương, hội chẩn.
 
 | K+ huyết tương (mmol/L) | K bù trong dịch truyền |
