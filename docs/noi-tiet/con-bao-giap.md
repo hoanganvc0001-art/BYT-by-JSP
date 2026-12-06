@@ -7,7 +7,7 @@ title: Cơn bão giáp
 !!! tomtat "Tóm tắt 30 giây"
     - **Nghĩ đến** khi người cường giáp có sốt cao, tim rất nhanh, rối loạn tiêu hóa, kích thích hoặc rối loạn ý thức. **Điều trị ngay, không chờ xét nghiệm** <small>(tr. 74–75)</small>.
     - **Điểm Burch–Wartofsky:** < 25 ít khả năng; 25–44 có khả năng; **≥ 45 nhiều khả năng** <small>(tr. 75)</small>.
-    - **Kháng giáp trước:** (PTU 150–250 mg mỗi 6 giờ hoặc methimazol 20–30 mg mỗi 12 giờ) ; **iod sau 2 giờ**; kèm propranolol và corticoid (hydrocortison 50 mg TM mỗi 6 giờ hoặc dexamethason 2 mg mỗi 6 giờ) <small>(tr. 76–78)</small>.
+    - **Kháng giáp:** PTU 150–250 mg mỗi 6 giờ hoặc methimazol 20–30 mg mỗi 12 giờ; **iod sau 2 giờ**; kèm propranolol và corticoid (hydrocortison 50 mg TM mỗi 6 giờ hoặc dexamethason 2 mg mỗi 6 giờ) <small>(tr. 76–78)</small>.
     - Hạ sốt bằng acetaminophen; **không dùng aspirin** <small>(tr. 79)</small>.
     - **Propranolol** 0,5–1 mg TM chậm mỗi 10 phút hoặc 40–80 mg uống mỗi 6 giờ; dịch **4–5 lít/ngày** những ngày đầu <small>(tr. 77–78)</small>.
     - **Không đáp ứng:** lọc huyết tương. T3 thường về bình thường sau **24–48 giờ** <small>(tr. 79)</small>.
