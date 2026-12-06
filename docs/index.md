@@ -4,17 +4,24 @@ hide:
   - toc
 ---
 
-# Tra cứu phác đồ Bộ Y tế
+<div class="pd-home" markdown>
+
+<div class="pd-hero">
+<img class="pd-logo" src="assets/icons/icon-192.png" alt="" width="72" height="72">
+<h1>Tra cứu phác đồ Bộ Y tế</h1>
+<p class="pd-sub">Tra nhanh phác đồ chẩn đoán và điều trị mới nhất của Bộ Y tế, có số quyết định và số trang gốc cho từng ý.</p>
+</div>
 
 <div class="pd-searchbar">
 <input id="pd-q" type="search" placeholder="Tìm bệnh, viết tắt, số QĐ…" autocomplete="off" enterkeyhint="search">
-<div class="pd-tools" id="pd-chips"></div>
 </div>
-<div class="pd-tools"><span id="pd-count"></span></div>
+<p class="pd-hint" id="pd-count">Gõ không dấu cũng được, ví dụ: sxh, dka, 3592</p>
 
 <div id="pd-results"></div>
 
 <div class="pd-foot">
-Trang tra cứu, không thay thế văn bản gốc và đánh giá lâm sàng. Mỗi mục ghi số quyết định, ngày ban hành và nguồn.<br>
+Trang tra cứu, không thay thế văn bản gốc và đánh giá lâm sàng.<br>
 Cài như app: iPhone (Safari) bấm Chia sẻ → Thêm vào MH chính; Android (Chrome) menu ⋮ → Cài đặt ứng dụng.
+</div>
+
 </div>

@@ -12,33 +12,23 @@
     const box = document.getElementById("pd-q");
     if (!box || box.dataset.ready) return;
     box.dataset.ready = "1";
-    const out = document.getElementById("pd-results"), chips = document.getElementById("pd-chips");
-    const count = document.getElementById("pd-count");
-    let data = [], ck = "";
+    const out = document.getElementById("pd-results"), count = document.getElementById("pd-count");
+    const hint = count.textContent;
+    let data = [];
     fetch("assets/benh.json").then(r => r.json()).then(d => {
       data = d.map(x => ({ ...x, _h: norm([x.ten, x.kw.join(" "), x.so, x.van_ban, x.ck].join(" ")) }));
-      const cks = [...new Set(d.map(x => x.ck))].sort((a, b) => a.localeCompare(b, "vi"));
-      chips.innerHTML = ['<button class="pd-chip on" data-ck="">Tất cả</button>']
-        .concat(cks.map(c => `<button class="pd-chip" data-ck="${c}">${c}</button>`)).join("");
-      chips.onclick = e => {
-        if (!e.target.dataset || e.target.dataset.ck === undefined) return;
-        ck = e.target.dataset.ck;
-        chips.querySelectorAll(".pd-chip").forEach(b => b.classList.toggle("on", b === e.target));
-        render();
-      };
       const q = new URLSearchParams(location.search).get("q");
       if (q) box.value = q;
       render();
     });
     function render() {
       const toks = norm(box.value).split(/\s+/).filter(Boolean);
-      const searching = toks.length > 0;
-      const res = data.filter(x => (!ck || x.ck === ck)
-        && (searching || !x.cu) && toks.every(t => x._h.includes(t)));
+      if (!toks.length) { out.innerHTML = ""; count.textContent = hint; return; }
+      const res = data.filter(x => toks.every(t => x._h.includes(t)));
       res.sort((a, b) => (a.cu - b.cu) || (b.noi_dung - a.noi_dung) || (b.moi - a.moi) || (b.xm - a.xm) || a.ten.localeCompare(b.ten, "vi"));
-      count.textContent = `${res.length} kết quả`;
-      out.innerHTML = res.slice(0, 300).map(card).join("")
-        || "<p>Không tìm thấy. Thử gõ không dấu hoặc viết tắt (VD: copd, sxh, tha).</p>";
+      count.textContent = res.length ? `${res.length} kết quả` : "";
+      out.innerHTML = res.slice(0, 100).map(card).join("")
+        || "<p class='pd-none'>Không tìm thấy. Thử gõ không dấu hoặc viết tắt (VD: copd, sxh, tha).</p>";
     }
     box.addEventListener("input", render);
     document.addEventListener("keydown", e => {
