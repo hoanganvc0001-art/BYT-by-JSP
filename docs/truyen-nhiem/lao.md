@@ -22,19 +22,19 @@ title: Lao
 
 ## 1. Chẩn đoán lao phổi
 
-| Nội dung | Hướng dẫn | Trang |
-|---|---|---|
-| Quyết định chẩn đoán | Có bằng chứng vi khuẩn phù hợp lâm sàng, hoặc mô bệnh học điển hình phù hợp lâm sàng | – |
-| Soi AFB | Ngoại trú: 2 mẫu đờm cách nhau ≥ 2 giờ. Nội trú: 2 mẫu đờm sáng sớm 2 ngày liên tiếp | – |
-| Sinh học phân tử | Ưu tiên Xpert, Truenat thay AFB (theo WHO) | – |
+| Nội dung | Hướng dẫn |
+|---|---|
+| Quyết định chẩn đoán | Có bằng chứng vi khuẩn phù hợp lâm sàng, hoặc mô bệnh học điển hình phù hợp lâm sàng |
+| Soi AFB | Ngoại trú: 2 mẫu đờm cách nhau ≥ 2 giờ. Nội trú: 2 mẫu đờm sáng sớm 2 ngày liên tiếp |
+| Sinh học phân tử | Ưu tiên Xpert, Truenat thay AFB (theo WHO) |
 
 ## 2. Phác đồ lao nhạy cảm
 
-| Mã | Phác đồ | Đối tượng | Thời gian | Trang |
-|---|---|---|---|---|
-| A1 | 2HRZE/4RHE | Người lớn | 6 tháng | – |
-| A2 | 2HRZE/4RH | Trẻ em | 6 tháng | – |
-| A1a | 2HPMZ/2HPM | ≥ 12 tuổi, ≥ 40 kg | 4 tháng | – |
-| A2a | 2HRZE/2RH | Trẻ 3 tháng – 16 tuổi, lao không nặng | 4 tháng | – |
+| Mã | Phác đồ | Đối tượng | Thời gian |
+|---|---|---|---|
+| A1 | 2HRZE/4RHE | Người lớn | 6 tháng |
+| A2 | 2HRZE/4RH | Trẻ em | 6 tháng |
+| A1a | 2HPMZ/2HPM | ≥ 12 tuổi, ≥ 40 kg | 4 tháng |
+| A2a | 2HRZE/2RH | Trẻ 3 tháng – 16 tuổi, lao không nặng | 4 tháng |
 
 *H: isoniazid; R: rifampicin; Z: pyrazinamid; E: ethambutol; P: rifapentin; M: moxifloxacin.*

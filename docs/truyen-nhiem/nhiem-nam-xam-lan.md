@@ -11,7 +11,7 @@ title: Nhiễm nấm xâm lấn
 [Mở văn bản gốc](https://vnras.com/huong-dan-chan-doan-va-dieu-tri-nhiem-nam-xam-lan-theo-bo-y-te-quyet-dinh-so-3429-qd-byt-ngay-14-07-2021/){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (96 trang). Cột "Trang" là số trang trong file PDF (số in ở chân trang nhỏ hơn 2). Dấu * trong văn bản đánh dấu thuốc (ví dụ anidulafungin, isavuconazole, amphotericin B liposomal) mà văn bản lưu ý riêng; xem văn bản gốc.
+    Đã đối chiếu với file PDF toàn văn (96 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF (số in ở chân trang nhỏ hơn 2). Dấu * trong văn bản đánh dấu thuốc (ví dụ anidulafungin, isavuconazole, amphotericin B liposomal) mà văn bản lưu ý riêng; xem văn bản gốc.
 
 !!! warning "Người nhiễm HIV"
     Nấm Cryptococcus và Talaromyces ở người nhiễm HIV còn được hướng dẫn trong văn bản HIV/AIDS của BYT (có thể mới hơn 2021). **Phần đó chưa đối chiếu**; nên xem thêm văn bản HIV hiện hành.
@@ -25,7 +25,7 @@ title: Nhiễm nấm xâm lấn
 
 === "Candida"
 
-    ### Candida máu đơn độc (tr. 51–53)
+    ### Candida máu đơn độc <small>(tr. 51–53)</small>
 
     | Nhóm | Ưu tiên | Thay thế/khác |
     |---|---|---|
@@ -37,7 +37,7 @@ title: Nhiễm nấm xâm lấn
     - **Không giảm bạch cầu:** khám mắt trong tuần đầu; **rút catheter TMTT sớm** nếu nghi liên quan catheter. **Giảm bạch cầu:** soi đáy mắt khi bạch cầu hồi phục; cân nhắc rút catheter tùy ca.
     - **Thời gian:** 2 tuần sau cấy máu âm tính và hết triệu chứng (giảm bạch cầu: thêm điều kiện bạch cầu hồi phục).
 
-    ### Điều trị kinh nghiệm (tr. 53–54)
+    ### Điều trị kinh nghiệm <small>(tr. 53–54)</small>
 
     | Tình huống | Phác đồ |
     |---|---|
@@ -45,9 +45,9 @@ title: Nhiễm nấm xâm lấn
     | Như trên, **chưa dự phòng** | Fluconazol 800 → 400 mg/ngày; hoặc posaconazol 300 mg/ngày; hoặc voriconazol 400 mg × 2 (2 liều) → 200 mg × 2 lần/ngày |
     | Không có bệnh máu ác tính | Khi cấy Candida ở nhiều vị trí không vô trùng, **Candida score ≥ 3** và/hoặc tiêu chuẩn Ostrosky-Zeichner kèm lâm sàng gợi ý: echinocandin; thay thế fluconazol (chưa dùng azol, không có chủng kháng) |
 
-    **Dự phòng ở hồi sức (tr. 54):** không thường quy; chỉ khi đơn vị có tỉ lệ Candida xâm lấn **≥ 5%**, cho người nguy cơ cao: fluconazol 800 → 400 mg/ngày (thay thế: echinocandin). AML, rối loạn sinh tủy đang hóa trị tấn công: fluconazol 400 mg/ngày. Nghi nấm sợi: không dùng fluconazol.
+    **Dự phòng ở hồi sức <small>(tr. 54)</small>:** không thường quy; chỉ khi đơn vị có tỉ lệ Candida xâm lấn **≥ 5%**, cho người nguy cơ cao: fluconazol 800 → 400 mg/ngày (thay thế: echinocandin). AML, rối loạn sinh tủy đang hóa trị tấn công: fluconazol 400 mg/ngày. Nghi nấm sợi: không dùng fluconazol.
 
-    ### Candida cơ quan (tr. 55–57)
+    ### Candida cơ quan <small>(tr. 55–57)</small>
 
     | Vị trí | Ban đầu | Duy trì, thời gian |
     |---|---|---|
@@ -60,7 +60,7 @@ title: Nhiễm nấm xâm lấn
 
 === "Aspergillus"
 
-    ### Aspergillus phổi xâm lấn – điều trị đích (tr. 57–59)
+    ### Aspergillus phổi xâm lấn – điều trị đích <small>(tr. 57–59)</small>
 
     | Lựa chọn | Thuốc, liều |
     |---|---|
@@ -70,15 +70,15 @@ title: Nhiễm nấm xâm lấn
 
     - Ho máu đe dọa tính mạng: nút mạch hoặc phẫu thuật. Giảm tối đa thuốc ức chế miễn dịch.
     - **Thời gian tối thiểu 6–12 tuần**, có thể dài hơn tùy miễn dịch và đáp ứng.
-    - Aspergillus ngoài phổi (TKTW, tim, xương, mắt, xoang, phúc mạc...): voriconazol như trên làm nền, kết hợp phẫu thuật khi cần (tr. 61–62).
+    - Aspergillus ngoài phổi (TKTW, tim, xương, mắt, xoang, phúc mạc...): voriconazol như trên làm nền, kết hợp phẫu thuật khi cần <small>(tr. 61–62)</small>.
 
-    ### Kinh nghiệm và nguy cơ cao (tr. 59–61)
+    ### Kinh nghiệm và nguy cơ cao <small>(tr. 59–61)</small>
 
     - Bệnh máu ác tính/ghép, giảm bạch cầu, sốt > 38°C, kháng sinh tiêm ≥ 96 giờ không cải thiện: voriconazol → amphotericin B → itraconazol → caspofungin → micafungin (theo thứ tự ưu tiên).
     - Sốt + tổn thương phổi không đáp ứng kháng sinh (đã loại lao) ở nhóm chọn lọc (CT có thâm nhiễm mới, hình cắt cụt mạch, ho máu; ghép tạng; corticoid > 3 tuần; COPD; ARDS; xơ gan nằm hồi sức > 7 ngày; viêm phổi cúm; bỏng nặng): **voriconazol đầu tay**, thay thế amphotericin B.
     - Dự phòng ở bệnh máu ác tính, bạch cầu trung tính < 0,5 × 10⁹/L > 7 ngày: **posaconazol** (khuyến cáo A); amphotericin B liposomal khí dung 12,5 mg × 2 lần/tuần (B).
 
-    ### Theo dõi nồng độ đáy (tr. 63–64)
+    ### Theo dõi nồng độ đáy <small>(tr. 63–64)</small>
 
     | Thuốc | Đích | Thời điểm lấy mẫu |
     |---|---|---|
@@ -87,11 +87,11 @@ title: Nhiễm nấm xâm lấn
     | Posaconazol | > 0,7 mg/L (dự phòng); > 1 mg/L (điều trị) | Ngày 5 |
     | Isavuconazol | 2–3 mg/L | Ngày 5 |
 
-    Voriconazol MIC = 2: phối hợp voriconazol + echinocandin hoặc amphotericin B liposomal đơn độc. MIC > 2: amphotericin B liposomal/ABLC, hoặc phối hợp (tr. 63).
+    Voriconazol MIC = 2: phối hợp voriconazol + echinocandin hoặc amphotericin B liposomal đơn độc. MIC > 2: amphotericin B liposomal/ABLC, hoặc phối hợp <small>(tr. 63)</small>.
 
 === "Cryptococcus"
 
-    ### Người HIV âm tính (tr. 64–65)
+    ### Người HIV âm tính <small>(tr. 64–65)</small>
 
     | Tình huống | Phác đồ |
     |---|---|
@@ -99,7 +99,7 @@ title: Nhiễm nấm xâm lấn
     | Suy giảm miễn dịch, **tổn thương TKTW**, hoặc phổi/ngoài phổi nặng | **Tấn công:** amphotericin B (cAmB 0,7–1 mg/kg/ngày, hoặc liposomal 3–6 mg/kg/ngày, hoặc ABLC 5 mg/kg/ngày) **+ flucytosin 100 mg/kg/ngày** chia 4 lần × **2 tuần** → DNT âm tính: **fluconazol 400–800 mg/ngày** (hoặc itraconazol 400 mg/ngày) × **8 tuần** → **duy trì fluconazol 200 mg/ngày** |
     | Hỗ trợ | **Chọc dịch não tủy giảm áp** khi tăng áp lực nội sọ; phẫu thuật khi tổn thương tồn tại kéo dài |
 
-    ### Người HIV dương tính – viêm màng não (tr. 65–67)
+    ### Người HIV dương tính – viêm màng não <small>(tr. 65–67)</small>
 
     - **Tấn công ≥ 2 tuần:** cAmB 0,7–1 mg/kg/ngày hoặc liposomal 3–6 mg/kg/ngày **+ flucytosin 100 mg/kg/ngày**. Thay thế: AmB + fluconazol 800 mg; fluconazol 800 mg + flucytosin; fluconazol 1200 mg/ngày.
     - **Củng cố ≥ 8 tuần** (sau 2 tuần tấn công thành công, cấy DNT âm): fluconazol 400 mg/ngày.
@@ -107,11 +107,11 @@ title: Nhiễm nấm xâm lấn
     - Tổn thương phổi 1 ổ, không TKTW, kháng nguyên máu (+): fluconazol 400 mg/ngày × 12 tháng.
 
     !!! warning "Lưu ý"
-        **Echinocandin không có tác dụng trên Cryptococcus.** Phụ nữ có thai: an toàn nhất là amphotericin B lipid; flucytosin và fluconazol > 400 mg/ngày có thể gây dị tật thai (tr. 67).
+        **Echinocandin không có tác dụng trên Cryptococcus.** Phụ nữ có thai: an toàn nhất là amphotericin B lipid; flucytosin và fluconazol > 400 mg/ngày có thể gây dị tật thai <small>(tr. 67)</small>.
 
 === "Pneumocystis"
 
-    ### Viêm phổi do *Pneumocystis jirovecii* (tr. 67)
+    ### Viêm phổi do *Pneumocystis jirovecii* <small>(tr. 67)</small>
 
     | Nội dung | Hướng dẫn |
     |---|---|
@@ -124,7 +124,7 @@ title: Nhiễm nấm xâm lấn
 
 === "Talaromyces"
 
-    ### *Talaromyces marneffei* (tr. 67–68)
+    ### *Talaromyces marneffei* <small>(tr. 67–68)</small>
 
     **Mức độ:** nặng (nhiều cơ quan + suy hô hấp hoặc tuần hoàn); trung bình (nhiều cơ quan, không suy); nhẹ (chỉ da). Bắt đầu thuốc ngay khi chẩn đoán.
 

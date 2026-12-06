@@ -11,7 +11,7 @@ title: Suy thượng thận cấp
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Cột "Trang" là số trang trong file PDF, trùng số in ở chân trang.
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
 
 !!! warning "Văn bản 2014"
     Chưa tìm thấy bài BYT riêng mới hơn.
@@ -25,12 +25,12 @@ title: Suy thượng thận cấp
 
 ## 1. Chẩn đoán
 
-| Nội dung | Mô tả | Trang |
-|---|---|---|
-| Lâm sàng | Đau thượng vị lan khắp bụng nhưng **bụng mềm**, nôn (dễ nhầm bụng ngoại khoa); mệt lả đến hôn mê hoặc kích thích, sảng; **trụy mạch**, HA hạ nhanh, chi lạnh, mạch nhanh nhỏ; mất nước, sút cân, đau cơ, có thể sốt | 143 |
-| Xét nghiệm | **Na giảm (80%)**, Cl giảm, **K tăng (60%)** (T cao nhọn, QRS giãn, bloc); protid, Hct tăng; **hạ glucose**; tăng bạch cầu ái toan, tăng Ca (6%), toan máu, thiếu máu | 143 |
-| Thể thứ phát | Hạ glucose (50%), hạ Na (15%), tăng bạch cầu ái toan (20%), thiếu máu | 144 |
-| Nguyên nhân | Addison không chẩn đoán/điều trị thiếu kèm nhiễm trùng, phẫu thuật, nôn, tiêu chảy, lợi tiểu, bỏ thuốc; xuất huyết thượng thận hai bên (thuốc chống đông, DIC, Waterhouse-Friderichsen); thuốc (ketoconazol liều cao, rifampicin, phenobarbital, phenytoin); bệnh tuyến yên, Sheehan; **ngừng đột ngột corticoid dùng kéo dài** | 144–145 |
+| Nội dung | Mô tả |
+|---|---|
+| Lâm sàng | Đau thượng vị lan khắp bụng nhưng **bụng mềm**, nôn (dễ nhầm bụng ngoại khoa); mệt lả đến hôn mê hoặc kích thích, sảng; **trụy mạch**, HA hạ nhanh, chi lạnh, mạch nhanh nhỏ; mất nước, sút cân, đau cơ, có thể sốt <small>(tr. 143)</small> |
+| Xét nghiệm | **Na giảm (80%)**, Cl giảm, **K tăng (60%)** (T cao nhọn, QRS giãn, bloc); protid, Hct tăng; **hạ glucose**; tăng bạch cầu ái toan, tăng Ca (6%), toan máu, thiếu máu <small>(tr. 143)</small> |
+| Thể thứ phát | Hạ glucose (50%), hạ Na (15%), tăng bạch cầu ái toan (20%), thiếu máu <small>(tr. 144)</small> |
+| Nguyên nhân | Addison không chẩn đoán/điều trị thiếu kèm nhiễm trùng, phẫu thuật, nôn, tiêu chảy, lợi tiểu, bỏ thuốc; xuất huyết thượng thận hai bên (thuốc chống đông, DIC, Waterhouse-Friderichsen); thuốc (ketoconazol liều cao, rifampicin, phenobarbital, phenytoin); bệnh tuyến yên, Sheehan; **ngừng đột ngột corticoid dùng kéo dài** <small>(tr. 144–145)</small> |
 
 ## 2. Điều trị
 
@@ -44,11 +44,11 @@ title: Suy thượng thận cấp
 <div class="st end">Giảm dần, chuyển hydrocortison uống, duy trì <b>~30 mg/ngày</b></div>
 </div>
 
-| Nội dung | Hướng dẫn | Trang |
-|---|---|---|
-| Mineralocorticoid | DOCA (Syncortil) 5 mg TB, lặp sau 24 giờ (thể vừa); nặng: mỗi 12 giờ, có khi 10 mg mỗi 12 giờ. Khi truyền hydrocortison liên tục: không cần | 146 |
-| Theo dõi 24 giờ đầu | Mỗi giờ: mất nước, mạch, nhiệt độ, nước tiểu, tri giác. Mỗi 4–6 giờ: điện giải máu, niệu, glucose, creatinin, protid, huyết đồ; ECG nhiều lần. Hạn chế di chuyển người bệnh | 146 |
-| Nguyên nhân khởi phát | Tìm và điều trị (kháng sinh khi nhiễm trùng) | 146 |
+| Nội dung | Hướng dẫn |
+|---|---|
+| Mineralocorticoid | DOCA (Syncortil) 5 mg TB, lặp sau 24 giờ (thể vừa); nặng: mỗi 12 giờ, có khi 10 mg mỗi 12 giờ. Khi truyền hydrocortison liên tục: không cần <small>(tr. 146)</small> |
+| Theo dõi 24 giờ đầu | Mỗi giờ: mất nước, mạch, nhiệt độ, nước tiểu, tri giác. Mỗi 4–6 giờ: điện giải máu, niệu, glucose, creatinin, protid, huyết đồ; ECG nhiều lần. Hạn chế di chuyển người bệnh <small>(tr. 146)</small> |
+| Nguyên nhân khởi phát | Tìm và điều trị (kháng sinh khi nhiễm trùng) <small>(tr. 146)</small> |
 
 !!! warning "Một chi tiết liều cần thận trọng"
-    Văn bản ghi "Trường hợp nặng: 100 mg mỗi giờ" cho hydrocortison (tr. 146). (Thông tin không rõ ràng) - Kết quả do AI suy luận: liều này cao bất thường so với phần còn lại của văn bản; cần đối chiếu phác đồ bệnh viện hoặc hỏi chuyên gia.
+    Văn bản ghi "Trường hợp nặng: 100 mg mỗi giờ" cho hydrocortison <small>(tr. 146)</small>. (Thông tin không rõ ràng) - Kết quả do AI suy luận: liều này cao bất thường so với phần còn lại của văn bản; cần đối chiếu phác đồ bệnh viện hoặc hỏi chuyên gia.

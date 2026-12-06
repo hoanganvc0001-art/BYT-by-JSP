@@ -23,11 +23,11 @@ title: Viêm gan vi rút B
 
 ## 1. Chẩn đoán
 
-| Thể | Tiêu chuẩn | Trang |
-|---|---|---|
-| Cấp | Phơi nhiễm 4–24 tuần trước khởi phát; AST/ALT thường > 5 lần ULN; **anti-HBc IgM (+)**; HBsAg (+) (có thể âm ở giai đoạn cửa sổ) | – |
-| Hồi phục / chuyển mạn | Mất HBsAg sau 6 tháng là hồi phục; còn HBsAg sau 6 tháng là chuyển mạn | – |
-| Mạn | HBsAg (+) ≥ 6 tháng. Người lớn chỉ cần HBsAg (+); trẻ em, vị thành niên cần HBsAg (+) kéo dài ≥ 6 tháng | – |
+| Thể | Tiêu chuẩn |
+|---|---|
+| Cấp | Phơi nhiễm 4–24 tuần trước khởi phát; AST/ALT thường > 5 lần ULN; **anti-HBc IgM (+)**; HBsAg (+) (có thể âm ở giai đoạn cửa sổ) |
+| Hồi phục / chuyển mạn | Mất HBsAg sau 6 tháng là hồi phục; còn HBsAg sau 6 tháng là chuyển mạn |
+| Mạn | HBsAg (+) ≥ 6 tháng. Người lớn chỉ cần HBsAg (+); trẻ em, vị thành niên cần HBsAg (+) kéo dài ≥ 6 tháng |
 
 ## 2. Chỉ định điều trị
 
@@ -50,28 +50,28 @@ title: Viêm gan vi rút B
 
 ## 3. Thuốc
 
-| Thuốc | Liều | Lưu ý | Trang |
-|---|---|---|---|
-| TDF | 300 mg/ngày | Tránh khi MLCT < 50 ml/phút hoặc có nguy cơ thận | – |
-| TAF | 25 mg/ngày | Không cần giảm liều ở suy thận, lọc máu; không dùng khi CrCl < 15 ml/phút mà không lọc máu | – |
-| ETV | 0,5 mg/ngày; 1 mg/ngày nếu từng dùng lamivudin hoặc xơ gan mất bù | Không dùng cho phụ nữ có thai | – |
-| TDF/3TC, TDF/FTC | 1 viên/ngày | Chỉ khi không có TDF đơn | – |
-| Peg-IFN-α-2a | 180 µg/tuần × 48 tuần | Một số trường hợp đặc biệt | – |
-| Trẻ 2–11 tuổi | ETV 0,015 mg/kg/ngày (tối đa 0,5 mg); TDF 8 mg/kg/ngày (tối đa 300 mg); TAF 25 mg/ngày (≥ 6 tuổi, ≥ 25 kg) | | – |
+| Thuốc | Liều | Lưu ý |
+|---|---|---|
+| TDF | 300 mg/ngày | Tránh khi MLCT < 50 ml/phút hoặc có nguy cơ thận |
+| TAF | 25 mg/ngày | Không cần giảm liều ở suy thận, lọc máu; không dùng khi CrCl < 15 ml/phút mà không lọc máu |
+| ETV | 0,5 mg/ngày; 1 mg/ngày nếu từng dùng lamivudin hoặc xơ gan mất bù | Không dùng cho phụ nữ có thai |
+| TDF/3TC, TDF/FTC | 1 viên/ngày | Chỉ khi không có TDF đơn |
+| Peg-IFN-α-2a | 180 µg/tuần × 48 tuần | Một số trường hợp đặc biệt |
+| Trẻ 2–11 tuổi | ETV 0,015 mg/kg/ngày (tối đa 0,5 mg); TDF 8 mg/kg/ngày (tối đa 300 mg); TAF 25 mg/ngày (≥ 6 tuổi, ≥ 25 kg) |  |
 
 **Phụ nữ mang thai:** chưa điều trị: dùng TDF hoặc TAF (kể cả khi chưa đủ tiêu chuẩn điều trị, để dự phòng lây truyền mẹ con). Đang dùng ETV: chuyển sang TDF/TAF ít nhất 2 tháng trước khi dự định có thai, hoặc ngay khi phát hiện có thai.
 
 ## 4. Theo dõi
 
-| Đối tượng | Xét nghiệm | Tần suất | Trang |
-|---|---|---|---|
-| Chưa điều trị | Khám, AST/ALT, CTM, TPTNT | 3–6 tháng | – |
-| | HBV DNA, HBeAg/anti-HBe; xơ hóa; siêu âm + AFP | 24–48 tuần | – |
-| Đang điều trị | HBV DNA | Tuần 12, 24, 48, sau đó 24–48 tuần | – |
-| | AST/ALT, CTM | 12–24 tuần | – |
-| | Creatinin, TPTNT | Tháng đầu, sau đó 24–48 tuần | – |
-| | Mật độ xương (TDF); mỡ máu (TAF) | 48 tuần; 24–48 tuần | – |
-| | AFP, AFP-L3, PIVKA II; siêu âm | 24 tuần; 12–24 tuần | – |
+| Đối tượng | Xét nghiệm | Tần suất |
+|---|---|---|
+| Chưa điều trị | Khám, AST/ALT, CTM, TPTNT | 3–6 tháng |
+|  | HBV DNA, HBeAg/anti-HBe; xơ hóa; siêu âm + AFP | 24–48 tuần |
+| Đang điều trị | HBV DNA | Tuần 12, 24, 48, sau đó 24–48 tuần |
+|  | AST/ALT, CTM | 12–24 tuần |
+|  | Creatinin, TPTNT | Tháng đầu, sau đó 24–48 tuần |
+|  | Mật độ xương (TDF); mỡ máu (TAF) | 48 tuần; 24–48 tuần |
+|  | AFP, AFP-L3, PIVKA II; siêu âm | 24 tuần; 12–24 tuần |
 
 ## 5. Ngưng thuốc
 

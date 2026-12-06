@@ -11,7 +11,7 @@ title: Cơn bão giáp
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Cột "Trang" là số trang trong file PDF, trùng số in ở chân trang.
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
 
 !!! warning "Văn bản 2014"
     Chưa tìm thấy bài BYT riêng mới hơn.
@@ -24,14 +24,14 @@ title: Cơn bão giáp
 
 ## 1. Chẩn đoán
 
-| Nội dung | Mô tả | Trang |
-|---|---|---|
-| Yếu tố khởi phát | Ngừng thuốc kháng giáp/Lugol đột ngột; Basedow không điều trị; nhiễm trùng nặng; chấn thương; sinh đẻ; nhiễm toan ceton; NMCT, đột quỵ; phẫu thuật khi chưa bình giáp; sau iod phóng xạ | 71–72 |
-| Giai đoạn bán cấp | Sốt 39–40°C (có thể > 41), thở 35–50 lần/phút, vã mồ hôi, mất nước, sút cân; tim > 140, rung nhĩ, suy tim; run, kích thích, teo cơ; nôn, tiêu chảy, đau bụng, vàng da. HA hạ là dấu hiệu xấu | 73 |
-| Giai đoạn cấp | Rối loạn ý thức, nói nhảm, li bì, co giật, hôn mê | 73 |
-| Xét nghiệm | T3, T4, FT3, FT4 tăng (không cao hơn nhiều so với cường giáp thường); TSH giảm; glucose tăng (hạ glucose: tiên lượng xấu); tăng K, giảm Na, tăng Ca: nghĩ suy thượng thận kèm | 73–74 |
+| Nội dung | Mô tả |
+|---|---|
+| Yếu tố khởi phát | Ngừng thuốc kháng giáp/Lugol đột ngột; Basedow không điều trị; nhiễm trùng nặng; chấn thương; sinh đẻ; nhiễm toan ceton; NMCT, đột quỵ; phẫu thuật khi chưa bình giáp; sau iod phóng xạ <small>(tr. 71–72)</small> |
+| Giai đoạn bán cấp | Sốt 39–40°C (có thể > 41), thở 35–50 lần/phút, vã mồ hôi, mất nước, sút cân; tim > 140, rung nhĩ, suy tim; run, kích thích, teo cơ; nôn, tiêu chảy, đau bụng, vàng da. HA hạ là dấu hiệu xấu <small>(tr. 73)</small> |
+| Giai đoạn cấp | Rối loạn ý thức, nói nhảm, li bì, co giật, hôn mê <small>(tr. 73)</small> |
+| Xét nghiệm | T3, T4, FT3, FT4 tăng (không cao hơn nhiều so với cường giáp thường); TSH giảm; glucose tăng (hạ glucose: tiên lượng xấu); tăng K, giảm Na, tăng Ca: nghĩ suy thượng thận kèm <small>(tr. 73–74)</small> |
 
-### Thang điểm Burch–Wartofsky (tr. 74–75)
+### Thang điểm Burch–Wartofsky <small>(tr. 74–75)</small>
 
 | Tiêu chí | Mức → điểm |
 |---|---|
@@ -46,19 +46,19 @@ title: Cơn bão giáp
 
 ## 2. Điều trị (nhập hồi sức cấp cứu)
 
-| Mục tiêu | Thuốc, liều | Trang |
-|---|---|---|
-| Giảm tổng hợp hormon | **PTU 150–250 mg uống mỗi 6 giờ** hoặc **methimazol 20–30 mg uống mỗi 12 giờ**; có thể tăng liều. Không uống được: qua sonde hoặc hậu môn (methimazol 60 mg/24 giờ hoặc PTU 400 mg mỗi 6 giờ). Theo dõi bạch cầu, FT4, TSH, men gan | 76 |
-| Giảm phóng thích hormon | **Dùng 2 giờ sau thuốc kháng giáp**: natri iodid 0,5–1 g TM mỗi 12 giờ; hoặc SSKI 5 giọt × 4 lần/ngày; hoặc **Lugol 5% 10 giọt × 3 lần/ngày**. Không dùng iod đơn độc | 77 |
-| Tim mạch | **Propranolol 0,5–1 mg TM chậm mỗi 10 phút** (tổng đến 10 mg, mỗi 3 giờ), hoặc **40–80 mg uống mỗi 6 giờ**; hoặc esmolol 250–500 µg/kg trong 10 phút, rồi 50–100 µg/kg/phút. Hen, suy tim: verapamil 5–10 mg TM chậm mỗi 6 giờ (thận trọng). Digital không hiệu quả | 77–78 |
-| Corticoid | **Hydrocortison hemisuccinat 50 mg TM mỗi 6 giờ** hoặc **dexamethason 2 mg TM mỗi 6 giờ** | 78 |
-| Dịch | Mặn ngọt đẳng trương **4–5 lít/ngày** những ngày đầu, thêm kali khi cần; không dùng ngay glucose 30% khi còn mất nước | 78 |
-| Chống đông | Rung nhĩ có huyết khối nhĩ trái: heparin trọng lượng phân tử thấp | 78–79 |
-| Hạ sốt | Chườm mát, acetaminophen. **Không dùng aspirin** (làm tăng T4 tự do) | 79 |
-| An thần | Phenobarbital 0,4–0,8 g/ngày | 79 |
-| Không đáp ứng | Lọc huyết tương hoặc thẩm phân phúc mạc | 79 |
+| Mục tiêu | Thuốc, liều |
+|---|---|
+| Giảm tổng hợp hormon | **PTU 150–250 mg uống mỗi 6 giờ** hoặc **methimazol 20–30 mg uống mỗi 12 giờ**; có thể tăng liều. Không uống được: qua sonde hoặc hậu môn (methimazol 60 mg/24 giờ hoặc PTU 400 mg mỗi 6 giờ). Theo dõi bạch cầu, FT4, TSH, men gan <small>(tr. 76)</small> |
+| Giảm phóng thích hormon | **Dùng 2 giờ sau thuốc kháng giáp**: natri iodid 0,5–1 g TM mỗi 12 giờ; hoặc SSKI 5 giọt × 4 lần/ngày; hoặc **Lugol 5% 10 giọt × 3 lần/ngày**. Không dùng iod đơn độc <small>(tr. 77)</small> |
+| Tim mạch | **Propranolol 0,5–1 mg TM chậm mỗi 10 phút** (tổng đến 10 mg, mỗi 3 giờ), hoặc **40–80 mg uống mỗi 6 giờ**; hoặc esmolol 250–500 µg/kg trong 10 phút, rồi 50–100 µg/kg/phút. Hen, suy tim: verapamil 5–10 mg TM chậm mỗi 6 giờ (thận trọng). Digital không hiệu quả <small>(tr. 77–78)</small> |
+| Corticoid | **Hydrocortison hemisuccinat 50 mg TM mỗi 6 giờ** hoặc **dexamethason 2 mg TM mỗi 6 giờ** <small>(tr. 78)</small> |
+| Dịch | Mặn ngọt đẳng trương **4–5 lít/ngày** những ngày đầu, thêm kali khi cần; không dùng ngay glucose 30% khi còn mất nước <small>(tr. 78)</small> |
+| Chống đông | Rung nhĩ có huyết khối nhĩ trái: heparin trọng lượng phân tử thấp <small>(tr. 78–79)</small> |
+| Hạ sốt | Chườm mát, acetaminophen. **Không dùng aspirin** (làm tăng T4 tự do) <small>(tr. 79)</small> |
+| An thần | Phenobarbital 0,4–0,8 g/ngày <small>(tr. 79)</small> |
+| Không đáp ứng | Lọc huyết tương hoặc thẩm phân phúc mạc <small>(tr. 79)</small> |
 
-**Theo dõi (tr. 79):** phối hợp PTU + iod + dexamethason thường đưa T3 về bình thường sau 24–48 giờ; hồi phục hoàn toàn 7–10 ngày. Hormon giáp mỗi 3–4 ngày. Tìm và điều trị yếu tố khởi phát.
+**Theo dõi <small>(tr. 79)</small>:** phối hợp PTU + iod + dexamethason thường đưa T3 về bình thường sau 24–48 giờ; hồi phục hoàn toàn 7–10 ngày. Hormon giáp mỗi 3–4 ngày. Tìm và điều trị yếu tố khởi phát.
 
 !!! warning "Thuốc kháng giáp"
-    Mất bạch cầu hạt (methimazol 0,1%, PTU 0,5%): ngừng thuốc bắt buộc, dùng kháng sinh, G-CSF. Ngừng khi bạch cầu trung tính < 1.200/mm³ nếu đe dọa mất bạch cầu hạt (tr. 76).
+    Mất bạch cầu hạt (methimazol 0,1%, PTU 0,5%): ngừng thuốc bắt buộc, dùng kháng sinh, G-CSF. Ngừng khi bạch cầu trung tính < 1.200/mm³ nếu đe dọa mất bạch cầu hạt <small>(tr. 76)</small>.

@@ -11,7 +11,7 @@ title: Tăng áp lực thẩm thấu do đái tháo đường
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Cột "Trang" là số trang trong file PDF, trùng số in ở chân trang.
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
 
 !!! warning "Văn bản 2014"
     Chưa tìm thấy bài BYT riêng mới hơn cho mục này. QĐ 5481/QĐ-BYT (2020) về đái tháo đường típ 2 có thể đề cập biến chứng cấp, **chưa đối chiếu**. Một số khuyến cáo quốc tế đã thay đổi sau 2014; dùng kèm phác đồ bệnh viện.
@@ -25,16 +25,16 @@ title: Tăng áp lực thẩm thấu do đái tháo đường
 
 ## 1. Chẩn đoán
 
-| Nội dung | Tiêu chuẩn | Trang |
-|---|---|---|
-| Bốn đặc điểm chính | Glucose ≥ 33,3 mmol/L (thường 55,5–111,1); ceton niệu âm hoặc rất nhẹ; ALTT > 330 mOsm/kg; mất nước nặng | 198 |
-| Thần kinh | Có thể mất ngôn ngữ, liệt nửa người, bán manh, rung giật nhãn cầu, Babinski | 198 |
-| Xét nghiệm bắt buộc | Glucose, điện giải (Na), K, ure, creatinin, HCO3- | 199 |
-| Công thức ALTT | 2 × (Na + K) + ure + glucose (mmol/L); chẩn đoán khi > 330 | 199 |
-| Phân biệt với nhiễm toan ceton | pH > 7,3; HCO3- > 15; ceton (+) nhẹ; thường > 60 tuổi, diễn biến vài ngày–tuần; tử vong đến 50% | 199 |
-| Yếu tố thuận lợi | Nhiễm trùng, glucocorticoid, lợi tiểu, lọc máu, phẫu thuật, đột quỵ, NMCT, viêm tụy, xuất huyết tiêu hóa, mất cảm giác khát | 198 |
+| Nội dung | Tiêu chuẩn |
+|---|---|
+| Bốn đặc điểm chính | Glucose ≥ 33,3 mmol/L (thường 55,5–111,1); ceton niệu âm hoặc rất nhẹ; ALTT > 330 mOsm/kg; mất nước nặng <small>(tr. 198)</small> |
+| Thần kinh | Có thể mất ngôn ngữ, liệt nửa người, bán manh, rung giật nhãn cầu, Babinski <small>(tr. 198)</small> |
+| Xét nghiệm bắt buộc | Glucose, điện giải (Na), K, ure, creatinin, HCO3- <small>(tr. 199)</small> |
+| Công thức ALTT | 2 × (Na + K) + ure + glucose (mmol/L); chẩn đoán khi > 330 <small>(tr. 199)</small> |
+| Phân biệt với nhiễm toan ceton | pH > 7,3; HCO3- > 15; ceton (+) nhẹ; thường > 60 tuổi, diễn biến vài ngày–tuần; tử vong đến 50% <small>(tr. 199)</small> |
+| Yếu tố thuận lợi | Nhiễm trùng, glucocorticoid, lợi tiểu, lọc máu, phẫu thuật, đột quỵ, NMCT, viêm tụy, xuất huyết tiêu hóa, mất cảm giác khát <small>(tr. 198)</small> |
 
-## 2. Điều trị (tr. 200–201)
+## 2. Điều trị <small>(tr. 200–201)</small>
 
 | Nội dung | Hướng dẫn |
 |---|---|

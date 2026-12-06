@@ -18,20 +18,20 @@ title: Đái tháo đường típ 2
 
 ## 1. Tiêu chuẩn chẩn đoán
 
-| Tiêu chí | Ngưỡng | Trang |
-|---|---|---|
-| Glucose huyết tương lúc đói | ≥ 126 mg/dL (7 mmol/L) | – |
-| Glucose huyết tương 2 giờ sau nghiệm pháp 75 g | ≥ 200 mg/dL (11,1 mmol/L) | – |
-| HbA1c (phương pháp chuẩn hóa quốc tế) | ≥ 6,5% (48 mmol/mol) | – |
-| Glucose bất kỳ **kèm** triệu chứng kinh điển hoặc cơn tăng glucose cấp | ≥ 200 mg/dL (11,1 mmol/L) | – |
+| Tiêu chí | Ngưỡng |
+|---|---|
+| Glucose huyết tương lúc đói | ≥ 126 mg/dL (7 mmol/L) |
+| Glucose huyết tương 2 giờ sau nghiệm pháp 75 g | ≥ 200 mg/dL (11,1 mmol/L) |
+| HbA1c (phương pháp chuẩn hóa quốc tế) | ≥ 6,5% (48 mmol/mol) |
+| Glucose bất kỳ **kèm** triệu chứng kinh điển hoặc cơn tăng glucose cấp | ≥ 200 mg/dL (11,1 mmol/L) |
 
 ## 2. Mục tiêu HbA1c (người trưởng thành, không mang thai)
 
-| Nhóm | Mục tiêu | Trang |
-|---|---|---|
-| Chung | < 7% (53 mmol/mol) | – |
-| Người trẻ, mới mắc, không bệnh tim mạch, ít nguy cơ hạ glucose | < 6,5% | – |
-| Lớn tuổi, mắc lâu năm, nhiều bệnh kèm, tiền sử hạ glucose nặng | 7,5–8% | – |
+| Nhóm | Mục tiêu |
+|---|---|
+| Chung | < 7% (53 mmol/mol) |
+| Người trẻ, mới mắc, không bệnh tim mạch, ít nguy cơ hạ glucose | < 6,5% |
+| Lớn tuổi, mắc lâu năm, nhiều bệnh kèm, tiền sử hạ glucose nặng | 7,5–8% |
 
 ## 3. Điều trị thuốc
 

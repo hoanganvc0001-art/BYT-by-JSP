@@ -22,35 +22,35 @@ title: Viêm phổi mắc phải cộng đồng ở người lớn
 
 ## 1. Chẩn đoán
 
-| Nội dung | Hướng dẫn | Trang |
-|---|---|---|
-| Lâm sàng | Khởi phát cấp vài ngày: sốt cao (vi khuẩn điển hình thường > 39°C), rét run, ho khạc đờm mủ, đau ngực kiểu màng phổi. Nhịp thở ≥ 30 lần/phút là dấu hiệu cảnh báo | – |
-| Máu | Bạch cầu > 10 G/L hoặc < 4,4 G/L, ưu thế trung tính; máu lắng, CRP tăng | – |
-| X-quang ngực | Đông đặc, tổn thương kẽ hoặc dạng nốt. Bình thường mà lâm sàng nghi ngờ: chụp lại sau 24–48 giờ | – |
-| CT ngực | Viêm phổi nặng/biến chứng, suy giảm miễn dịch, tái phát hoặc không hồi phục, nghi bệnh khác | – |
-| Nội soi phế quản | Viêm phổi nặng mà xét nghiệm đờm không kết luận; nghi nấm hoặc vi khuẩn kháng thuốc; suy giảm miễn dịch; biến chứng (mủ màng phổi, áp xe) | – |
-| Vi sinh | Nội trú: nhuộm Gram, cấy đờm. Nặng: cấy máu; kháng nguyên niệu phế cầu và Legionella. Ngoại trú: không khuyến cáo xét nghiệm vi sinh thường quy. Mẫu đờm ≥ 1–2 ml, chuyển trong 2 giờ, đạt chuẩn (< 10 tế bào biểu mô, > 25 bạch cầu đa nhân/vi trường) | – |
+| Nội dung | Hướng dẫn |
+|---|---|
+| Lâm sàng | Khởi phát cấp vài ngày: sốt cao (vi khuẩn điển hình thường > 39°C), rét run, ho khạc đờm mủ, đau ngực kiểu màng phổi. Nhịp thở ≥ 30 lần/phút là dấu hiệu cảnh báo |
+| Máu | Bạch cầu > 10 G/L hoặc < 4,4 G/L, ưu thế trung tính; máu lắng, CRP tăng |
+| X-quang ngực | Đông đặc, tổn thương kẽ hoặc dạng nốt. Bình thường mà lâm sàng nghi ngờ: chụp lại sau 24–48 giờ |
+| CT ngực | Viêm phổi nặng/biến chứng, suy giảm miễn dịch, tái phát hoặc không hồi phục, nghi bệnh khác |
+| Nội soi phế quản | Viêm phổi nặng mà xét nghiệm đờm không kết luận; nghi nấm hoặc vi khuẩn kháng thuốc; suy giảm miễn dịch; biến chứng (mủ màng phổi, áp xe) |
+| Vi sinh | Nội trú: nhuộm Gram, cấy đờm. Nặng: cấy máu; kháng nguyên niệu phế cầu và Legionella. Ngoại trú: không khuyến cáo xét nghiệm vi sinh thường quy. Mẫu đờm ≥ 1–2 ml, chuyển trong 2 giờ, đạt chuẩn (< 10 tế bào biểu mô, > 25 bạch cầu đa nhân/vi trường) |
 
 ## 2. Đánh giá mức độ nặng
 
 ### CURB-65
 
-| Điểm | Tử vong 30 ngày | Nơi điều trị | Trang |
-|---|---|---|---|
-| 0–1 | 1,5% | Ngoại trú | – |
-| 2 | 9,2% | Nội trú ngắn ngày hoặc ngoại trú có giám sát | – |
-| 3–5 | 22% | Nội trú; 4–5 điểm cân nhắc ICU | – |
+| Điểm | Tử vong 30 ngày | Nơi điều trị |
+|---|---|---|
+| 0–1 | 1,5% | Ngoại trú |
+| 2 | 9,2% | Nội trú ngắn ngày hoặc ngoại trú có giám sát |
+| 3–5 | 22% | Nội trú; 4–5 điểm cân nhắc ICU |
 
 **CRB-65** (không cần urê): có 1–2 yếu tố thì cân nhắc nhập viện.
 
 ### PSI
 
-| Điểm PSI | Nhóm | Nơi điều trị | Trang |
-|---|---|---|---|
-| ≤ 70 | I–II | Ngoại trú | – |
-| 71–90 | III | Nội trú ngắn hạn | – |
-| 91–130 | IV | Nội trú | – |
-| > 130 | V | ICU | – |
+| Điểm PSI | Nhóm | Nơi điều trị |
+|---|---|---|
+| ≤ 70 | I–II | Ngoại trú |
+| 71–90 | III | Nội trú ngắn hạn |
+| 91–130 | IV | Nội trú |
+| > 130 | V | ICU |
 
 ### Tiêu chuẩn nhập ICU (ATS)
 
@@ -60,11 +60,11 @@ title: Viêm phổi mắc phải cộng đồng ở người lớn
 
 ## 3. Tác nhân theo mức độ
 
-| Mức độ | Tác nhân thường gặp | Trang |
-|---|---|---|
-| Ngoại trú, nhẹ | S. pneumoniae, H. influenzae, M. catarrhalis, M. pneumoniae, C. pneumoniae, vi rút hô hấp | – |
-| Nội trú | Thêm trực khuẩn Gram âm đường ruột, kỵ khí, Legionella, B. pertussis | – |
-| ICU | S. pneumoniae, Gram âm đường ruột, S. aureus, Legionella, M. pneumoniae, P. aeruginosa, một số vi rút | – |
+| Mức độ | Tác nhân thường gặp |
+|---|---|
+| Ngoại trú, nhẹ | S. pneumoniae, H. influenzae, M. catarrhalis, M. pneumoniae, C. pneumoniae, vi rút hô hấp |
+| Nội trú | Thêm trực khuẩn Gram âm đường ruột, kỵ khí, Legionella, B. pertussis |
+| ICU | S. pneumoniae, Gram âm đường ruột, S. aureus, Legionella, M. pneumoniae, P. aeruginosa, một số vi rút |
 
 **Nguy cơ MRSA, P. aeruginosa:** từng nhiễm, nằm viện và dùng kháng sinh tĩnh mạch trong 90 ngày.
 

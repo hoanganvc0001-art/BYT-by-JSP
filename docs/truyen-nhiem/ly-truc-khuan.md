@@ -11,7 +11,7 @@ title: Lỵ trực khuẩn
 [Mở văn bản gốc](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Cột "Trang" là số trang trong file PDF đó.
+    Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
 
 !!! tomtat "Tóm tắt 30 giây"
     - **Chẩn đoán:** soi phân có hồng cầu, bạch cầu đa nhân; cấy phân xác định *Shigella*.
@@ -20,7 +20,7 @@ title: Lỵ trực khuẩn
     - **Thay thế:** ceftriaxon 50–100 mg/kg/ngày × 5 ngày hoặc azithromycin 0,5 g/ngày × 3 ngày.
 
 !!! warning "Văn bản 2015"
-    Chưa tìm thấy bản BYT mới hơn. Ampicillin và co-trimoxazol chỉ dùng **nơi vi khuẩn còn nhạy cảm** (tr. 46).
+    Chưa tìm thấy bản BYT mới hơn. Ampicillin và co-trimoxazol chỉ dùng **nơi vi khuẩn còn nhạy cảm** <small>(tr. 46)</small>.
 
 ## Chẩn đoán
 
@@ -28,23 +28,23 @@ Soi phân (hồng cầu, bạch cầu đa nhân), cấy phân, soi trực tràng
 
 ## Kháng sinh (5 ngày)
 
-| Thuốc | Liều | Trang |
-|---|---|---|
-| Ciprofloxacin | 500 mg × 2 lần/ngày || 46 |
-| Pefloxacin | 400 mg × 2 lần/ngày || 46 |
-| Ofloxacin | 200 mg × 2 lần/ngày || 46 |
-| Levofloxacin | 500 mg × 1 lần/ngày || 46 |
-| Ampicillin | 50–100 mg/kg/ngày chia 4 lần (trẻ em thường 100 mg/kg/ngày) || 46 |
-| Co-trimoxazol | Người lớn: TMP 80/SMX 400 mg, 2 viên × 2 lần/ngày. Trẻ em: TMP 8 mg/kg/ngày chia 2 lần || 46 |
+| Thuốc | Liều |
+|---|---|
+| Ciprofloxacin | 500 mg × 2 lần/ngày |  | 46 |
+| Pefloxacin | 400 mg × 2 lần/ngày |  | 46 |
+| Ofloxacin | 200 mg × 2 lần/ngày |  | 46 |
+| Levofloxacin | 500 mg × 1 lần/ngày |  | 46 |
+| Ampicillin | 50–100 mg/kg/ngày chia 4 lần (trẻ em thường 100 mg/kg/ngày) |  | 46 |
+| Co-trimoxazol | Người lớn: TMP 80/SMX 400 mg, 2 viên × 2 lần/ngày. Trẻ em: TMP 8 mg/kg/ngày chia 2 lần |  | 46 |
 
-## Thuốc thay thế (bài Tiêu chảy do vi khuẩn, tr. 76)
+## Thuốc thay thế <small>(bài Tiêu chảy do vi khuẩn, tr. 76)</small>
 
 Ceftriaxon TM **50–100 mg/kg/ngày × 5 ngày**, hoặc azithromycin **0,5 g/ngày × 3 ngày**. Xem [Tiêu chảy do vi khuẩn](tieu-chay-vi-khuan.md).
 
-## Bù dịch và điều trị triệu chứng (tr. 46–47)
+## Bù dịch và điều trị triệu chứng <small>(tr. 46–47)</small>
 
 - Mất nước nhẹ, không nôn: oresol uống. Trung bình đến nặng, kèm nôn: truyền TM (mặn ngọt, Ringer lactate hoặc Ringer acetate), chọn dịch theo điện giải đồ.
 - Theo dõi mạch, HA, nước tiểu để chỉnh tốc độ dịch.
 - Hạ sốt paracetamol; giảm đau co thắt (atropin, buscopan); chống nôn primperan.
 
-**Biến chứng (tr. 47):** sốc giảm thể tích, suy thận, sa trực tràng (người già), thủng ruột già, nhiễm khuẩn huyết, hội chứng tán huyết urê huyết cao; muộn: suy dinh dưỡng, hội chứng Reiter.
+**Biến chứng <small>(tr. 47)</small>:** sốc giảm thể tích, suy thận, sa trực tràng (người già), thủng ruột già, nhiễm khuẩn huyết, hội chứng tán huyết urê huyết cao; muộn: suy dinh dưỡng, hội chứng Reiter.

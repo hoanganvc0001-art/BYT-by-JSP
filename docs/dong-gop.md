@@ -22,12 +22,12 @@
     - Khi nào chuyển viện: ...
 
 ## 1. Chẩn đoán
-| Nội dung | Hướng dẫn | Trang |
+| Nội dung | Hướng dẫn <small>(tr. N)</small> |
 ## 2. Điều trị
-| Nội dung | Hướng dẫn | Trang |
+| Nội dung | Hướng dẫn <small>(tr. N)</small> |
 ```
 
-Cột **Trang** ghi số trang trong file PDF gốc; chưa có thì ghi "–".
+Số trang trích dẫn ghi nhỏ trong ngoặc, dạng <small>(tr. 12)</small>, là số trang trong file PDF gốc. Lưu đồ dùng nguyên hình của văn bản BYT.
 
 ## Thêm hoặc cập nhật văn bản
 

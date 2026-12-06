@@ -62,3 +62,10 @@
 .pd-flow .br > div { display:flex; flex-direction:column; }
 .pd-flow .lb { font-size:.7rem; font-weight:700; color:#185FA5; text-transform:uppercase; margin:.2rem 0 .25rem; }
 @media screen and (max-width:30em){ .pd-flow .br { grid-template-columns:1fr; } }
+
+/* Hình lưu đồ gốc BYT */
+.md-typeset img.byt-img{display:block;width:100%;height:auto;border:1px solid #85B7EB;border-radius:6px;background:#fff;margin:.4rem 0 .2rem}
+.md-typeset small.byt-cap{display:block;color:#185FA5;margin-bottom:1rem}
+.md-typeset small{font-size:.72em;color:var(--md-default-fg-color--light);font-weight:400;white-space:nowrap}
+.md-typeset h2 small,.md-typeset h3 small{font-size:.6em}
+.md-typeset small.byt-cap{white-space:normal}

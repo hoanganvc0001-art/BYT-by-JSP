@@ -11,7 +11,7 @@ title: Hôn mê suy giáp
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn (275 trang). Cột "Trang" là số trang trong file PDF, trùng số in ở chân trang.
+    Đã đối chiếu với file PDF toàn văn (275 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
 
 !!! warning "Văn bản 2014"
     Chưa tìm thấy bài BYT riêng mới hơn.
@@ -25,15 +25,15 @@ title: Hôn mê suy giáp
 
 ## 1. Chẩn đoán
 
-| Nội dung | Mô tả | Trang |
-|---|---|---|
-| Yếu tố khởi phát | Ngừng/thiếu hormon thay thế, nhiễm lạnh, thuốc (rượu, an thần, thuốc ngủ, lợi tiểu, digital), chấn thương, gây mê, phẫu thuật, NMCT, đột quỵ, xuất huyết tiêu hóa, **nhiễm trùng (nhất là hô hấp)**, hạ glucose | 96 |
-| Lâm sàng | Mặt phù kiểu suy giáp, da khô vàng sáp, rụng lông tóc; sẹo mổ cổ; ngủ gà đến hôn mê (hiếm hôn mê sâu), co giật ~20%; **hạ thân nhiệt không rét run** (thân nhiệt bình thường khi đang nhiễm trùng cũng gợi ý); nhịp chậm, tràn dịch màng phổi/màng tim; liệt ruột, bí tiểu | 96–97 |
-| Xét nghiệm | TSH tăng, FT4/FT3 giảm (hiếm: TSH bình thường do suy giáp trung ương); **Na giảm, có thể < 110 mmol/L**; toan hô hấp (O2 giảm, CO2 tăng); CK, AST, LDH tăng; glucose có thể giảm; thiếu máu | 97 |
-| ECG | Nhịp chậm xoang, điện thế thấp, QT kéo dài | 97 |
-| Phân biệt | Hôn mê do nguyên nhân khác trên người suy giáp; hội chứng bệnh bình giáp (T3, T4 giảm nhưng FT4 bình thường, TSH không tăng) | 97–98 |
+| Nội dung | Mô tả |
+|---|---|
+| Yếu tố khởi phát | Ngừng/thiếu hormon thay thế, nhiễm lạnh, thuốc (rượu, an thần, thuốc ngủ, lợi tiểu, digital), chấn thương, gây mê, phẫu thuật, NMCT, đột quỵ, xuất huyết tiêu hóa, **nhiễm trùng (nhất là hô hấp)**, hạ glucose <small>(tr. 96)</small> |
+| Lâm sàng | Mặt phù kiểu suy giáp, da khô vàng sáp, rụng lông tóc; sẹo mổ cổ; ngủ gà đến hôn mê (hiếm hôn mê sâu), co giật ~20%; **hạ thân nhiệt không rét run** (thân nhiệt bình thường khi đang nhiễm trùng cũng gợi ý); nhịp chậm, tràn dịch màng phổi/màng tim; liệt ruột, bí tiểu <small>(tr. 96–97)</small> |
+| Xét nghiệm | TSH tăng, FT4/FT3 giảm (hiếm: TSH bình thường do suy giáp trung ương); **Na giảm, có thể < 110 mmol/L**; toan hô hấp (O2 giảm, CO2 tăng); CK, AST, LDH tăng; glucose có thể giảm; thiếu máu <small>(tr. 97)</small> |
+| ECG | Nhịp chậm xoang, điện thế thấp, QT kéo dài <small>(tr. 97)</small> |
+| Phân biệt | Hôn mê do nguyên nhân khác trên người suy giáp; hội chứng bệnh bình giáp (T3, T4 giảm nhưng FT4 bình thường, TSH không tăng) <small>(tr. 97–98)</small> |
 
-## 2. Điều trị (tr. 98–99)
+## 2. Điều trị <small>(tr. 98–99)</small>
 
 | Nội dung | Hướng dẫn |
 |---|---|
@@ -46,4 +46,4 @@ title: Hôn mê suy giáp
 | Co giật | Điều trị nguyên nhân (hạ Na, thiếu oxy, hạ glucose); thận trọng barbiturat, benzodiazepin |
 | Khác | Glucose TM; truyền hồng cầu khi thiếu máu rõ; tìm và điều trị nhiễm trùng, thuốc quá liều |
 
-**Tiên lượng xấu (tr. 100):** tuổi cao, nhịp rất chậm, thân nhiệt ban đầu < 30°C hoặc không tăng khi xử trí, suy tuần hoàn nặng, hỗ trợ hô hấp chậm, lạm dụng T3 hoặc lợi tiểu.
+**Tiên lượng xấu <small>(tr. 100)</small>:** tuổi cao, nhịp rất chậm, thân nhiệt ban đầu < 30°C hoặc không tăng khi xử trí, suy tuần hoàn nặng, hỗ trợ hô hấp chậm, lạm dụng T3 hoặc lợi tiểu.

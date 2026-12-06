@@ -20,30 +20,30 @@ title: Viêm gan vi rút C
 
 ## 1. Chẩn đoán
 
-| Thể | Tiêu chuẩn | Trang |
-|---|---|---|
-| Cấp (< 6 tháng) | Anti-HCV chuyển từ âm sang dương; hoặc anti-HCV âm nhưng HCV RNA/HCVcAg dương (người không suy giảm miễn dịch) | – |
-| Mạn (> 6 tháng) | Anti-HCV (+) kèm HCV RNA (+), hoặc HCVcAg (+). Người lọc máu, suy giảm miễn dịch nặng: dựa vào HCV RNA hoặc HCVcAg | – |
+| Thể | Tiêu chuẩn |
+|---|---|
+| Cấp (< 6 tháng) | Anti-HCV chuyển từ âm sang dương; hoặc anti-HCV âm nhưng HCV RNA/HCVcAg dương (người không suy giảm miễn dịch) |
+| Mạn (> 6 tháng) | Anti-HCV (+) kèm HCV RNA (+), hoặc HCVcAg (+). Người lọc máu, suy giảm miễn dịch nặng: dựa vào HCV RNA hoặc HCVcAg |
 
 ## 2. Phác đồ (≥ 3 tuổi, điều trị lần đầu)
 
-| Tình trạng | Phác đồ | Thời gian | Trang |
-|---|---|---|---|
-| Không xơ gan hoặc xơ gan còn bù (Child-Pugh A) | Sofosbuvir/daclatasvir (SOF/DAC) | 12 tuần (24 tuần nếu đã điều trị trước hoặc xơ gan còn bù; cân nhắc nơi kiểu gen 3 > 10%) | – |
-| | Sofosbuvir/velpatasvir (SOF/VEL) | 12 tuần | – |
-| | Glecaprevir/pibrentasvir (G/P), *hiện chưa có tại Việt Nam* | 8 tuần | – |
-| | Sofosbuvir/ledipasvir (SOF/LED), kiểu gen 1, 4, 5, 6 | 12 tuần | – |
-| Xơ gan mất bù (Child-Pugh B, C) | SOF/DAC, SOF/VEL, SOF/LED | 24 tuần, hoặc 12 tuần + ribavirin | – |
-| Viêm gan C cấp (nếu cần điều trị) | SOF/VEL hoặc G/P | 8 tuần | – |
+| Tình trạng | Phác đồ | Thời gian |
+|---|---|---|
+| Không xơ gan hoặc xơ gan còn bù (Child-Pugh A) | Sofosbuvir/daclatasvir (SOF/DAC) | 12 tuần (24 tuần nếu đã điều trị trước hoặc xơ gan còn bù; cân nhắc nơi kiểu gen 3 > 10%) |
+|  | Sofosbuvir/velpatasvir (SOF/VEL) | 12 tuần |
+|  | Glecaprevir/pibrentasvir (G/P), *hiện chưa có tại Việt Nam* | 8 tuần |
+|  | Sofosbuvir/ledipasvir (SOF/LED), kiểu gen 1, 4, 5, 6 | 12 tuần |
+| Xơ gan mất bù (Child-Pugh B, C) | SOF/DAC, SOF/VEL, SOF/LED | 24 tuần, hoặc 12 tuần + ribavirin |
+| Viêm gan C cấp (nếu cần điều trị) | SOF/VEL hoặc G/P | 8 tuần |
 
 ## 3. Liều theo cân nặng (1 lần/ngày)
 
-| Thuốc | Liều | Trang |
-|---|---|---|
-| SOF/DAC | > 25 kg: 400/60 mg; 14–25 kg: 200/30 mg | – |
-| SOF/VEL | > 30 kg: 400/100 mg; 17–30 kg: 200/50 mg; < 17 kg: 150/37,5 mg | – |
-| SOF/LED | > 35 kg: 400/90 mg; 17–35 kg: 200/45 mg; < 17 kg: 150/33,75 mg | – |
-| G/P | > 45 kg: 300/120 mg; 30–45 kg: 250/100 mg; 20–< 30 kg: 200/80 mg; < 20 kg: 150/60 mg | – |
+| Thuốc | Liều |
+|---|---|
+| SOF/DAC | > 25 kg: 400/60 mg; 14–25 kg: 200/30 mg |
+| SOF/VEL | > 30 kg: 400/100 mg; 17–30 kg: 200/50 mg; < 17 kg: 150/37,5 mg |
+| SOF/LED | > 35 kg: 400/90 mg; 17–35 kg: 200/45 mg; < 17 kg: 150/33,75 mg |
+| G/P | > 45 kg: 300/120 mg; 30–45 kg: 250/100 mg; 20–< 30 kg: 200/80 mg; < 20 kg: 150/60 mg |
 
 **Ribavirin:** chống chỉ định khi quá mẫn, Hb < 8,5 g/dL, bệnh hồng cầu hình liềm/thalassemia, có thai hoặc không tránh thai. Giảm liều khi Hb giảm, ngưng khi Hb < 8,5 g/dL. *Liều ribavirin chưa nhập.*
 

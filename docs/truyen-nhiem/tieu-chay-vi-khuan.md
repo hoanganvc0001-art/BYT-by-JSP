@@ -11,7 +11,7 @@ title: Tiêu chảy do vi khuẩn
 [Mở văn bản gốc](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Cột "Trang" là số trang trong file PDF đó.
+    Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
 
 !!! tomtat "Tóm tắt 30 giây"
     - **Bù dịch trước tiên:** mất nước độ 1, uống được → ORS; **độ 2 trở lên** hoặc không uống được → **Ringer lactat** TM.
@@ -23,7 +23,7 @@ title: Tiêu chảy do vi khuẩn
 !!! warning "Liều dùng chủ yếu cho người lớn"
     Văn bản ghi rõ liều kháng sinh chủ yếu áp dụng cho người lớn. Trẻ em: văn bản dẫn "Hướng dẫn xử trí tiêu chảy ở trẻ em" (BYT 2009), **chưa nhập**. Văn bản 2015, chưa tìm thấy bản BYT mới hơn.
 
-## 1. Đánh giá mất nước (tr. 74)
+## 1. Đánh giá mất nước <small>(tr. 74)</small>
 
 | Dấu hiệu | Độ 1 | Độ 2 | Độ 3 |
 |---|---|---|---|
@@ -35,7 +35,7 @@ title: Tiêu chảy do vi khuẩn
 | Chi | Bình thường | Tay chân lạnh | Lạnh toàn thân |
 | Lượng nước mất | 5–6% cân nặng | 7–9% | ≥ 10% |
 
-## 2. Gợi ý căn nguyên (tr. 73–74)
+## 2. Gợi ý căn nguyên <small>(tr. 73–74)</small>
 
 | Căn nguyên | Đặc điểm |
 |---|---|
@@ -46,26 +46,26 @@ title: Tiêu chảy do vi khuẩn
 | *E. coli* EIEC, EPEC, EHEC | Giống hội chứng lỵ |
 | *Salmonella* | Tiêu chảy, sốt cao, nôn, đau bụng |
 
-**Xét nghiệm (tr. 74–75):** công thức máu, điện giải, chức năng thận; soi phân (hồng cầu, bạch cầu, ký sinh trùng); **cấy phân** để xác định.
+**Xét nghiệm <small>(tr. 74–75)</small>:** công thức máu, điện giải, chức năng thận; soi phân (hồng cầu, bạch cầu, ký sinh trùng); **cấy phân** để xác định.
 
 ## 3. Kháng sinh theo căn nguyên (người lớn)
 
-| Căn nguyên | Ưu tiên | Thay thế | Trang |
-|---|---|---|---|
-| *E. coli* (ETEC, EHEC), *Campylobacter*, *Yersinia*, *Salmonella*, *Vibrio* sp. | Ciprofloxacin 0,5 g × 2 lần/ngày, hoặc levofloxacin 0,5 g × 1 lần/ngày; **5 ngày** | Ceftriaxon TM 50–100 mg/kg/ngày × 5 ngày; azithromycin 0,5 g/ngày × 5 ngày; doxycyclin 100 mg × 2 lần/ngày × 5 ngày | 75–76 |
-| *C. difficile* | Metronidazol 250 mg uống mỗi 6 giờ × 7–10 ngày | Vancomycin 250 mg uống mỗi 6 giờ × 7–10 ngày | 76 |
-| *Shigella* | Ciprofloxacin 0,5 g × 2 hoặc levofloxacin 0,5 g × 1 lần/ngày; **5 ngày** | Ceftriaxon TM 50–100 mg/kg/ngày × 5 ngày; azithromycin 0,5 g/ngày × 3 ngày | 76 |
-| Thương hàn (*S. typhi, paratyphi*) | Ciprofloxacin 0,5 g × 2 lần/ngày × 10–14 ngày | Ceftriaxon TM 50–100 mg/kg/ngày × 10–14 ngày | 76 |
-| Tả (*V. cholerae*) | Ciprofloxacin 0,5 g × 2 hoặc norfloxacin 0,4 g × 2 lần/ngày × 3 ngày. **Trẻ < 12 tuổi, phụ nữ có thai:** azithromycin 10 mg/kg/ngày × 3 ngày | Erythromycin 1 g/ngày chia 4 lần (trẻ em 40 mg/kg/ngày) × 3 ngày; doxycyclin 200 mg/ngày × 3 ngày (nếu còn nhạy) | 76 |
+| Căn nguyên | Ưu tiên | Thay thế |
+|---|---|---|
+| *E. coli* (ETEC, EHEC), *Campylobacter*, *Yersinia*, *Salmonella*, *Vibrio* sp. | Ciprofloxacin 0,5 g × 2 lần/ngày, hoặc levofloxacin 0,5 g × 1 lần/ngày; **5 ngày** | Ceftriaxon TM 50–100 mg/kg/ngày × 5 ngày; azithromycin 0,5 g/ngày × 5 ngày; doxycyclin 100 mg × 2 lần/ngày × 5 ngày <small>(tr. 75–76)</small> |
+| *C. difficile* | Metronidazol 250 mg uống mỗi 6 giờ × 7–10 ngày | Vancomycin 250 mg uống mỗi 6 giờ × 7–10 ngày <small>(tr. 76)</small> |
+| *Shigella* | Ciprofloxacin 0,5 g × 2 hoặc levofloxacin 0,5 g × 1 lần/ngày; **5 ngày** | Ceftriaxon TM 50–100 mg/kg/ngày × 5 ngày; azithromycin 0,5 g/ngày × 3 ngày <small>(tr. 76)</small> |
+| Thương hàn (*S. typhi, paratyphi*) | Ciprofloxacin 0,5 g × 2 lần/ngày × 10–14 ngày | Ceftriaxon TM 50–100 mg/kg/ngày × 10–14 ngày <small>(tr. 76)</small> |
+| Tả (*V. cholerae*) | Ciprofloxacin 0,5 g × 2 hoặc norfloxacin 0,4 g × 2 lần/ngày × 3 ngày. **Trẻ < 12 tuổi, phụ nữ có thai:** azithromycin 10 mg/kg/ngày × 3 ngày | Erythromycin 1 g/ngày chia 4 lần (trẻ em 40 mg/kg/ngày) × 3 ngày; doxycyclin 200 mg/ngày × 3 ngày (nếu còn nhạy) <small>(tr. 76)</small> |
 
-Thường dùng đường uống; đường truyền chỉ khi nặng, nhiễm khuẩn toàn thân. Điều chỉnh theo kết quả cấy phân (tr. 75).
+Thường dùng đường uống; đường truyền chỉ khi nặng, nhiễm khuẩn toàn thân. Điều chỉnh theo kết quả cấy phân <small>(tr. 75)</small>.
 
-## 4. Bù dịch và hỗ trợ (tr. 77)
+## 4. Bù dịch và hỗ trợ <small>(tr. 77)</small>
 
 - Độ 1, uống được: **ORS**.
 - Độ 2 trở lên, không uống được: TM **Ringer lactat**; hoặc NaCl 0,9% và glucose 5% tỉ lệ 1:1.
 - Giảm co thắt (spasmaverin), smecta. **Không lạm dụng loperamid**.
 
-**Biến chứng (tr. 77):** sốc giảm thể tích; hạ kali, tăng natri; suy thận cấp; xuất huyết tiêu hóa; suy dinh dưỡng; nhiễm khuẩn huyết.
+**Biến chứng <small>(tr. 77)</small>:** sốc giảm thể tích; hạ kali, tăng natri; suy thận cấp; xuất huyết tiêu hóa; suy dinh dưỡng; nhiễm khuẩn huyết.
 
-**Chẩn đoán phân biệt (tr. 75):** ngộ độc hóa chất; tiêu chảy do virus, ký sinh trùng; bệnh đại tràng khác.
+**Chẩn đoán phân biệt <small>(tr. 75)</small>:** ngộ độc hóa chất; tiêu chảy do virus, ký sinh trùng; bệnh đại tràng khác.

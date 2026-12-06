@@ -19,41 +19,41 @@ title: Bệnh Whitmore
 
 ## 1. Chẩn đoán
 
-| Nội dung | Tiêu chuẩn | Trang |
-|---|---|---|
-| Ca nghi ngờ | Yếu tố dịch tễ (tiếp xúc đất, nước ô nhiễm) và lâm sàng: viêm phổi, nhiễm khuẩn huyết, áp xe cơ quan | – |
-| Ca xác định | Cấy phân lập được *B. pseudomallei*. Cấy lặp lại nhiều bệnh phẩm. PCR có thể làm trên đờm, mủ, nước tiểu | – |
-| Nguy cơ | Đái tháo đường, bệnh gan, thận, phổi mạn tính | – |
+| Nội dung | Tiêu chuẩn |
+|---|---|
+| Ca nghi ngờ | Yếu tố dịch tễ (tiếp xúc đất, nước ô nhiễm) và lâm sàng: viêm phổi, nhiễm khuẩn huyết, áp xe cơ quan |
+| Ca xác định | Cấy phân lập được *B. pseudomallei*. Cấy lặp lại nhiều bệnh phẩm. PCR có thể làm trên đờm, mủ, nước tiểu |
+| Nguy cơ | Đái tháo đường, bệnh gan, thận, phổi mạn tính |
 
 ## 2. Giai đoạn tấn công (TM, ≥ 2 tuần)
 
-| Thuốc | Người lớn | Trẻ em | Trang |
-|---|---|---|---|
-| Ceftazidim (ưu tiên) | 2 g TM chậm mỗi 6–8 giờ, tối đa 8 g/ngày | 50 mg/kg mỗi 6–8 giờ | – |
-| Meropenem | 1 g mỗi 8 giờ; gấp đôi nếu viêm màng não | 25 mg/kg mỗi 8 giờ | – |
-| Imipenem/cilastatin | 1 g mỗi 8 giờ | 25 mg/kg mỗi 8 giờ | – |
-| Co-trimoxazol | Có thể phối hợp (uống hoặc TM) khi nặng: nhiễm khuẩn huyết, viêm màng não, áp xe | | – |
+| Thuốc | Người lớn | Trẻ em |
+|---|---|---|
+| Ceftazidim (ưu tiên) | 2 g TM chậm mỗi 6–8 giờ, tối đa 8 g/ngày | 50 mg/kg mỗi 6–8 giờ |
+| Meropenem | 1 g mỗi 8 giờ; gấp đôi nếu viêm màng não | 25 mg/kg mỗi 8 giờ |
+| Imipenem/cilastatin | 1 g mỗi 8 giờ | 25 mg/kg mỗi 8 giờ |
+| Co-trimoxazol | Có thể phối hợp (uống hoặc TM) khi nặng: nhiễm khuẩn huyết, viêm màng não, áp xe |  |
 
 ## 3. Thời gian theo thể bệnh
 
-| Thể | Tấn công | Duy trì | Trang |
-|---|---|---|---|
-| Áp xe da | 2 tuần | 3 tháng | – |
-| Nhiễm khuẩn huyết không tổn thương cơ quan | 2 tuần | 3 tháng | – |
-| Viêm phổi | 2–4 tuần | 3 tháng | – |
-| Áp xe cơ quan, viêm khớp nhiễm khuẩn | 4 tuần | 3 tháng | – |
-| Viêm xương | 6 tuần | 6 tháng | – |
-| Thần kinh trung ương | 8 tuần | 6 tháng | – |
-| Phình mạch nhiễm khuẩn | 8 tuần | Có thể kéo dài | – |
+| Thể | Tấn công | Duy trì |
+|---|---|---|
+| Áp xe da | 2 tuần | 3 tháng |
+| Nhiễm khuẩn huyết không tổn thương cơ quan | 2 tuần | 3 tháng |
+| Viêm phổi | 2–4 tuần | 3 tháng |
+| Áp xe cơ quan, viêm khớp nhiễm khuẩn | 4 tuần | 3 tháng |
+| Viêm xương | 6 tuần | 6 tháng |
+| Thần kinh trung ương | 8 tuần | 6 tháng |
+| Phình mạch nhiễm khuẩn | 8 tuần | Có thể kéo dài |
 
 Thể nặng, sốc nhiễm khuẩn có thể cần tấn công 4–8 tuần.
 
 ## 4. Giai đoạn duy trì (uống)
 
-| Thuốc | Liều | Trang |
-|---|---|---|
-| Co-trimoxazol | 6–8 mg/kg/liều (tính theo TMP) mỗi 12 giờ | – |
-| Doxycyclin | 100 mg × 2 lần/ngày | – |
-| Amoxicillin-clavulanat (ưu tiên khi có thai) | 60 mg/kg/ngày (theo amoxicillin), tối đa 1000 mg × 3 lần/ngày | – |
+| Thuốc | Liều |
+|---|---|
+| Co-trimoxazol | 6–8 mg/kg/liều (tính theo TMP) mỗi 12 giờ |
+| Doxycyclin | 100 mg × 2 lần/ngày |
+| Amoxicillin-clavulanat (ưu tiên khi có thai) | 60 mg/kg/ngày (theo amoxicillin), tối đa 1000 mg × 3 lần/ngày |
 
 **Phòng bệnh:** chưa có vắc xin. Đi ủng, găng khi tiếp xúc đất, nước; rửa sạch vết thương.
