@@ -7,7 +7,7 @@ repo_name: BYT-by-JSP
 theme:
   name: material
   custom_dir: overrides
-  favicon: assets/icons/icon-192.png
+  favicon: assets/icons/favicon-48.png
   logo: assets/icons/icon-192.png
   language: vi
   features:

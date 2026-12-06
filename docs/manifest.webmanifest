@@ -1,6 +1,6 @@
 {
   "name": "Phác đồ BYT",
-  "short_name": "Phác đồ BYT",
+  "short_name": "BYT by JSP",
   "description": "Tra cứu phác đồ chẩn đoán, điều trị theo văn bản Bộ Y tế",
   "start_url": "./",
   "scope": "./",
