@@ -9,8 +9,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # để lấy ngày cập nhật từng bài
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install mkdocs-material pyyaml
+      - run: sudo apt-get update && sudo apt-get install -y fonts-inter libpango-1.0-0 libpangoft2-1.0-0
+      - run: pip install mkdocs-material pyyaml weasyprint qrcode
       - run: mkdocs gh-deploy --force

@@ -16,6 +16,20 @@ CHU_KY = (ROOT / "docs" / "assets" / "xuat" / "jsp-chu-ky.svg").read_text(encodi
 NAVY, BLUE, MID, LINE = "#042C53", "#185FA5", "#378ADD", "#85B7EB"
 
 
+def _hinh_mo():
+    """Watermark chữ JSP rất mờ giữa trang PDF (vẽ bằng nét, không cần phông)."""
+    import urllib.parse
+    d = ("M37,30 V58 A10,10 0 0 1 17,58 M68,36 C64,29 50,29 50,40 C50,50 68,48 68,59 C68,71 51,71 48,64 "
+         "M79,70 V30 H89 A10,10 0 0 1 89,50 H79")
+    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 22 92 56"><g transform="rotate(-24 56 50)">'
+           f'<path d="{d}" fill="none" stroke="{NAVY}" stroke-opacity="0.06" stroke-width="6" '
+           f'stroke-linecap="round" stroke-linejoin="round"/></g></svg>')
+    return "data:image/svg+xml," + urllib.parse.quote(svg)
+
+
+HINH_MO = _hinh_mo()
+
+
 def la_bai(page):
     """Bài phác đồ = trang có mục 'Nguồn' ở cuối, không phải trang văn bản/chuyên khoa sinh tự động."""
     src = page.file.src_uri
@@ -55,9 +69,25 @@ def the_qr(url, ten, qd):
             f'<text x="160" y="352" text-anchor="middle" font-family="Inter,Roboto,Arial,sans-serif" font-size="12" fill="{BLUE}">{e(qd)}</text></svg>')
 
 
+def ngay_cap_nhat(page):
+    """Ngày sửa gần nhất của file bài (git); không có git thì lấy ngày đối chiếu ghi trong bài."""
+    import subprocess
+    try:
+        d = subprocess.run(["git", "log", "-1", "--format=%cd", "--date=format:%d/%m/%Y", "--", page.file.abs_src_path],
+                           cwd=ROOT, capture_output=True, text=True, timeout=10).stdout.strip()
+        if d:
+            return d
+    except Exception:
+        pass
+    m = re.search(r"[Đđ]ối chiếu (?:ngày )?(\d{1,2}/\d{1,2}/\d{4})", page.markdown or "")
+    return m.group(1) if m else ""
+
+
 def on_page_content(html, page, config, files, **kw):
     if not la_bai(page):
         return html
+    ngay = ngay_cap_nhat(page)
+    html += f'<p class="pd-bien-soan">Biên soạn: JSP{" · Cập nhật " + ngay if ngay else ""}</p>'
     url = config["site_url"].rstrip("/") + "/pdf/" + ten_pdf(page)
     page.meta["_pdf"] = True
     the = the_qr(url, page.title, so_qd(page.markdown))
@@ -75,6 +105,7 @@ def on_page_content(html, page, config, files, **kw):
 
 CSS = f"""
 @page {{ size: A4; margin: 16mm 16mm 20mm 16mm;
+  background: url("{HINH_MO}") no-repeat center / 150mm auto;
   @bottom-left {{ content: element(kyten); vertical-align: middle; }}
   @bottom-center {{ content: string(tieude); font-size: 8pt; color: {BLUE}; vertical-align: middle; }}
   @bottom-right {{ content: "Trang " counter(page) "/" counter(pages); font-size: 8pt; color: {BLUE}; vertical-align: middle; }} }}
@@ -154,8 +185,11 @@ def on_post_build(config, **kw):
         if 'class="pd-xuat"' not in h:
             continue
         i, j = h.find("<article"), h.find("</article>")
+        m_t = re.search(r"<h1[^>]*>(.*?)</h1>", h, re.S)
+        ten = re.sub(r"<[^>]+>", "", m_t.group(1)).replace("&para;", "").replace("¶", "").strip() if m_t else rel.parts[1]
         body = lam_sach(h[h.find(">", i) + 1:j], config["site_url"])
-        doc = (f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>{rel.parts[1]}</title></head><body>'
+        doc = (f'<!doctype html><html lang="vi"><head><meta charset="utf-8"><title>{_html.escape(ten)}</title>'
+               f'<meta name="author" content="JSP"><meta name="description" content="Biên soạn và trình bày: JSP. Nội dung trích nguyên văn từ văn bản Bộ Y tế."></head><body>'
                f'<div id="kyten">{CHU_KY}<span>Made by JSP</span></div>{body}'
                f'<div class="pd-cuoi">Nội dung trích từ văn bản của Bộ Y tế, ghi nguồn ở mục "Nguồn" phía trên. '
                f'Bản xuất ngày {ngay}. Chỉ dùng để tham khảo, đối chiếu văn bản gốc trước khi áp dụng.</div></body></html>')

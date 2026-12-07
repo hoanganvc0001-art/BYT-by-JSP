@@ -67,6 +67,7 @@ extra_javascript:
 not_in_nav: |
   /*/*.md
   dong-gop.md
+  gioi-thieu.md
 nav:
   - Tra cứu: index.md
   - Chuyên khoa: chuyen-khoa/index.md
