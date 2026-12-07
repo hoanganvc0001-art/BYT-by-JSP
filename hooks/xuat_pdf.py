@@ -16,19 +16,6 @@ CHU_KY = (ROOT / "docs" / "assets" / "xuat" / "jsp-chu-ky.svg").read_text(encodi
 NAVY, BLUE, MID, LINE = "#042C53", "#185FA5", "#378ADD", "#85B7EB"
 
 
-def _hinh_mo():
-    """Watermark chữ JSP rất mờ giữa trang PDF (vẽ bằng nét, không cần phông)."""
-    import urllib.parse
-    d = ("M37,30 V58 A10,10 0 0 1 17,58 M68,36 C64,29 50,29 50,40 C50,50 68,48 68,59 C68,71 51,71 48,64 "
-         "M79,70 V30 H89 A10,10 0 0 1 89,50 H79")
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="10 22 92 56"><g transform="rotate(-24 56 50)">'
-           f'<path d="{d}" fill="none" stroke="{NAVY}" stroke-opacity="0.06" stroke-width="6" '
-           f'stroke-linecap="round" stroke-linejoin="round"/></g></svg>')
-    return "data:image/svg+xml," + urllib.parse.quote(svg)
-
-
-HINH_MO = _hinh_mo()
-
 
 def la_bai(page):
     """Bài phác đồ = trang có mục 'Nguồn' ở cuối, không phải trang văn bản/chuyên khoa sinh tự động."""
@@ -105,7 +92,6 @@ def on_page_content(html, page, config, files, **kw):
 
 CSS = f"""
 @page {{ size: A4; margin: 16mm 16mm 20mm 16mm;
-  background: url("{HINH_MO}") no-repeat center / 150mm auto;
   @bottom-left {{ content: element(kyten); vertical-align: middle; }}
   @bottom-center {{ content: string(tieude); font-size: 8pt; color: {BLUE}; vertical-align: middle; }}
   @bottom-right {{ content: "Trang " counter(page) "/" counter(pages); font-size: 8pt; color: {BLUE}; vertical-align: middle; }} }}

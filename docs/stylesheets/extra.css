@@ -487,6 +487,6 @@ body:has(.pd-home) .md-content__inner::before { display:none; }
 .pd-qr-ghi{font-size:.65rem;color:#185FA5;margin:0}
 @media print{.pd-xuat{display:none}}
 /* Ghi nhận biên soạn (chân trang web, cuối bài) */
-.pd-banquyen{font-size:.6rem;color:#8a97a6;margin-top:.15rem;line-height:1.5}
+.pd-banquyen{font-size:.68rem;color:#8a97a6;margin-top:.15rem;line-height:1.5}
 .pd-banquyen a{color:inherit;text-decoration:underline}
-.md-typeset .pd-bien-soan{font-size:.68rem;color:#6b7a8c;margin-top:1rem;padding-top:.5rem;border-top:1px dashed #CFE2F5}
+.md-typeset .pd-bien-soan{font-size:.76rem;color:#6b7a8c;margin-top:1rem;padding-top:.5rem;border-top:1px dashed #CFE2F5}
