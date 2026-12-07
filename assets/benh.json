@@ -1951,7 +1951,7 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-cap/",
 "ten": "Lơ xê mi cấp",
 "kw": [
 "bạch cầu cấp",
@@ -1959,7 +1959,7 @@
 "ALL",
 "leukemia"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1968,12 +1968,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-lympho-cap-tre-em/",
 "ten": "Lơ xê mi lympho cấp ở trẻ em",
 "kw": [
 "ALL trẻ em"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1982,12 +1982,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-tuy-cap-tre-em/",
 "ten": "Lơ xê mi tủy cấp ở trẻ em",
 "kw": [
 "AML trẻ em"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1996,13 +1996,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-tuy-man/",
 "ten": "Lơ xê mi tủy mạn",
 "kw": [
 "CML",
 "bạch cầu tủy mạn"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2011,12 +2011,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-tuy-mono-man/",
 "ten": "Lơ xê mi tủy-mono mạn",
 "kw": [
 "CMML"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2025,13 +2025,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/da-hong-cau-nguyen-phat/",
 "ten": "Đa hồng cầu nguyên phát",
 "kw": [
 "PV",
 "polycythemia vera"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2040,12 +2040,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/tang-tieu-cau-tien-phat/",
 "ten": "Tăng tiểu cầu tiên phát",
 "kw": [
 "ET"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
