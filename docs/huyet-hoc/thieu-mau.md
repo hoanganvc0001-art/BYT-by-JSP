@@ -150,7 +150,7 @@ title: Thiếu máu: xếp loại, chẩn đoán và điều trị
 [Mở văn bản gốc](https://caselaw.vn/van-ban-phap-luat/508729-quyet-dinh-so-1832-qd-byt-ngay-01-07-2022-cua-bo-truong-bo-y-te-ve-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-mot-so-benh-ly-huyet-hoc){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đối chiếu với file PDF toàn văn 529 trang. Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF; số in ở đầu trang tài liệu = số trang PDF − 1.
+    Đối chiếu với file PDF toàn văn 529 trang. Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF. Số in ở đầu trang tài liệu lệch không đều so với trang PDF (ít hơn 1 ở phần đầu, nhiều hơn 2 từ khoảng trang 109, trùng nhau ở cuối tài liệu).
 
 !!! note "Ghi chú văn bản gốc"
     - MCV ghi "80-100 fl (10-15 lít)" (tr. 11): đơn vị đúng là 10⁻¹⁵ lít; MCHC "lượng huyết sắc số" (= sắc tố).

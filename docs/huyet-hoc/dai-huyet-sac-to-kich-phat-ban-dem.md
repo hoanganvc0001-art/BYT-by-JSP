@@ -126,7 +126,7 @@ Suy tủy hoặc rối loạn sinh tủy: có thể điều trị thuốc **ức
 [Mở văn bản gốc](https://caselaw.vn/van-ban-phap-luat/508729-quyet-dinh-so-1832-qd-byt-ngay-01-07-2022-cua-bo-truong-bo-y-te-ve-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-mot-so-benh-ly-huyet-hoc){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    Đối chiếu với file PDF toàn văn 529 trang. Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF; số in ở đầu trang tài liệu = số trang PDF − 1.
+    Đối chiếu với file PDF toàn văn 529 trang. Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF. Số in ở đầu trang tài liệu lệch không đều so với trang PDF (ít hơn 1 ở phần đầu, nhiều hơn 2 từ khoảng trang 109, trùng nhau ở cuối tài liệu).
 
 !!! warning "Ghi chú khi đối chiếu"
     Tần suất xét nghiệm CD55/CD59 sau chẩn đoán không thống nhất trong văn bản: mục 2.4 ghi **2 tháng/lần trong 2 năm** <small>(tr. 44)</small>, mục 5.2 ghi **6 tháng/lần trong 2 năm** <small>(tr. 47)</small>. Văn bản nêu chiến lược ức chế bổ thể và theo dõi người dùng eculizumab nhưng không ghi liều eculizumab.

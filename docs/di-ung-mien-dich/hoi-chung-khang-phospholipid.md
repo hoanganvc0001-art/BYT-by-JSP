@@ -4,6 +4,9 @@ title: Hội chứng kháng phospholipid
 
 # Hội chứng kháng phospholipid
 
+!!! warning "Bài gộp từ 2 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng (mục 1–4). Mục 5 là bài "Hội chứng antiphospholipid" của **QĐ 1832/QĐ-BYT (01/07/2022)** về Huyết học. **Khi khác nhau, theo QĐ 3592** (mới hơn). Số trang "(QĐ 1832, tr. …)" là của văn bản đó; còn lại là của QĐ 3592.
+
 !!! tomtat "Tóm tắt 30 giây"
     - APS = **huyết khối** (động mạch, tĩnh mạch) hoặc **biến cố sản khoa** + **aPL dương tính** (aCL, anti-β2GPI, kháng đông lupus); nguyên phát hoặc thứ phát (nhất là SLE) <small>(tr. 145)</small>.
     - Chẩn đoán: **Sapporo sửa đổi** (≥ 1 lâm sàng + ≥ 1 xét nghiệm, aPL dương tính **2 lần cách ≥ 12 tuần**) hoặc **ACR/EULAR 2023** (**≥ 3 điểm lâm sàng + ≥ 3 điểm xét nghiệm**) <small>(tr. 147–149)</small>.
@@ -140,11 +143,66 @@ Có thể dùng **Sapporo sửa đổi** (Bảng 1) hoặc **ACR/EULAR 2023** (B
 - **Hydroxychloroquin:** giảm kích thước, thời gian tồn tại huyết khối.
 - **Corticoid:** APS thứ phát, CAPS; cân nhắc trong 3 tháng đầu thai kỳ khi biến chứng thai tái phát; giảm tiểu cầu, viêm mạch, bệnh tự miễn kèm.
 
+## 5. Phác đồ QĐ 1832/2022 (Huyết học) <small>(QĐ 1832, tr. 89–93)</small>
+
+### Biểu hiện lâm sàng liên quan APS <small>(QĐ 1832, tr. 89)</small>
+
+Dấu hiệu quan trọng (*): **huyết khối động mạch hoặc tĩnh mạch***; **biến chứng thai sản** do suy nhau thai (sảy thai, chậm phát triển trong tử cung, tiền sản giật, đẻ non, rau bong)*; **đột quỵ, nhồi máu não***; suy thượng thận do huyết khối thượng thận*; Budd-Chiari, huyết khối mạc treo, gan, hoại tử thực quản, loét dạ dày-ruột, hoại tử túi mật*; **APS toàn phát (thê thảm)** với huyết khối đa vi mạch*. Khác: mảng tím xanh dạng lưới, viêm mạch hoại tử da; bệnh mạch vành, van tim, thận; tăng áp động mạch phổi; hội chứng phổi cấp; xơ vữa, bệnh động mạch ngoại vi; võng mạc; mất thính giác.
+
+### Khi nào xét nghiệm aPL <small>(QĐ 1832, tr. 90)</small>
+
+Xét nghiệm aCL, anti-β2GPI, kháng phosphatidylcholin, phosphatidylethanolamin, phosphatidylserin và **kháng đông lupus (LA)** khi:
+
+- Tắc tĩnh mạch và/hoặc động mạch ở người **dưới 50 tuổi**.
+- Tắc mạch vị trí **không thường gặp** hoặc liên quan bệnh tự miễn.
+- **APTT kéo dài không rõ nguyên nhân**.
+- Phụ nữ có biến chứng thai nghén không giải thích được.
+- Lupus, bệnh tự miễn: nếu âm tính, làm lại định kỳ.
+
+### Chẩn đoán theo Sydney 2006 (ISTH) <small>(QĐ 1832, tr. 90)</small>
+
+- **Lâm sàng**: huyết khối (tĩnh mạch, động mạch, mao mạch; xác nhận bằng hình ảnh hoặc mô bệnh học, không viêm thành mạch); hoặc biến chứng thai sản: ≥ 1 lần thai chết lưu **sau 10 tuần** không giải thích được (hình thái bình thường); ≥ 1 lần **đẻ non trước 34 tuần** do sản giật, tiền sản giật nặng hoặc suy bánh rau; **≥ 3 lần sảy thai tự phát trước 10 tuần** không do bất thường hormon mẹ hay nhiễm sắc thể bố mẹ.
+- **Xét nghiệm**: LA, aCL, anti-β2GPI, kháng phosphatidylcholin, phosphatidylethanolamin, phosphatidylserin dương tính; có ý nghĩa khi **dương tính ≥ 2 lần cách nhau ≥ 12 tuần**.
+- Cần **≥ 1 tiêu chuẩn lâm sàng + ≥ 1 tiêu chuẩn xét nghiệm**.
+
+!!! note "Khác biệt"
+    QĐ 1832 tính cả kháng thể kháng phosphatidylcholin, phosphatidylethanolamin, phosphatidylserin là tiêu chuẩn xét nghiệm; QĐ 3592 (Sapporo sửa đổi, ACR/EULAR 2023) chỉ dùng LA, aCL, anti-β2GPI <small>(tr. 147–149)</small>.
+
+### Xếp loại và phân biệt <small>(QĐ 1832, tr. 91)</small>
+
+- **Tiên phát**: không tìm được nguyên nhân hay bệnh phối hợp.
+- **Thứ phát**: sau hoặc kèm lupus, bệnh tự miễn, tổ chức liên kết; do thuốc (procainamid, hydralazin, quinidin, phenothiazin, penicillin…).
+- **APS toàn phát (CAPS)**: tắc mạch **≥ 3 cơ quan**, trong đó tắc vi mạch ít nhất 1 cơ quan; xảy ra đồng thời hoặc **trong ≤ 1 tuần**; có aPL.
+- **Phân biệt**: bệnh sinh aPL (giang mai, Lyme, HIV, thuốc: làm lại aPL sau mỗi 6 tuần); **hemophilia A mắc phải** (APTT kéo dài: định lượng yếu tố nội sinh, hoạt tính kháng VIII); CAPS với **DIC, TTP**.
+
+### Điều trị <small>(QĐ 1832, tr. 91–93)</small>
+
+- **Huyết khối**: heparin tiêu chuẩn hoặc LMWH, sau đó chuyển **warfarin** hoặc **aspirin 70–100 mg/ngày** dài hạn; **INR thường 2–3**.
+    - **UFH**: 5.000–10.000 U/12 giờ tiêm dưới da hoặc TM; hoặc khởi đầu 5.000 U, sau đó truyền TM liên tục **1.000–2.000 U/giờ**, duy trì **rAPTT 1,5–2,0**.
+    - **LMWH**: **1,5 mg/kg/ngày** hoặc **1 mg/kg × 2 lần/ngày** tiêm dưới da; anti-Xa **0,5–1 U/ml**.
+    - Tắc mạch khi đang dùng kháng vitamin K: **INR 3–4**, hoặc thêm **aspirin 70–100 mg/ngày**, hoặc đổi **LMWH 20–40 mg/ngày** (liều dự phòng) <small>(QĐ 1832, tr. 91–92)</small>.
+    - Statin khi mỡ máu cao, xơ vữa. **Không dự phòng** nếu chưa tắc mạch hay sảy thai; theo dõi kháng thể 3 tháng/lần.
+- **Biến chứng thai nghén** <small>(QĐ 1832, tr. 92)</small>:
+    - aPL (+), chưa tắc mạch/sảy thai: theo dõi; hiệu giá cao, tiền sử gia đình tự miễn, đau nửa đầu: có thể aspirin liều thấp.
+    - Sảy thai ≥ 2 lần: chưa có thai mà dự định có thai thì aspirin liều thấp, **LMWH dự phòng ngay khi có thai**; đã có thai: **LMWH + aspirin 70–100 mg/ngày**, ngừng **24 giờ trước sinh**, dùng lại **4–6 giờ sau sinh**, kéo dài **tối thiểu 6–8 tuần** sau sinh.
+    - Sảy thai > 3 lần (± huyết khối, SLE): **ngừng kháng vitamin K**, dùng LMWH + aspirin như trên.
+    - Siêu âm thai, dịch ối **mỗi 4 tuần**; Doppler tử cung-rau lúc **20–24 tuần**.
+- **CAPS** <small>(QĐ 1832, tr. 92)</small>: **methylprednisolon 1.000 mg/ngày × 3 ngày**, duy trì 1–2 mg/kg/ngày; heparin; **IVIG 1 g/kg/ngày × 1–2 ngày** hoặc **0,4 g/kg/ngày × 5 ngày**; trao đổi huyết tương; cân nhắc tiêu sợi huyết (streptokinase, urokinase, t-PA); **cyclophosphamid 2–3 mg/kg/ngày** (CAPS liên quan lupus); cân nhắc rituximab.
+- **Bệnh kèm** <small>(QĐ 1832, tr. 92–93)</small>: corticoid chỉ khi CAPS, giảm tiểu cầu nặng, tan máu; ức chế miễn dịch chỉ cho SLE, giảm tiểu cầu, tan máu, suy thận (không dùng cho APS nguyên phát); **hydroxychloroquin 200–400 mg/ngày** (SLE, APS thứ phát).
+- **Theo dõi** <small>(QĐ 1832, tr. 93)</small>: dấu hiệu tắc mạch; LA, aCL, anti-β2GPI **3 tháng (12 tuần)/lần**; warfarin theo INR, UFH theo APTT, LMWH theo anti-Xa.
+
+!!! note "Khác biệt"
+    - Aspirin: QĐ 1832 ghi **70–100 mg/ngày**; QĐ 3592 ghi **75–100 mg/ngày** <small>(tr. 150)</small>.
+    - Heparin sau sinh: QĐ 1832 **tối thiểu 6–8 tuần**; QĐ 3592 **6 tuần** <small>(tr. 151)</small>.
+    - QĐ 1832 không đề cập DOAC; QĐ 3592 chỉ cho DOAC khi không đạt INR hoặc chống chỉ định VKA <small>(tr. 150)</small>.
+
 ## Nguồn và văn bản gốc
 
-<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span>
+<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span> <span class="pd-badge">Huyết học</span>
 
 **Nguồn:** bài "Hội chứng kháng phospholipid" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
+
+**Nguồn bổ sung:** bài "Hội chứng antiphospholipid" trong Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học, **QĐ 1832/QĐ-BYT ngày 01/07/2022** (gộp ngày 07/12/2026). Số trang "(QĐ 1832, tr. …)" là số trang trong file PDF 529 trang.
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 
