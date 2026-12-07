@@ -985,6 +985,12 @@
     "Vảy phấn dạng lichen": da-lieu/vay-phan-dang-lichen.md
     "Đỏ da toàn thân": da-lieu/do-da-toan-than.md
     "Bệnh lichen phẳng": da-lieu/lichen-phang.md
+    "Bệnh giang mai": da-lieu/giang-mai.md
+    "Viêm âm đạo do trùng roi": da-lieu/trung-roi-am-dao.md
+    "Bệnh lậu": da-lieu/lau.md
+    "Nhiễm Herpes simplex sinh dục": da-lieu/herpes-sinh-duc.md
+    "Bệnh do Chlamydia trachomatis": da-lieu/chlamydia.md
+    "Bệnh sùi mào gà": da-lieu/sui-mao-ga.md
   ngay: 06/12/2023
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
   ck: Da liễu
@@ -1039,12 +1045,12 @@
     - "Vảy phấn dạng lichen | PLEVA PLC Mucha Habermann"
     - "Đỏ da toàn thân | erythroderma"
     - "Bệnh lichen phẳng | lichen planus"
-    - "Bệnh giang mai"
-    - "Viêm âm đạo do trùng roi"
-    - "Bệnh lậu"
-    - "Nhiễm Herpes simplex sinh dục"
-    - "Bệnh do Chlamydia trachomatis"
-    - "Bệnh sùi mào gà"
+    - "Bệnh giang mai | syphilis Treponema RPR TPHA benzathin"
+    - "Viêm âm đạo do trùng roi | Trichomonas trichomoniasis metronidazol"
+    - "Bệnh lậu | gonorrhea Neisseria ceftriaxon"
+    - "Nhiễm Herpes simplex sinh dục | HSV-2 genital herpes aciclovir"
+    - "Bệnh do Chlamydia trachomatis | hột xoài LGV azithromycin doxycyclin"
+    - "Bệnh sùi mào gà | HPV genital warts condyloma"
     - "Ung thư biểu mô tế bào đáy"
     - "Ung thư biểu mô tế bào vảy"
     - "Ung thư tế bào hắc tố"

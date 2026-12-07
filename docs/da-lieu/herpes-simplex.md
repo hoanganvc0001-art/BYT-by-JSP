@@ -83,6 +83,9 @@ Vị trí: da, bán niêm mạc, niêm mạc.
 - Không tiếp xúc trực tiếp với tổn thương hoặc chất bài tiết qua da, niêm mạc của người bệnh.
 - Nâng cao thể trạng, dự phòng tái phát.
 
+!!! info "Xem thêm"
+    Herpes vùng sinh dục (phác đồ riêng trong chương bệnh lây truyền qua đường tình dục): [Herpes sinh dục](herpes-sinh-duc.md).
+
 ## Nguồn và văn bản gốc
 
 <span class="pd-badge pd-ok">Đã đối chiếu số QĐ</span> <span class="pd-badge">Da liễu</span>
