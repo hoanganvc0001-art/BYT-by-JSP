@@ -153,14 +153,22 @@ self.addEventListener("activate", e => {{
 }});
 self.addEventListener("fetch", e => {{
   if (e.request.method !== "GET" || new URL(e.request.url).origin !== location.origin) return;
-  // Mở nhanh: trả bản đã lưu ngay, cập nhật bản mới ở nền (lần mở sau sẽ thấy).
-  const net = fetch(e.request).then(r => {{
-    if (r.ok) {{ const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }}
-    return r;
-  }});
+  const url = new URL(e.request.url);
+  const save = r => {{ if (r.ok) {{ const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }} return r; }};
+  // Trang, CSS, JS, dữ liệu tìm kiếm: lấy bản mới trên mạng trước (tối đa 4 giây), mất mạng mới dùng bản đã lưu.
+  if (e.request.mode === "navigate" || /\.(css|js|json|webmanifest)$/.test(url.pathname)) {{
+    const net = fetch(e.request, {{ cache: "no-cache" }}).then(save);
+    const timeout = new Promise(res => setTimeout(res, 4000));
+    e.respondWith(Promise.race([net.catch(() => null), timeout.then(() => null)]).then(r => r ||
+      caches.match(e.request, {{ ignoreSearch: true }}).then(hit => hit || net.catch(() =>
+        e.request.mode === "navigate" ? caches.match("./") : Response.error()))));
+    return;
+  }}
+  // Hình ảnh, phông chữ: dùng bản đã lưu ngay, cập nhật ở nền.
+  const net = fetch(e.request).then(save);
   e.respondWith(caches.match(e.request, {{ ignoreSearch: true }}).then(hit => {{
     if (hit) {{ e.waitUntil(net.catch(() => {{}})); return hit; }}
-    return net.catch(() => e.request.mode === "navigate" ? caches.match("./") : Response.error());
+    return net.catch(() => Response.error());
   }}));
 }});
 """
