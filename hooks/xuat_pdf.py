@@ -99,7 +99,8 @@ CSS = f"""
 #kyten svg {{ width: 7mm; height: 7mm; }}
 #kyten span {{ font-size: 8pt; font-weight: 700; color: {NAVY}; letter-spacing: .2pt; }}
 html {{ font-family: Inter, Roboto, "DejaVu Sans", sans-serif; font-size: 9.5pt; line-height: 1.45; color: #1a1a1a; }}
-h1 {{ string-set: tieude content(text); color: {NAVY}; font-size: 17pt; margin: 0 0 4mm; }}
+h1 {{ string-set: tieude content(text); color: {NAVY}; font-size: 20pt; text-align: center; margin: 0 0 3mm; }}
+.pd-h1row + .pd-ck, h1 + .pd-ck {{ display: table; margin: 0 auto 4mm; }}
 h2 {{ color: {NAVY}; font-size: 12.5pt; border-bottom: 1.5px solid {LINE}; padding-bottom: 1mm; margin: 6mm 0 2.5mm; break-after: avoid; }}
 h3 {{ color: {BLUE}; font-size: 10.5pt; margin: 4mm 0 2mm; break-after: avoid; }}
 h2.pd-dt {{ color: {BLUE}; }}
