@@ -396,7 +396,7 @@ body:not(.pd-ts-home) .md-header label[for="__search"] { display:none; }
 @media (max-width:76.234375em) {
   .md-header .md-header__button.md-logo { display:block !important; margin:0 .1rem 0 .2rem; padding:.2rem; }
   .md-header .md-header__button.md-logo img { width:38px !important; height:38px !important; border-radius:10px; box-shadow:0 0 0 1.5px rgba(159,216,206,.55); }
-  .md-header__inner > label[for="__drawer"] { order:5; }
+  .md-header__inner > label[for="__drawer"] { order:-1; margin-right:0; }
   .md-header form.md-header__option { order:4; margin-left:auto; }
 }
 .md-header__title { margin-left:.4rem !important; }
