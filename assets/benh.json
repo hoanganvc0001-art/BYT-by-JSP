@@ -1756,12 +1756,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/thieu-mau-tan-mau-tu-mien/",
 "ten": "Thiếu máu tan máu tự miễn",
 "kw": [
 "AIHA"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1770,12 +1770,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/hoi-chung-evans/",
 "ten": "Hội chứng Evans",
 "kw": [
 "Evans"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1784,13 +1784,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/giam-tieu-cau-mien-dich/",
 "ten": "Giảm tiểu cầu miễn dịch nguyên phát",
 "kw": [
 "ITP",
 "xuất huyết giảm tiểu cầu"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1799,10 +1799,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/roi-loan-chuc-nang-tieu-cau/",
 "ten": "Rối loạn chức năng tiểu cầu",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1811,12 +1811,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/dong-mau-rai-rac-trong-long-mach/",
 "ten": "Đông máu rải rác trong lòng mạch",
 "kw": [
 "DIC"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1825,13 +1825,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "di-ung-mien-dich/hoi-chung-khang-phospholipid/",
 "ten": "Hội chứng antiphospholipid",
 "kw": [
 "APS",
 "kháng phospholipid"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1840,10 +1840,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/hemophilia-mac-phai/",
 "ten": "Hemophilia mắc phải",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1852,12 +1852,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/benh-von-willebrand/",
 "ten": "Bệnh von Willebrand",
 "kw": [
 "vWD"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1866,10 +1866,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/roi-loan-chay-mau-bam-sinh-hiem-gap/",
 "ten": "Rối loạn chảy máu bẩm sinh hiếm gặp",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1878,14 +1878,14 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/ttp-hus/",
 "ten": "Hội chứng TTP-HUS",
 "kw": [
 "TTP",
 "HUS",
 "ban xuất huyết giảm tiểu cầu huyết khối"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1901,7 +1901,7 @@
 "thực bào máu",
 "hemophagocytic"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1910,13 +1910,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/sot-giam-bach-cau-hat/",
 "ten": "Sốt giảm bạch cầu hạt",
 "kw": [
 "febrile neutropenia",
 "sốt giảm bạch cầu trung tính"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1925,10 +1925,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/hoi-suc-huyet-hoc/",
 "ten": "Hồi sức huyết học",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1937,12 +1937,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "truyen-nhiem/nhiem-nam-xam-lan/",
 "ten": "Nhiễm nấm xâm nhập ở bệnh nhân huyết học",
 "kw": [
 "nấm"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
