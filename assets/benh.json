@@ -2054,13 +2054,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/xo-tuy-nguyen-phat/",
 "ten": "Xơ tủy nguyên phát",
 "kw": [
 "PMF",
 "myelofibrosis"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2069,12 +2069,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/hoi-chung-roi-loan-sinh-tuy/",
 "ten": "Hội chứng rối loạn sinh tủy",
 "kw": [
 "MDS"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2083,12 +2083,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/u-lympho-hodgkin/",
 "ten": "U lympho Hodgkin",
 "kw": [
 "Hodgkin lymphoma"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2097,13 +2097,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/u-lympho-khong-hodgkin/",
 "ten": "U lympho không Hodgkin",
 "kw": [
 "NHL",
 "lymphoma"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2112,10 +2112,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/u-lympho-hodgkin-tre-em/",
 "ten": "U lympho Hodgkin ở trẻ em",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2124,10 +2124,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/u-lympho-khong-hodgkin-tre-em/",
 "ten": "U lympho không Hodgkin ở trẻ em",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2136,12 +2136,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-lympho-man/",
 "ten": "Lơ xê mi lympho mạn",
 "kw": [
 "CLL"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2150,12 +2150,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-te-bao-toc/",
 "ten": "Lơ xê mi tế bào tóc",
 "kw": [
 "hairy cell leukemia"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2164,12 +2164,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/lo-xe-mi-te-bao-plasmo/",
 "ten": "Lơ xê mi tế bào plasma",
 "kw": [
 "PCL"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
