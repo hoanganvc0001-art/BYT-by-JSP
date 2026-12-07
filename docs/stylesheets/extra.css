@@ -230,3 +230,30 @@ body:has(.pd-home)[data-md-color-scheme="slate"] .md-main { background:#0B1726; 
 .pd-home .pd-card .pd-note { font-size:.68rem; }
 .pd-ft-head { font-size:.72rem; color:#185FA5; margin:1rem 0 .45rem; font-weight:600; }
 .pd-home #pd-results .pd-ft-head { grid-column:1 / -1; }
+/* Ô tìm kiếm luôn hiện dưới thanh đầu trang */
+.pd-ts { position:relative; padding:0 .8rem .6rem; background:inherit; }
+.pd-ts-home .pd-ts { display:none; }
+.pd-ts-box { display:flex; align-items:center; gap:.5rem; height:44px; padding:0 1rem; border-radius:999px;
+  background:#fff; border:2px solid #85B7EB; box-shadow:0 2px 8px rgba(55,138,221,.12); cursor:text; }
+.pd-ts-on .pd-ts-box { border-color:#185FA5; }
+.pd-ts-box svg { width:22px; height:22px; fill:#185FA5; flex:none; }
+.pd-ts-box input { flex:1; min-width:0; border:0; outline:none; background:transparent; font-size:16px; color:#0C447C; -webkit-appearance:none; }
+.pd-ts-box input::placeholder { color:#5B86B3; opacity:1; }
+.pd-ts-list { position:absolute; left:.8rem; right:.8rem; top:calc(100% - .2rem); max-height:70vh; overflow-y:auto;
+  background:#fff; border:1px solid #B5D4F4; border-radius:14px; box-shadow:0 8px 24px rgba(4,44,83,.18); z-index:5; }
+.pd-ts-item { display:block; padding:.7rem 1rem; border-bottom:1px solid #E6F1FB; }
+.pd-ts-name { display:block; font-size:1rem; font-weight:600; color:#042C53; line-height:1.3; }
+.pd-ts-meta { display:block; font-size:.72rem; color:#5B86B3; margin-top:.15rem; }
+.pd-ts-none { padding:.8rem 1rem; color:#5B86B3; font-size:.8rem; }
+.pd-ts-more { display:block; padding:.75rem 1rem; font-size:.8rem; font-weight:600; color:#185FA5; background:#F3F8FD; }
+/* Bỏ nút kính lúp nhỏ khi đã có ô tìm (không áp dụng trang chủ) */
+body:not(.pd-ts-home) .md-header label[for="__search"] { display:none; }
+@media (min-width:76.25em) { .pd-ts { max-width:40rem; margin:0 auto; } }
+[data-md-color-scheme="slate"] .pd-ts-box { background:#13263D; border-color:#2E4E72; box-shadow:none; }
+[data-md-color-scheme="slate"] .pd-ts-box input { color:#E3EEF9; }
+[data-md-color-scheme="slate"] .pd-ts-box input::placeholder { color:#8FB2D6; }
+[data-md-color-scheme="slate"] .pd-ts-box svg { fill:#8FB2D6; }
+[data-md-color-scheme="slate"] .pd-ts-list { background:#13263D; border-color:#2E4E72; }
+[data-md-color-scheme="slate"] .pd-ts-item { border-color:#1E3A5A; }
+[data-md-color-scheme="slate"] .pd-ts-name { color:#E3EEF9; }
+[data-md-color-scheme="slate"] .pd-ts-more { background:#0F2034; color:#8FB2D6; }
