@@ -1,13 +1,7 @@
 (function () {
   const norm = s => (s || "").replace(/đ/g, "d").replace(/Đ/g, "D")
     .normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-  const card = x => `
-    <a class="pd-card${x.cu ? " pd-old" : ""}${x.noi_dung ? " pd-has" : ""}" href="${x.url}">
-      <div class="pd-name">${x.ten}</div>
-      <div class="pd-meta">${x.ck} · ${x.so}${x.ngay ? " · " + x.ngay : ""}</div>
-      ${x.cu ? `<div class="pd-note">Đã bị thay thế, dùng bản mới: <b>${x.ban_moi}</b></div>`
-             : (!x.xm && !x.moi ? '<div class="pd-note">Chưa đối chiếu văn bản gốc</div>' : "")}
-    </a>`;
+  const card = x => `<a class="pd-card pd-has" href="${x.url}"><div class="pd-name">${x.ten}</div></a>`;
   // Từ viết tắt thường gặp -> cách viết đầy đủ (đã bỏ dấu) để tìm trong nội dung bài.
   const ABBR = {
     dka: ["nhiem toan ceton"], hhs: ["tang ap luc tham thau"], sjs: ["stevens-johnson", "stevens johnson"],
@@ -44,7 +38,7 @@
     const hint = count.textContent;
     let data = [], secs = null, loading = false, articles = {};
     fetch("assets/benh.json").then(r => r.json()).then(d => {
-      data = d.map(x => ({ ...x, _h: norm([x.ten, x.kw.join(" "), x.so, x.van_ban, x.ck].join(" ")) }));
+      data = d.filter(x => !x.cu).map(x => ({ ...x, _h: " " + norm([x.ten, x.kw.join(" ")].join(" ")).replace(/[^a-z0-9]+/g, " ") }));
       d.filter(x => x.noi_dung).forEach(x => { articles[x.url] = x; });
       const q = new URLSearchParams(location.search).get("q");
       if (q) box.value = q;
@@ -108,19 +102,21 @@
         const g = groups.get(sec.a.url) || []; if (g.length < 3) g.push(sec); groups.set(sec.a.url, g);
       }
       if (!groups.size) return "";
-      let html = `<div class="pd-ft-head">Bài có nhắc đến "${esc(box.value.trim())}"</div>`;
+      let html = `<div class="pd-ft-head">Bệnh có nhắc đến "${esc(box.value.trim())}"</div>`;
       for (const [, g] of groups) {
         const a = g[0].a;
-        html += `<a class="pd-card pd-has pd-ft-card" href="${g[0].url}"><div class="pd-name">${a.ten}</div><div class="pd-meta">${a.ck} · ${a.so}</div></a>`;
+        html += `<a class="pd-card pd-has pd-ft-card" href="${g[0].url}"><div class="pd-name">${a.ten}</div></a>`;
       }
       return html;
     }
     function render() {
       const toks = norm(box.value).split(/\s+/).filter(Boolean);
       if (!toks.length) { out.innerHTML = ""; count.textContent = hint; return; }
-      const res = data.filter(x => toks.every(t => variants(t).some(v => x._h.includes(v))));
-      res.sort((a, b) => (a.cu - b.cu) || (b.noi_dung - a.noi_dung) || (b.moi - a.moi) || (b.xm - a.xm) || a.ten.localeCompare(b.ten, "vi"));
-      count.textContent = res.length ? `${res.length} bệnh, văn bản khớp tên` : "";
+      const res = data.filter(x => toks.every(t => variants(t).some(v => x._h.includes(" " + v))));
+      const whole = x => toks.every(t => (x._h + " ").includes(" " + t + " ")) ? 1 : 0, inName = x => toks.every(t => (" " + norm(x.ten)).includes(" " + t)) ? 1 : 0;
+      res.sort((a, b) => (inName(b) - inName(a)) || (whole(b) - whole(a)) || (!!b.noi_dung - !!a.noi_dung) || a.ten.length - b.ten.length || a.ten.localeCompare(b.ten, "vi"));
+      const seen = new Set(); for (let i = res.length - 1; i >= 0; i--) { const k = norm(res[i].ten); if (seen.has(k)) res.splice(i, 1); else seen.add(k); }
+      count.textContent = "";
       const shown = new Set(res.map(x => x.url));
       const ft = toks.join("").length >= 3 ? fullText(toks, shown) : "";
       out.innerHTML = (res.slice(0, 100).map(card).join("") + ft)

@@ -13,9 +13,9 @@ hide:
 </div>
 
 <div class="pd-searchbar">
-<input id="pd-q" type="search" placeholder="Tìm bệnh, viết tắt, số QĐ…" autocomplete="off" enterkeyhint="search">
+<input id="pd-q" type="search" placeholder="Tìm tên bệnh, viết tắt…" autocomplete="off" enterkeyhint="search">
 </div>
-<p class="pd-hint" id="pd-count">Gõ không dấu cũng được, ví dụ: sxh, dka, 3592</p>
+<p class="pd-hint" id="pd-count">Gõ không dấu cũng được, ví dụ: sxh, dka, sốt rét</p>
 
 <div id="pd-results"></div>
 

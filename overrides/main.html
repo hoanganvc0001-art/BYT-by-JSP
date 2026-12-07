@@ -8,7 +8,12 @@
   <script>
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", function () {
+        var hadSW = !!navigator.serviceWorker.controller;
         navigator.serviceWorker.register("{{ 'sw.js' | url }}");
+        // Có bản mới: tải lại 1 lần để không dùng giao diện cũ trong bộ nhớ đệm.
+        navigator.serviceWorker.addEventListener("controllerchange", function () {
+          if (hadSW && !sessionStorage.getItem("pd-reloaded")) { sessionStorage.setItem("pd-reloaded", "1"); location.reload(); }
+        });
       });
     }
   </script>

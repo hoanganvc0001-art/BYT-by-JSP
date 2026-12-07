@@ -13,7 +13,7 @@
   function load() {
     if (data) return Promise.resolve(data);
     return fetch(new URL("assets/benh.json", base())).then(r => r.json()).then(d => {
-      data = d.map(x => ({ ...x, _h: norm([x.ten, x.kw.join(" "), x.so, x.van_ban].join(" ")) }));
+      data = d.filter(x => !x.cu).map(x => ({ ...x, _h: " " + norm([x.ten, x.kw.join(" ")].join(" ")).replace(/[^a-z0-9]+/g, " ") }));
       return data;
     });
   }
@@ -21,13 +21,14 @@
     const toks = norm(box.value).split(/\s+/).filter(Boolean);
     if (!toks.length) { list.hidden = true; list.innerHTML = ""; return; }
     load().then(d => {
-      const res = d.filter(x => toks.every(t => x._h.includes(t) || (ABBR[t] && x._h.includes(ABBR[t]))));
-      res.sort((a, b) => (!!a.cu - !!b.cu) || (!!b.noi_dung - !!a.noi_dung) || a.ten.localeCompare(b.ten, "vi"));
+      const res = d.filter(x => toks.every(t => x._h.includes(" " + t) || (ABBR[t] && x._h.includes(" " + ABBR[t]))));
+      const whole = x => toks.every(t => (x._h + " ").includes(" " + t + " ")) ? 1 : 0, inName = x => toks.every(t => (" " + norm(x.ten)).includes(" " + t)) ? 1 : 0;
+      res.sort((a, b) => (inName(b) - inName(a)) || (whole(b) - whole(a)) || (!!b.noi_dung - !!a.noi_dung) || a.ten.length - b.ten.length || a.ten.localeCompare(b.ten, "vi"));
+      const seen = new Set(); for (let i = res.length - 1; i >= 0; i--) { const k = norm(res[i].ten); if (seen.has(k)) res.splice(i, 1); else seen.add(k); }
       const b = base();
       list.innerHTML = res.slice(0, 30).map(x =>
-        `<a class="pd-ts-item" href="${b}${x.url}"><span class="pd-ts-name">${esc(x.ten)}</span>` +
-        `<span class="pd-ts-meta">${esc(x.ck)} · ${esc(x.so)}${x.cu ? " · đã bị thay thế" : ""}</span></a>`).join("")
-        + (res.length ? "" : `<div class="pd-ts-none">Không có bài trùng tên.</div>`)
+        `<a class="pd-ts-item" href="${b}${x.url}"><span class="pd-ts-name">${esc(x.ten)}</span></a>`).join("")
+        + (res.length ? "" : `<div class="pd-ts-none">Không tìm thấy bệnh này.</div>`)
         + `<a class="pd-ts-more" href="${b}?q=${encodeURIComponent(box.value.trim())}#tim">Tìm cả trong nội dung bài →</a>`;
       list.hidden = false;
     });
@@ -38,7 +39,7 @@
     bar = document.createElement("div");
     bar.className = "pd-ts";
     bar.innerHTML = `<label class="pd-ts-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>`
-      + `<input type="search" placeholder="Tìm bệnh, viết tắt, số QĐ…" autocomplete="off" enterkeyhint="search" aria-label="Tìm bệnh"></label>`
+      + `<input type="search" placeholder="Tìm tên bệnh, viết tắt…" autocomplete="off" enterkeyhint="search" aria-label="Tìm bệnh"></label>`
       + `<div class="pd-ts-list" hidden></div>`;
     header.appendChild(bar);
     box = bar.querySelector("input"); list = bar.querySelector(".pd-ts-list");
