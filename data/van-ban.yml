@@ -577,6 +577,9 @@
     - "Ghép tế bào gốc tự thân | ghép tủy"
     - "Ghép tế bào gốc đồng loài | ghép tủy"
   chi_tiet_map:
+    "U plasma đơn độc": huyet-hoc/u-plasmo-don-doc.md
+    "Đa u tủy xương": huyet-hoc/da-u-tuy-xuong.md
+    "Bệnh Waldenström": huyet-hoc/benh-waldenstrom.md
     "Lơ xê mi tế bào plasma": huyet-hoc/lo-xe-mi-te-bao-plasmo.md
     "Lơ xê mi tế bào tóc": huyet-hoc/lo-xe-mi-te-bao-toc.md
     "Lơ xê mi lympho mạn": huyet-hoc/lo-xe-mi-lympho-man.md
