@@ -385,3 +385,29 @@ body:not(.pd-ts-home) .md-header label[for="__search"] { display:none; }
 [data-md-color-scheme="slate"] .pd-ts-more { background:#0F2236; }
 [data-md-color-scheme="slate"] .pd-home #pd-q { background-color:#132A42; border-color:#24456A; box-shadow:none;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238FB2D6' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E"); }
+
+/* ===== Thanh đầu trang navy + logo + tên (07/12/2026) ===== */
+.md-header, [data-md-color-scheme="slate"] .md-header { background:#042C53 !important; border-bottom:3px solid #14A08F !important; box-shadow:none !important; color:#fff; }
+[data-md-color-scheme="slate"] .md-header { background:#0A2440 !important; }
+.md-header__inner { height:3.4rem !important; }
+.md-header .md-header__button.md-icon svg { fill:#fff; }
+.md-header form.md-header__option label { background:rgba(255,255,255,.1); border-radius:12px; padding:.35rem; margin:0 .2rem; }
+.md-header form.md-header__option label svg { fill:#9FD8CE !important; }
+@media (max-width:76.234375em) {
+  .md-header .md-header__button.md-logo { display:block !important; margin:0 .1rem 0 .2rem; padding:.2rem; }
+  .md-header .md-header__button.md-logo img { width:38px !important; height:38px !important; border-radius:10px; box-shadow:0 0 0 1.5px rgba(159,216,206,.55); }
+  .md-header__inner > label[for="__drawer"] { order:5; }
+  .md-header form.md-header__option { order:4; margin-left:auto; }
+}
+.md-header__title { margin-left:.4rem !important; }
+.md-header__ellipsis { display:flex; align-items:center; }
+.md-header__title .md-header__topic:first-child { flex-direction:column; align-items:flex-start; justify-content:center; line-height:1.15; }
+.md-header__title .md-header__topic:first-child .md-ellipsis { font-size:1.02rem; font-weight:800; color:#fff; letter-spacing:-.01em; }
+.md-header__title .md-header__topic:first-child::after { content:"Tra cứu phác đồ Bộ Y tế"; font-size:.62rem; font-weight:500; color:#9FD8CE; margin-top:.1rem; }
+.md-header__title .md-header__topic + .md-header__topic .md-ellipsis { color:#fff; font-weight:700; }
+.pd-ts, [data-md-color-scheme="slate"] .pd-ts { background:transparent !important; padding-bottom:.75rem; }
+.pd-ts-box { background:#fff; border:0; border-radius:12px; box-shadow:none; }
+.pd-ts-on .pd-ts-box { border:0; box-shadow:0 0 0 3px rgba(20,160,143,.55); }
+[data-md-color-scheme="slate"] .pd-ts-box { background:#13263D; border:0; }
+[data-md-color-scheme="slate"] .pd-ts-on .pd-ts-box { box-shadow:0 0 0 3px rgba(20,160,143,.55); }
+.pd-ts-cancel, [data-md-color-scheme="slate"] .pd-ts-cancel { color:#9FD8CE; }
