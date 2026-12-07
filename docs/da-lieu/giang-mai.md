@@ -178,5 +178,5 @@ title: Giang mai
     Đã đối chiếu với file PDF có chữ ký số (474 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
     Sơ đồ chiến lược C, D (tr. 281–282) là hình gốc; sơ đồ A, B (tr. 279–280) chỉ có 1 bước nên chép thành chữ.
 
-!!! note "Văn bản khác"
-    BYT có hướng dẫn riêng về giang mai: QĐ 5186/QĐ-BYT ngày 09/11/2021, chưa đối chiếu. Bài này theo QĐ 4416/2023 (mới hơn).
+!!! note "Đối chiếu QĐ 5186/QĐ-BYT ngày 09/11/2021"
+    Đã đối chiếu từng mục với hướng dẫn riêng **QĐ 5186/QĐ-BYT** (bản ký số, 15 trang; thay bài giang mai trong QĐ 75/2015). Nội dung chẩn đoán, các phác đồ điều trị (người lớn, phụ nữ có thai, giang mai bẩm sinh) và 4 chiến lược xét nghiệm theo tuyến **trùng khớp** với bài trong QĐ 4416/2023. Vị trí trong file 5186: chẩn đoán tr. 3–9, điều trị tr. 9–12, phụ lục chiến lược tr. 13–15.

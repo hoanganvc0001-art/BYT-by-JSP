@@ -119,5 +119,5 @@ title: Bệnh lậu
 !!! note "Về số trang"
     Đã đối chiếu với file PDF có chữ ký số (474 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF, trùng số in ở chân trang.
 
-!!! note "Văn bản khác"
-    BYT có hướng dẫn riêng về bệnh lậu: QĐ 5165/QĐ-BYT ngày 09/11/2021, chưa đối chiếu. Bài này theo QĐ 4416/2023 (mới hơn).
+!!! note "Đối chiếu QĐ 5165/QĐ-BYT ngày 09/11/2021"
+    Đã đối chiếu từng mục với hướng dẫn riêng **QĐ 5165/QĐ-BYT** (bản ký số, 8 trang). Nội dung chẩn đoán, phác đồ (sinh dục, hậu môn trực tràng, hầu họng), thất bại điều trị, điều trị và dự phòng lậu mắt sơ sinh **trùng khớp** với bài trong QĐ 4416/2023. Vị trí trong file 5165: chẩn đoán tr. 3–5, điều trị tr. 6–8.

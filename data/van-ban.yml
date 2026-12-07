@@ -1141,13 +1141,17 @@
   ngay: 09/11/2021
   ten: Hướng dẫn chẩn đoán và điều trị bệnh giang mai
   ck: Da liễu
-  xm: false
+  xm: true
+  chi_tiet_map:
+    "Giang mai": da-lieu/giang-mai.md
   benh: ["Giang mai | syphilis, Treponema pallidum"]
 - so: 5165/QĐ-BYT
   ngay: 09/11/2021
   ten: Hướng dẫn chẩn đoán và điều trị bệnh lậu
   ck: Da liễu
-  xm: false
+  xm: true
+  chi_tiet_map:
+    "Lậu": da-lieu/lau.md
   benh: ["Lậu | gonorrhea, Neisseria gonorrhoeae"]
 - so: 5169/QĐ-BYT
   ngay: 09/11/2021
