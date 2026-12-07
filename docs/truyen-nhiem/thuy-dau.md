@@ -12,6 +12,7 @@ title: Thủy đậu
     - **Hạ sốt paracetamol, không aspirin** (hội chứng Reye). Kháng sinh chỉ khi bội nhiễm <small>(tr. 24)</small>.
     - **Viêm phổi** là biến chứng nguy hiểm nhất, nhất là người lớn, phụ nữ mang thai, xuất hiện 3–5 ngày sau phát ban <small>(tr. 24)</small>.
     - **Thủy đậu chu sinh** (mẹ mắc 5 ngày trước đến 48 giờ sau sinh): tử vong trẻ đến 30% <small>(tr. 24)</small>.
+    - **QĐ 4416/2023 (da liễu):** thêm valaciclovir 1 g × 3, famciclovir 500 mg × 3; aciclovir người lớn 800 mg × 5 × 1 tuần <small>(tr. 109)</small>.
     - **VZIG** trong 72 giờ sau tiếp xúc cho người nguy cơ cao; vắc xin trẻ 1 liều, người lớn 2 liều <small>(tr. 25)</small>.
 
 ## 1. Đại cương <small>(tr. 22)</small>
@@ -110,11 +111,44 @@ Cho người **nguy cơ biến chứng nặng**, trong vòng **72 giờ** sau ti
 
 Tránh tiếp xúc người bệnh thủy đậu hoặc zona; vệ sinh cá nhân.
 
+## 6. Thủy đậu theo QĐ 4416/2023 (Da liễu) <small>(tr. 108–110)</small>
+
+!!! note "Nguồn mục 6"
+    Mục này trích bài "Bệnh thủy đậu" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023**; số trang là trang PDF của văn bản này (trùng số in).
+
+### Lâm sàng và cận lâm sàng <small>(tr. 108–109)</small>
+
+- Lây qua hô hấp và qua mụn nước; lây từ **1–2 ngày trước nổi ban** đến khi mụn nước cuối cùng đóng vảy tiết.
+- Ủ bệnh **khoảng 14 ngày (10–23 ngày)**; có thể sốt, nhức đầu, mệt trước khi mọc mụn nước.
+- Mụn nước **2–3 mm** "như giọt sương trên cánh hoa hồng", quầng đỏ, lõm giữa; cùng lúc có **sẩn, mụn nước, mụn mủ, vảy tiết**; có thể ở niêm mạc mắt, miệng.
+- Mẹ mắc trong **3 tháng đầu**: sảy thai, tử vong thai, đầu nhỏ, bại não, sẹo da bẩm sinh.
+- Xét nghiệm: Tzanck (tế bào đa nhân khổng lồ), **PCR**; CRP, bạch cầu, máu lắng có thể tăng; X-quang ngực khi nghi viêm phổi.
+- Phân biệt: tay chân miệng, chốc, herpes simplex, zona ở người suy giảm miễn dịch, eczema herpeticum.
+
+### Kháng virus <small>(tr. 109–110)</small>
+
+Người **nguy cơ cao biến chứng** (người lớn chưa tiêm phòng, phụ nữ có thai, suy giảm miễn dịch): dùng sớm **trong 24 giờ đầu sau phát ban**.
+
+| Đối tượng | Phác đồ |
+|---|---|
+| Người lớn và trẻ **≥ 12 tuổi** | **Aciclovir 800 mg × 5 lần/ngày** (cách 4 giờ) **× 1 tuần**; hoặc **valaciclovir 1 g × 3 lần/ngày** (cách 8 giờ) × 1 tuần; hoặc **famciclovir 500 mg × 3 lần/ngày** × 7–10 ngày |
+| Trẻ **< 12 tuổi** | Aciclovir **20 mg/kg mỗi 6 giờ**, hoặc valaciclovir **20 mg/kg mỗi 8 giờ**, × 5–7 ngày |
+| Suy giảm miễn dịch nặng, viêm não | **Aciclovir TM 10–12,5 mg/kg mỗi 8 giờ × 7 ngày** (ưu tiên đường TM ít nhất giai đoạn đầu) |
+
+- Tại chỗ: sát khuẩn, kháng sinh chống bội nhiễm; vẫn vệ sinh hằng ngày.
+- Hỗ trợ: **paracetamol, tránh aspirin** (hội chứng Reye); kháng histamin; dinh dưỡng. Điều trị viêm phổi, bội nhiễm nếu có.
+- Phòng: cách ly đến khi khỏi; **vắc xin** cho mọi trẻ **trên 1 tuổi** chưa mắc và người lớn chưa có kháng thể.
+
+!!! note "Khác biệt giữa hai văn bản"
+    QĐ 4416/2023 thêm **valaciclovir** và **famciclovir**, ghi aciclovir người lớn **1 tuần** và nêu rõ nhóm nguy cơ cao cần dùng kháng virus; QĐ 5642/2015 ghi aciclovir uống **5–7 ngày** cho cả người lớn và trẻ em (mục 3).
+
 ## Nguồn và văn bản gốc
 
 <span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
 
 **Nguồn:** bài "Thủy đậu" trong Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm, **QĐ 5642/QĐ-BYT ngày 31/12/2015**. Đối chiếu ngày 06/12/2026.
+
+**Mục 6:** bài "Bệnh thủy đậu" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số, 474 trang; số trang = trang PDF, trùng số in).
 
 [Mở văn bản gốc](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
 
@@ -122,4 +156,4 @@ Tránh tiếp xúc người bệnh thủy đậu hoặc zona; vệ sinh cá nhâ
     Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
 
 !!! warning "Văn bản 2015"
-    Chưa tìm thấy bản BYT mới hơn. Văn bản không nêu tiêu chí riêng chọn người dùng acyclovir uống. Hiệu quả tốt nhất khi bắt đầu **trong 24 giờ đầu** sau phát ban; tránh aspirin (hội chứng Reye) <small>(tr. 23–24)</small>.
+    Chưa tìm thấy bản truyền nhiễm mới hơn; phần da liễu đã có QĐ 4416/2023 (mục 6). Văn bản không nêu tiêu chí riêng chọn người dùng acyclovir uống. Hiệu quả tốt nhất khi bắt đầu **trong 24 giờ đầu** sau phát ban; tránh aspirin (hội chứng Reye) <small>(tr. 23–24)</small>.

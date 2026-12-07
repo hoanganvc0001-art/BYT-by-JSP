@@ -953,6 +953,17 @@
     "Phản ứng phong": da-lieu/phong.md
     "Phản ứng phong loại 1": da-lieu/phong.md
     "Phản ứng phong loại 2": da-lieu/phong.md
+    "Bệnh ghẻ": da-lieu/ghe.md
+    "Viêm da do Demodex": da-lieu/viem-da-do-demodex.md
+    "Bệnh lang ben": da-lieu/lang-ben.md
+    "Bệnh da do nấm sợi": da-lieu/nam-da.md
+    "Bệnh da và niêm mạc do Candida": da-lieu/nhiem-candida-da-niem-mac.md
+    "Viêm âm hộ - âm đạo do nấm Candida": da-lieu/nhiem-candida-da-niem-mac.md
+    "Nấm da đầu, nấm râu, nấm tóc": da-lieu/nam-da-dau-toc-rau.md
+    "Nấm móng": da-lieu/nam-mong.md
+    "Bệnh zona": da-lieu/zona.md
+    "Bệnh do Herpes simplex": da-lieu/herpes-simplex.md
+    "Bệnh thủy đậu": truyen-nhiem/thuy-dau.md
   ngay: 06/12/2023
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
   ck: Da liễu
@@ -969,17 +980,17 @@
     - "Phản ứng phong | phan ung phong, lepra reaction"
     - "Phản ứng phong loại 1 | phản ứng đảo ngược, reversal reaction, RR"
     - "Phản ứng phong loại 2 | ENL, hồng ban nút do phong, erythema nodosum leprosum, ENLIST"
-    - "Bệnh ghẻ"
-    - "Viêm da do Demodex"
-    - "Bệnh lang ben"
-    - "Bệnh da do nấm sợi"
-    - "Bệnh da và niêm mạc do Candida"
-    - "Viêm âm hộ - âm đạo do nấm Candida"
-    - "Nấm da đầu, nấm râu, nấm tóc"
-    - "Nấm móng"
-    - "Bệnh zona"
-    - "Bệnh do Herpes simplex"
-    - "Bệnh thủy đậu"
+    - "Bệnh ghẻ | ghe, scabies, Sarcoptes, ghẻ Na Uy, ghẻ vảy, permethrin, ivermectin"
+    - "Viêm da do Demodex | demodex, demodicosis, viêm da do mò"
+    - "Bệnh lang ben | lang ben, pityriasis versicolor, tinea versicolor, Malassezia"
+    - "Bệnh da do nấm sợi | nấm da, nam da, hắc lào, lác, nấm thân, nấm bẹn, nấm kẽ, tinea corporis, tinea cruris, tinea pedis, dermatophyte"
+    - "Bệnh da và niêm mạc do Candida | candida da, tưa miệng, tua mieng, nấm miệng, nấm kẽ candida, viêm quanh móng candida"
+    - "Viêm âm hộ - âm đạo do nấm Candida | viêm âm đạo nấm, nấm âm đạo, VVC, vulvovaginal candidiasis"
+    - "Nấm da đầu, nấm râu, nấm tóc | nấm tóc, nam toc, nấm da đầu, tinea capitis, kerion, nấm râu, tinea barbae"
+    - "Nấm móng | nam mong, onychomycosis, tinea unguium"
+    - "Bệnh zona | zona, giời leo, gioi leo, herpes zoster, shingles, đau sau zona, PHN, Ramsay Hunt"
+    - "Bệnh do Herpes simplex | herpes, HSV, mụn rộp, herpes môi, herpes sinh dục, aciclovir"
+    - "Bệnh thủy đậu | thủy đậu, thuy dau, varicella, VZV"
     - "Bệnh hạt cơm"
     - "U mềm lây"
     - "Bệnh lupus ban đỏ hệ thống"
