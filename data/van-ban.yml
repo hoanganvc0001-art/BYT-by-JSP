@@ -943,21 +943,32 @@
   benh: ["Bệnh võng mạc đái tháo đường | diabetic retinopathy"]
 
 - so: 4416/QĐ-BYT
+  chi_tiet_map:
+    "Bệnh chốc": truyen-nhiem/nhiem-trung-da-mo-mem.md
+    "Nhọt, áp xe da": truyen-nhiem/nhiem-trung-da-mo-mem.md
+    "Viêm nang lông": truyen-nhiem/nhiem-trung-da-mo-mem.md
+    "Hội chứng bong vảy da do tụ cầu": da-lieu/hoi-chung-bong-vay-da-do-tu-cau.md
+    "Bệnh lao da": da-lieu/lao-da.md
+    "Bệnh phong": da-lieu/phong.md
+    "Phản ứng phong": da-lieu/phong.md
+    "Phản ứng phong loại 1": da-lieu/phong.md
+    "Phản ứng phong loại 2": da-lieu/phong.md
   ngay: 06/12/2023
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
   ck: Da liễu
   xm: true
+  nguon: https://syt.bacgiang.gov.vn/documents/21459/18788577/1701996620156_HD+ch+n++o%C3%A1n+v%C3%A0++i+u+tr++b+nh+da+li+u+4416.signed.pdf/70ff10d6-b912-4469-b63f-79f4ee02ea2c
   ghi_chu: Đã đối chiếu số QĐ, ngày và mục lục với file PDF có chữ ký số (474 trang) người dùng cung cấp 06/12/2026. File không kèm trang Quyết định nên chưa xác định văn bản này có chính thức thay thế QĐ 75/QĐ-BYT (2015) hay không.
   benh:
-    - "Bệnh chốc"
-    - "Nhọt, áp xe da"
-    - "Viêm nang lông"
-    - "Hội chứng bong vảy da do tụ cầu"
-    - "Bệnh lao da"
-    - "Bệnh phong"
-    - "Phản ứng phong"
-    - "Phản ứng phong loại 1"
-    - "Phản ứng phong loại 2"
+    - "Bệnh chốc | impetigo, choc, chốc lở, vảy tiết mật ong"
+    - "Nhọt, áp xe da | nhot, furuncle, ap xe da, abscess, hậu bối, đinh râu"
+    - "Viêm nang lông | folliculitis, viem nang long"
+    - "Hội chứng bong vảy da do tụ cầu | SSSS, Ritter, bong vay da, staphylococcal scalded skin"
+    - "Bệnh lao da | lao da, cutaneous tuberculosis, lupus lao, lao tầng, scrofuloderma, ban lao"
+    - "Bệnh phong | phong, hủi, cùi, leprosy, Hansen, MDT, đa hóa trị liệu"
+    - "Phản ứng phong | phan ung phong, lepra reaction"
+    - "Phản ứng phong loại 1 | phản ứng đảo ngược, reversal reaction, RR"
+    - "Phản ứng phong loại 2 | ENL, hồng ban nút do phong, erythema nodosum leprosum, ENLIST"
     - "Bệnh ghẻ"
     - "Viêm da do Demodex"
     - "Bệnh lang ben"

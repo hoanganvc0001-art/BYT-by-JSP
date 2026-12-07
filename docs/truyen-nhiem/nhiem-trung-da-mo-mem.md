@@ -113,11 +113,120 @@ Phối hợp **1 thuốc nhóm 1 + 1 thuốc nhóm 2**:
 - Hạ sốt, dinh dưỡng.
 - Chăm sóc vết thương, chống loét.
 
+## 5. Chốc (theo QĐ 4416/2023) <small>(tr. 9–12)</small>
+
+!!! note "Nguồn mục 5–7"
+    Mục 5–7 trích từ Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023**; số trang là trang PDF của văn bản này.
+
+### Đại cương và lâm sàng <small>(tr. 9–10)</small>
+
+- Nhiễm trùng **nông, cấp tính**: bọng nước nông, nhanh hóa mủ, dập vỡ đóng vảy tiết. Thường gặp ở **trẻ em**; do **tụ cầu vàng, liên cầu** hoặc cả hai.
+- Yếu tố thuận lợi: tuổi nhỏ, nóng ẩm, vệ sinh kém, bệnh da phối hợp (chấy, ghẻ, côn trùng cắn, viêm da cơ địa), suy giảm miễn dịch.
+
+| Thể | Đặc điểm |
+|---|---|
+| Không bọng nước | Sẩn đỏ → mụn nước/mụn mủ nhỏ → **vảy tiết vàng mật ong**, nền đỏ ướt; quanh hốc tự nhiên (mắt, mũi, miệng) và chi |
+| Bọng nước | Bọng nước nông, nhăn nheo, dịch vàng trong; vỡ để lại viền vảy quanh dát đỏ ướt; mặt, chi, thân, nách, quanh hậu môn trẻ sơ sinh |
+| Chốc loét | Loét sâu tới trung bì, dấu "**đục lỗ**", vảy tiết vàng xám, bờ gờ cao màu tím; hay ở chi dưới; có thể > 2–3 cm, để sẹo xấu |
+
+- Phối hợp: viêm bờ mi, chốc mép, **viêm cầu thận** (trẻ em). Nặng: sốt, hạch vùng, tiêu chảy. Không điều trị có thể gây viêm mô bào, viêm bạch mạch, nhiễm khuẩn huyết, viêm phổi do tụ cầu.
+
+### Cận lâm sàng và chẩn đoán <small>(tr. 10)</small>
+
+- Bạch cầu, máu lắng, CRP, procalcitonin có thể tăng; Tzanck; nhuộm Gram (cầu khuẩn gram dương); nuôi cấy, kháng sinh đồ ở ca khó.
+- Chẩn đoán chủ yếu dựa vào **lâm sàng**. Phân biệt: nấm da, thủy đậu, herpes simplex, hội chứng bong vảy da do tụ cầu, zona, pemphigus, pemphigoid.
+
+### Điều trị chốc <small>(tr. 10–12)</small>
+
+- Nguyên tắc: phối hợp tại chỗ và toàn thân; chống ngứa tránh tự lây; điều trị biến chứng.
+- **Tại chỗ** <small>(tr. 11)</small>: tắm thuốc tím 1/10.000; bọng nước, bọng mủ đắp **dung dịch Jarish** 2 lần/ngày, 30 phút/lần; nhiều vảy tiết: đắp NaCl 0,9%, Jarish hoặc gạc mỡ vaselin đến khi bong hết vảy; **mupirocin, acid fusidic hoặc retapamulin** bôi 2 lần/ngày, thường 7 ngày.
+- **Toàn thân** khi tổn thương nhiều, lan tỏa (chọn một) <small>(tr. 11)</small>:
+
+| Kháng sinh | Người lớn | Trẻ em |
+|---|---|---|
+| Cephalexin | Uống 250 mg × 4 lần/ngày | 25 mg/kg/ngày chia 4 lần |
+| Dicloxacillin | Uống 500 mg × 4 lần/ngày | 25–50 mg/kg/ngày chia 4 lần |
+| Cloxacillin | 250–500 mg/lần, 3–4 lần/ngày | 50–100 mg/kg/ngày chia 3–4 lần |
+| Oxacillin | Uống 0,5–1 g mỗi 4–6 giờ | 12,5–25 mg/kg/lần mỗi 6 giờ |
+| Amoxicillin/clavulanic | Uống 1–2 g chia 2–3 lần/ngày | 40–80 mg/kg/ngày chia 2–3 lần |
+| Cefazolin | 250–500 mg/lần, 3–4 lần/ngày | 25–50 mg/kg/ngày chia 3–4 lần |
+| Ceftriaxon | 1–2 g/ngày (tối đa 4 g), truyền 1 lần | 20–80 mg/kg/ngày, TM 1 lần |
+| **MRSA:** TMP/SMX | 160/800 mg × 2 lần/ngày | 6–8 mg TMP/kg/ngày chia 2 lần |
+| **MRSA:** Vancomycin | 500 mg × 4 lần/ngày hoặc 1 g × 2 lần/ngày | 40 mg/kg/ngày chia 4 lần |
+| **MRSA:** Linezolid | 600 mg × 2 lần/ngày | 10 mg/kg/lần × 3 lần/ngày |
+
+- Không đáp ứng: quinolon, macrolid hoặc aminoglycosid; chốc kháng thuốc, chốc loét: **theo kháng sinh đồ** <small>(tr. 11–12)</small>.
+- Phòng bệnh: chú ý trẻ nhỏ sau bệnh virus (sởi); vệ sinh, cắt móng; tránh nơi ẩm thấp; điều trị sớm, tránh gãi; tránh côn trùng đốt <small>(tr. 12)</small>.
+
+## 6. Nhọt, áp xe da (theo QĐ 4416/2023) <small>(tr. 13–16)</small>
+
+### Đại cương <small>(tr. 13)</small>
+
+- **Nhọt:** viêm cấp gây hoại tử nang lông và tổ chức xung quanh, do **tụ cầu vàng**; hay gặp mùa hè, nam, trẻ em.
+- **Áp xe da:** ổ mủ khu trú ở trung bì hoặc dưới da, hay ở nếp kẽ (nách, sinh dục, hậu môn); nguy cơ: béo phì, thuốc lá, ĐTĐ, suy giảm miễn dịch, tiêm chích.
+    - Căn nguyên: **tụ cầu vàng** (MRSA gây áp xe tái phát), *S. pyogenes*, gram âm, kỵ khí; ít gặp lao, mycobacteria không điển hình, nấm.
+    - Áp xe vô khuẩn: mô hoại tử, viêm tuyến mồ hôi mủ, trứng cá bọc/tối cấp, Crohn da, viêm mô mỡ, sau tiêm corticosteroid.
+
+### Lâm sàng, cận lâm sàng <small>(tr. 14)</small>
+
+- Nhọt: sẩn đỏ chắc ở nang lông → ổ áp xe có **ngòi mủ** ở giữa; đau nhiều ở mũi, vành tai; có thể sốt. **Nhọt cụm (hậu bối)** ở người suy dinh dưỡng, giảm miễn dịch, ĐTĐ.
+- Áp xe: sưng nóng đỏ đau, 1–3 cm, từ cứng chuyển mềm, có thể tự vỡ; hạch vùng, sốt.
+- Siêu âm (áp xe); nhuộm Gram, nuôi cấy, kháng sinh đồ; bạch cầu, CRP, procalcitonin.
+- Chẩn đoán chủ yếu lâm sàng. Phân biệt: viêm nang lông, herpes lan tỏa, trứng cá, viêm tuyến mồ hôi mủ, kén thượng bì, **viêm cân cơ hoại tử**, viêm mô bào.
+
+### Điều trị nhọt, áp xe <small>(tr. 14–16)</small>
+
+- Nguyên tắc: vệ sinh; chống nhiễm khuẩn tại chỗ và toàn thân; nâng thể trạng; **ổ áp xe: trích rạch dẫn lưu + kháng sinh toàn thân**.
+- Tại chỗ <small>(tr. 15)</small>: chưa có mủ **không nặn**, bôi sát khuẩn 2–4 lần/ngày; có mủ: chích rạch, dẫn lưu. Sát khuẩn povidon-iod 10%, hexamidin 0,1%, chlorhexidin 4%; kháng sinh bôi acid fusidic 2%, mupirocin 2%, neomycin, silver sulfadiazin 1%.
+- Toàn thân (chọn một), **7–10 ngày** <small>(tr. 15)</small>:
+
+| Kháng sinh | Người lớn | Trẻ em |
+|---|---|---|
+| Cloxacilin | Uống/TB/TM 250–500 mg mỗi 6 giờ | < 20 kg: 12,5–25 mg/kg mỗi 6 giờ; > 20 kg như người lớn |
+| Amoxicillin/clavulanic | Uống 875/125 mg × 2 lần/ngày | 25 mg/kg/ngày chia 2 lần |
+| Roxithromycin | Uống 150 mg/lần × lần/ngày* | 5–8 mg/kg/ngày chia 2 lần |
+| Azithromycin | 500 mg ngày đầu, rồi 250 mg/ngày × 4 ngày | 10 mg/kg/ngày × 3 ngày |
+| Clindamycin | TM 600 mg × 3 lần/ngày hoặc uống 300–450 mg × 4 lần/ngày | 10–20 mg/kg/ngày chia 3 lần |
+| **MRSA:** Vancomycin | Truyền TM chậm 30 mg/kg/ngày chia 4 lần (≤ 2 g/ngày) | TM chậm 40 mg/ngày chia 4 lần* hoặc truyền 10 mg/kg |
+| **MRSA:** TMP/SMX | 160/800 mg × 2 lần/ngày | 8 (TMP)/40 (SMX) mg/kg chia 2 lần/ngày |
+| **MRSA:** Linezolid | 600 mg × 2 lần/ngày | < 12 tuổi: 10 mg/kg (tối đa 600 mg) × 3 lần/ngày; > 12 tuổi như người lớn |
+
+<small>* Nguyên văn văn bản: roxithromycin thiếu số lần/ngày; vancomycin trẻ em ghi "40mg/ngày" (có thể thiếu "/kg"). Đối chiếu dược thư trước khi dùng.</small>
+
+- Có thể dùng NSAID hoặc corticosteroid trong một số trường hợp <small>(tr. 15–16)</small>.
+- Phòng bệnh: vệ sinh, cắt móng, rửa tay; tránh sản phẩm kích ứng; nâng thể trạng <small>(tr. 16)</small>.
+
+## 7. Viêm nang lông (theo QĐ 4416/2023) <small>(tr. 17–20)</small>
+
+### Đại cương <small>(tr. 17)</small>
+
+- Viêm nông một hoặc nhiều nang lông; hay ở thanh thiếu niên, người trẻ.
+- Nguyên nhân chủ yếu: **tụ cầu vàng**, **trực khuẩn mủ xanh**. Khác: nấm (*T. rubrum*, *Malassezia*), herpes simplex (quanh miệng); không nhiễm khuẩn: giả viêm nang lông (cạo râu), viêm nang lông tăng bạch cầu ái toan (suy giảm miễn dịch), Decalvans (da đầu, rụng tóc vĩnh viễn), tiếp xúc dầu mỡ.
+- Yếu tố thuận lợi: quần áo chật, ẩm, tăng tiết mồ hôi, gãi, cạo, nhổ lông, mỹ phẩm, bôi corticosteroid lâu; béo phì, ĐTĐ, suy giảm miễn dịch, suy thận, thiếu sắt.
+
+### Chẩn đoán <small>(tr. 18)</small>
+
+- Sẩn nhỏ ở nang lông, vảy tiết, không đau, tự khỏi không sẹo; mọi vùng **trừ lòng bàn tay chân**.
+- Xét nghiệm tìm nguyên nhân: nuôi cấy vi khuẩn, soi và nuôi cấy nấm, sinh thiết khi cần. Chẩn đoán chủ yếu lâm sàng. Phân biệt: nhọt, sẩn ngứa, trứng cá.
+
+### Điều trị viêm nang lông <small>(tr. 18–20)</small>
+
+- Theo căn nguyên; loại bỏ yếu tố thuận lợi; vệ sinh; tránh gãi.
+- Tại chỗ <small>(tr. 19)</small>: sát khuẩn (povidon-iod 10%, hexamidin 0,1%, chlorhexidin 4%) 2–4 lần/ngày, rồi bôi một kháng sinh: acid fusidic 1–2 lần/ngày, **mupirocin 2% 3 lần/ngày**, neomycin 2–3 lần, silver sulfadiazin 1% 1–2 lần, erythromycin hoặc clindamycin dung dịch 1–2 lần; **7–10 ngày**.
+- Toàn thân khi nặng (7–10 ngày) <small>(tr. 19)</small>: cloxacilin 250–500 mg mỗi 6 giờ (trẻ < 20 kg 12,5–25 mg/kg); amoxicillin/clavulanic 875/125 mg × 2 (trẻ 25 mg/kg/ngày chia 2); clindamycin 300–400 mg × 3 (trẻ 10–20 mg/kg/ngày chia 3); MRSA: vancomycin như mục 6.
+- Theo nguyên nhân <small>(tr. 19–20)</small>:
+    - **Nấm:** fluconazol hoặc itraconazol uống + dầu gội/tắm selenium sulfide, ketoconazol, ciclopirox.
+    - **Herpes simplex:** aciclovir 200 mg × 5 lần/ngày, hoặc valaciclovir 500 mg × 3, hoặc famciclovir 500 mg × 3, trong 5–10 ngày.
+    - **Demodex:** permethrin 5% bôi; ivermectin 200 µg/kg liều duy nhất lúc đói; hoặc metronidazol 500 mg/ngày × 15 ngày.
+- Phòng bệnh: vệ sinh, tránh nóng ẩm, hóa chất dầu mỡ; tái phát: làm sạch ổ vi khuẩn (rãnh mũi má, liên mông) <small>(tr. 20)</small>.
+
 ## Nguồn và văn bản gốc
 
 <span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
 
 **Nguồn:** bài "Bệnh nhiễm trùng ở da và mô mềm" trong Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm, **QĐ 5642/QĐ-BYT ngày 31/12/2015**. Đối chiếu ngày 07/12/2026.
+
+**Mục 5–7:** các bài "Bệnh chốc", "Nhọt, áp xe da", "Viêm nang lông" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số, 474 trang; số trang = trang PDF, trùng số in).
 
 [Mở văn bản gốc](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
 
@@ -125,4 +234,4 @@ Phối hợp **1 thuốc nhóm 1 + 1 thuốc nhóm 2**:
     Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
 
 !!! warning "Văn bản 2015"
-    Chưa tìm thấy bản BYT mới hơn cho bệnh này.
+    Mục 1–4 theo văn bản 2015; mục 5–7 theo văn bản 2023.
