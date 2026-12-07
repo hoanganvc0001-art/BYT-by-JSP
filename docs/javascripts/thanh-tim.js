@@ -34,14 +34,9 @@
     });
   }
   function build() {
-    const header = document.querySelector(".md-header");
-    if (!header || document.querySelector(".pd-ts")) return;
-    bar = document.createElement("div");
-    bar.className = "pd-ts";
-    bar.innerHTML = `<label class="pd-ts-box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>`
-      + `<input type="search" placeholder="Tìm tên bệnh, viết tắt…" autocomplete="off" enterkeyhint="search" aria-label="Tìm bệnh"></label>`
-      + `<div class="pd-ts-list" hidden></div>`;
-    header.appendChild(bar);
+    if (bar) return;
+    bar = document.querySelector(".pd-ts");
+    if (!bar) return;
     box = bar.querySelector("input"); list = bar.querySelector(".pd-ts-list");
     box.addEventListener("focus", () => { load(); bar.classList.add("pd-ts-on"); render(); });
     box.addEventListener("input", render);
