@@ -4625,10 +4625,17 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/viem-da-tiep-xuc/",
 "ten": "Viêm da tiếp xúc",
-"kw": [],
-"noi_dung": false
+"kw": [
+"viem da tiep xuc",
+"contact dermatitis",
+"chàm tiếp xúc",
+"patch test",
+"test áp",
+"dị ứng nickel"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4649,10 +4656,16 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/viem-da-tiep-xuc-anh-sang/",
 "ten": "Viêm da tiếp xúc do ánh sáng",
-"kw": [],
-"noi_dung": false
+"kw": [
+"nhạy cảm ánh sáng",
+"photocontact",
+"phytophotodermatitis",
+"psoralen",
+"viêm da ánh nắng"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4661,10 +4674,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/hong-ban-da-dang/",
 "ten": "Hồng ban đa dạng",
-"kw": [],
-"noi_dung": false
+"kw": [
+"erythema multiforme",
+"EM",
+"bia bắn",
+"hong ban da dang"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4673,10 +4691,17 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "di-ung-mien-dich/di-ung-thuoc/",
 "ten": "Hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc",
-"kw": [],
-"noi_dung": false
+"kw": [
+"SJS",
+"TEN",
+"Lyell",
+"Stevens-Johnson",
+"SCORTEN",
+"hoại tử thượng bì"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4685,10 +4710,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/san-ngua/",
 "ten": "Sẩn ngứa",
-"kw": [],
-"noi_dung": false
+"kw": [
+"prurigo",
+"sẩn cục",
+"san ngua",
+"prurigo nodularis"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4697,10 +4727,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "di-ung-mien-dich/may-day-phu-quincke/",
 "ten": "Bệnh mày đay",
-"kw": [],
-"noi_dung": false
+"kw": [
+"mề đay",
+"mày đay",
+"urticaria",
+"nổi mề đay"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4709,10 +4744,14 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/hong-ban-nut/",
 "ten": "Hồng ban nút",
-"kw": [],
-"noi_dung": false
+"kw": [
+"erythema nodosum",
+"hong ban nut",
+"viêm mô mỡ"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
