@@ -302,11 +302,83 @@ Có thể dùng 2RHZ/4RH. CrCl < 30 ml/phút hoặc chạy thận (dùng sau l�
 | PAS | 4 g/ngày chia 2 lần |
 | Mfx, Pto, Lzd, Cfz | Không cần chỉnh liều |
 
-### Đồng nhiễm HIV <small>(tr. 70)</small>
+### Đồng nhiễm HIV
+
+!!! warning "Gộp từ 2 văn bản"
+    Khung chính: **QĐ 162/QĐ-BYT (2024)** về bệnh lao (số trang không ghi QĐ). Bổ sung phần "Quản lý bệnh lao ở người nhiễm HIV" và thời điểm ARV của **QĐ 5968/QĐ-BYT (2021)** về HIV/AIDS. Khi khác nhau, theo QĐ 162 (mới hơn) cho phần điều trị lao.
+
+#### Điều trị lao và ARV (QĐ 162) <small>(tr. 70)</small>
 
 - Điều trị lao sớm, không trì hoãn. Dùng 2RHZE/4RHE; cân nhắc 2HPMZ/2HPM (≥ 12 tuổi, > 40 kg, CD4 > 100, không có thai/cho con bú).
 - **Chưa ARV: bắt đầu ARV sau 2 tuần điều trị lao**, bất kể CD4. **Lao màng não:** có thể trì hoãn ARV 4–8 tuần.
 - CD4 < 100: dùng steroid giảm triệu chứng phục hồi miễn dịch. Lưu ý tương tác rifampicin – ARV (Phụ lục 7).
+
+#### Thời điểm bắt đầu ARV (QĐ 5968, Bảng 4) <small>(QĐ 5968, tr. 33)</small>
+
+| Tình trạng | Thời điểm bắt đầu ARV |
+|---|---|
+| **Nghi ngờ lao** (trừ nghi lao màng não) | ARV trong ngày sau đánh giá lâm sàng; chẩn đoán lao **trong vòng 7 ngày** sau khi bắt đầu ARV; điều trị lao nếu được chẩn đoán |
+| **Đang điều trị lao** (kể cả lao đa kháng) | Càng sớm càng tốt, **trong vòng 2 tuần** sau khi bắt đầu điều trị lao, với bất kỳ CD4 nào |
+| **Lao màng não** | **Trì hoãn ít nhất 4 tuần**, bắt đầu trong **4–8 tuần** sau khi điều trị lao màng não; nên bổ sung **corticosteroid** |
+| Mới chẩn đoán lao, chưa ARV, chưa điều trị lao | Điều trị lao trước, ARV trong vòng 2 tuần đầu điều trị lao |
+
+Điều chỉnh liều ARV khi dùng rifampicin (DTG, EFV, LPV/r; người ≥ 10 tuổi và trẻ < 10 tuổi): xem bài [HIV/AIDS](hiv.md), mục Điều trị ARV, phần "Đồng nhiễm lao" <small>(QĐ 5968, tr. 36–38)</small>.
+
+#### Quản lý bệnh lao tại cơ sở điều trị HIV (QĐ 5968)
+
+
+Thực hiện ngay từ khi đăng ký điều trị và trong suốt quá trình điều trị, gồm: phát hiện tích cực bệnh lao; điều trị lao tiềm ẩn; điều trị sớm bệnh lao; kết nối, chuyển gửi; kiểm soát nhiễm khuẩn lao tại cơ sở điều trị HIV <small>(QĐ 5968, tr. 70–71)</small>.
+
+**Phát hiện tích cực bệnh lao**
+
+Khám bệnh, sàng lọc lao bằng triệu chứng, có thể kết hợp <small>(QĐ 5968, tr. 71)</small>:
+
+- Xét nghiệm **CRP**.
+- **X quang ngực**.
+- **LF-LAM** nước tiểu.
+- **Xpert MTB/RIF, Xpert Ultra** hoặc xét nghiệm sinh học phân tử khác.
+
+Chi tiết theo QĐ 4067/QĐ-BYT ngày 24/8/2021 (phát hiện tích cực bệnh lao và điều trị lao tiềm ẩn ở người nhiễm HIV) <small>(QĐ 5968, tr. 71)</small>.
+
+!!! warning "Lưu ý chẩn đoán"
+    - **Lao ngoài phổi** gặp nhiều hơn, đặc biệt khi CD4 thấp; triệu chứng không điển hình, đôi khi chỉ là **sốt chưa rõ nguyên nhân**; diễn biến nhanh, dễ tử vong <small>(QĐ 5968, tr. 71)</small>.
+    - Chẩn đoán phân biệt với *P. jirovecii*, *T. marneffei*, cryptococcus, histoplasma, MAC, CMV, viêm phổi vi khuẩn, vi rút; u lympho, sarcoma Kaposi, viêm não chất trắng đa ổ tiến triển, COPD, ung thư phổi. Trẻ em: phân biệt với viêm phổi kẽ thâm nhiễm lympho bào <small>(QĐ 5968, tr. 71)</small>.
+
+**Điều trị lao tiềm ẩn**
+
+Cho người nhiễm HIV đủ tiêu chuẩn, **kể cả** người đang điều trị ARV, phụ nữ mang thai, có tiền sử điều trị lao, không kể tình trạng suy giảm miễn dịch và **ngay cả khi không làm xét nghiệm** chẩn đoán lao tiềm ẩn <small>(QĐ 5968, tr. 72)</small>.
+
+| Phác đồ | Thuốc và thời gian | Đối tượng |
+|---|---|---|
+| **6H** | Isoniazid hằng ngày × 6 tháng | Người lớn, vị thành niên, trẻ < 10 tuổi |
+| **3HP** | Isoniazid + rifapentine hằng tuần × 12 tuần (12 liều) | Người lớn, trẻ ≥ 2 tuổi |
+| **1HP** | Isoniazid + rifapentine hằng ngày × 1 tháng (28 liều) | Người lớn, trẻ ≥ 13 tuổi |
+| **3HR** | Isoniazid + rifampicin hằng ngày × 3 tháng | Người lớn, vị thành niên, trẻ em; an toàn cho phụ nữ mang thai |
+| **4R** | Rifampicin hằng ngày × 4 tháng | Người lớn, vị thành niên, trẻ em; an toàn khi mang thai; tiếp xúc nguồn lao chỉ kháng isoniazid |
+| **6L** | Levofloxacin hằng ngày × 6 tháng | Tiếp xúc gần với bệnh nhân lao kháng đa thuốc (trừ khi chủng nguồn kháng cả levofloxacin) |
+
+<small>(QĐ 5968, tr. 72)</small>
+
+Quy trình và tương tác với ARV: xem QĐ 4067/QĐ-BYT. Cân nhắc **điều trị viêm gan C trước** điều trị lao tiềm ẩn ở người đồng nhiễm HCV (tránh phản ứng bất lợi và tương tác rifamycin với DAA) <small>(QĐ 5968, tr. 72)</small>.
+
+**Điều trị lao ở người nhiễm HIV** <small>(QĐ 5968, tr. 72–73)</small>
+
+- Sàng lọc, phát hiện và điều trị lao sớm **trước khi bắt đầu ARV** giúp phòng IRIS do lao (thời điểm bắt đầu ARV: xem bảng dưới).
+- Chẩn đoán và điều trị lao theo Hướng dẫn chẩn đoán và điều trị bệnh lao của Bộ Y tế.
+- **Điều trị lao theo kinh nghiệm** chỉ khuyến cáo khi không tiếp cận được chẩn đoán lao nhanh hoặc không khả thi do lâm sàng nặng.
+- Lưu ý **tương tác thuốc lao và ARV**, điều chỉnh liều ARV khi điều trị lao (Chương 3).
+
+**Kết nối và kiểm soát nhiễm khuẩn** <small>(QĐ 5968, tr. 73)</small>
+
+- Phối hợp, phản hồi giữa cơ sở điều trị HIV và cơ sở điều trị lao để người đồng nhiễm được điều trị ARV và lao sớm.
+- Biện pháp hành chính: phân loại, ưu tiên khám người có ho hoặc nghi lao; khẩu trang, che miệng khi ho; khu chờ riêng thoáng khí hoặc phòng cách ly; lấy đờm đúng nơi quy định; khu điều trị riêng cho lao phổi có bằng chứng vi khuẩn, đặc biệt lao kháng thuốc.
+- Môi trường: thông khí tốt, bố trí vị trí làm việc theo chiều thông gió, trang bị phòng hộ cá nhân, đèn cực tím diệt khuẩn.
+
+!!! note "So sánh QĐ 162 và QĐ 5968"
+    - **Thời điểm ARV:** hai văn bản thống nhất: **trong 2 tuần** sau khi bắt đầu điều trị lao, bất kể CD4; lao màng não **4–8 tuần**. QĐ 5968 nói rõ "trì hoãn **ít nhất 4 tuần**" và nên bổ sung corticosteroid; QĐ 162 dùng steroid khi **CD4 < 100** để giảm hội chứng phục hồi miễn dịch.
+    - **Lao tiềm ẩn:** cùng 6 phác đồ (6H, 3HP, 1HP, 3HR, 4R, 6L) và cùng nguyên tắc người nhiễm HIV chỉ cần **loại trừ lao hoạt động**, không bắt buộc xét nghiệm lao tiềm ẩn. Liều chi tiết, chống chỉ định và tương tác với ARV: theo QĐ 162, mục 7 bên dưới. QĐ 5968 nêu rõ: điều trị cả người **đang ARV, mang thai, có tiền sử điều trị lao**, và **cân nhắc điều trị viêm gan C trước** lao tiềm ẩn ở người đồng nhiễm HCV.
+    - **Phát hiện lao:** QĐ 162 có tiêu chí nghi lao, CRP > 5 mg/l và chỉ định **LF-LAM** cụ thể (mục 2, "Lưu ý ở người nhiễm HIV"); QĐ 5968 dẫn chiếu QĐ 4067/QĐ-BYT (24/08/2021).
+    - **Phác đồ 6 tháng:** QĐ 162 mục "Đồng nhiễm HIV" ghi **2RHZE/4RHE**, phần lao/HIV (tr. 70) có chỗ ghi 2HRZE/4HR (xem ghi chú đối chiếu ở mục 3).
 
 ### Corticosteroid <small>(tr. 71)</small>
 
@@ -394,6 +466,8 @@ Khuyến cáo trong **lao màng não**; lao màng tim chỉ khi tràn dịch nhi
 <span class="pd-badge pd-ok">Đã đối chiếu với văn bản gốc</span> <span class="pd-badge">Truyền nhiễm</span>
 
 **Nguồn:** Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao, **QĐ 162/QĐ-BYT ngày 19/01/2024**, thay thế QĐ 1314/QĐ-BYT ngày 24/03/2020. Đối chiếu ngày 07/12/2026.
+
+**Bổ sung (mục 5, "Đồng nhiễm HIV"):** phần Quản lý bệnh lao ở người nhiễm HIV và Bảng 4 thời điểm ARV của Hướng dẫn điều trị và chăm sóc HIV/AIDS, **QĐ 5968/QĐ-BYT ngày 31/12/2021** (gộp ngày 07/12/2026). Số trang "(QĐ 5968, tr. …)" là số trang trong file PDF 145 trang, trùng số trang in.
 
 [Mở văn bản gốc](https://syt.bacgiang.gov.vn/documents/21459/20977109/1714917127873_162-BYT.pdf/8dc1014c-b4a2-4329-9d5e-d3d0a660aa75){ .md-button .md-button--primary target=_blank }
 

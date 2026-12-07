@@ -158,7 +158,7 @@
   chi_tiet: truyen-nhiem/nhiem-nam-xam-lan.md
   chi_tiet_map:
     "Nhiễm nấm xâm lấn: đại cương": truyen-nhiem/nhiem-nam-xam-lan.md
-    "Nhiễm Candida xâm lấn": truyen-nhiem/nam-candida.md
+    "Nhiễm nấm Candida": truyen-nhiem/nam-candida.md
     "Nhiễm Aspergillus xâm lấn": truyen-nhiem/nam-aspergillus.md
     "Nhiễm nấm Cryptococcus": truyen-nhiem/nam-cryptococcus.md
     "Viêm phổi do Pneumocystis jirovecii": truyen-nhiem/viem-phoi-pneumocystis.md
@@ -170,9 +170,9 @@
   nguon: https://kcb.vn/phac-do/quyet-dinh-so-3429-qd-byt-ngay-14-7-2021-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-nhiem-nam-.html
   benh:
     - "Nhiễm nấm xâm lấn: đại cương | nấm xâm lấn, nhiễm nấm, EORTC, galactomannan, beta-D-glucan, nấm"
-    - "Nhiễm Candida xâm lấn | Candida, nấm máu, candidemia, nấm Candida"
+    - "Nhiễm nấm Candida | Candida xâm lấn, Candida, nấm máu, candidemia, nấm Candida, nấm miệng, nấm thực quản, nấm âm đạo"
     - "Nhiễm Aspergillus xâm lấn | Aspergillus, nấm phổi, aspergillosis"
-    - "Nhiễm nấm Cryptococcus | Cryptococcus, viêm màng não do nấm, cryptococcal"
+    - "Nhiễm nấm Cryptococcus | Cryptococcus, viêm màng não do nấm, cryptococcal, CrAg"
     - "Viêm phổi do Pneumocystis jirovecii | PCP, PJP, Pneumocystis, viêm phổi pneumocystis"
     - "Nhiễm nấm Talaromyces marneffei | Talaromyces, Penicillium marneffei, nấm Penicillium"
 - so: 5968/QĐ-BYT
@@ -182,7 +182,7 @@
   moi: true
   xm: true
   chi_tiet: truyen-nhiem/hiv.md
-  benh: ["HIV/AIDS | HIV, AIDS, ARV, PrEP, PEP, nhiễm trùng cơ hội, NTCH, TLD, dolutegravir, CrAg, cryptococcus, PCP, co-trimoxazole, lao tiềm ẩn, giang mai, lậu, STI, LTQĐTD, zona, tiêm chủng HIV"]
+  benh: ["HIV/AIDS | HIV, AIDS, ARV, PrEP, PEP, nhiễm trùng cơ hội, NTCH, TLD, dolutegravir, co-trimoxazole, lao tiềm ẩn, giang mai, lậu, STI, LTQĐTD, zona, tiêm chủng HIV"]
 - so: 162/QĐ-BYT
   chi_tiet: truyen-nhiem/lao.md
   moi: true
@@ -470,7 +470,7 @@
   ck: Nội tiết
   xm: true
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html
-  ghi_chu: "Văn bản 2014. Riêng đái tháo đường típ 2 (tr. 174–187) dùng QĐ 5481/2020 nên không nhập lại. Đã đối chiếu với PDF người dùng cung cấp."
+  ghi_chu: "Văn bản 2014. Riêng đái tháo đường típ 2 (tr. 174–187) đã gộp vào bài Đái tháo đường típ 2 (khung QĐ 5481/2020), phần còn giá trị ghi nhãn QĐ 3879. Đã đối chiếu với PDF người dùng cung cấp."
   muc_luc: false
   benh:
     - "Nhiễm toan ceton do đái tháo đường | DKA, nhiem toan ceton, cap cuu dai thao duong, cơn tăng glucose máu, tăng đường huyết cấp, hyperglycemic crisis"
@@ -783,12 +783,12 @@
     "Rắn cạp nia cắn": chong-doc/ran-cap-nia.md
     "Rắn lục cắn": chong-doc/ran-luc.md
     "Rắn chàm quạp cắn": chong-doc/ran-cham-quap.md
-    "Ong đốt": chong-doc/ong-dot.md
+    "Ong đốt": di-ung-mien-dich/di-ung-noc-con-trung.md
     "Ngộ độc mật cá trắm, cá trôi": chong-doc/mat-ca.md
     "Ngộ độc nấm độc": chong-doc/nam-doc.md
     "Ngộ độc tetrodotoxin (cá nóc)": chong-doc/tetrodotoxin.md
     "Ngộ độc lá ngón": chong-doc/la-ngon.md
-    "Dị ứng dứa": chong-doc/di-ung-dua.md
+    "Dị ứng dứa": di-ung-mien-dich/di-ung-thuc-an.md
     "Ngộ độc nọc cóc": chong-doc/noc-coc.md
     "Ngộ độc aconitin (ô đầu, phụ tử)": chong-doc/aconitin.md
     "Ngộ độc rượu ethanol": chong-doc/ruou-ethanol.md

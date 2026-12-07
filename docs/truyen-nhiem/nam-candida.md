@@ -1,8 +1,11 @@
 ---
-title: Nhiễm Candida xâm lấn
+title: Nhiễm nấm Candida
 ---
 
-# Nhiễm Candida xâm lấn
+# Nhiễm nấm Candida
+
+!!! warning "Bài gộp từ 2 văn bản"
+    Mục 1–2: **Candida xâm lấn** theo **QĐ 3429/QĐ-BYT (14/07/2021)**. Mục 3: **Candida miệng, thực quản, sinh dục ở người nhiễm HIV** theo **QĐ 5968/QĐ-BYT (31/12/2021)**. Hai văn bản nói về hai thể bệnh khác nhau nên không có điểm mâu thuẫn trực tiếp. Số trang không ghi QĐ là của QĐ 3429.
 
 !!! info "Đọc kèm"
     Định nghĩa, mức độ chắc chắn (EORTC/MSG) và xét nghiệm chung cho mọi loại nấm ở bài [Nhiễm nấm xâm lấn: đại cương và chẩn đoán chung](nhiem-nam-xam-lan.md).
@@ -14,6 +17,7 @@ title: Nhiễm Candida xâm lấn
     - **Candida máu:** ưu tiên **echinocandin** (caspofungin 70 → 50 mg/ngày; micafungin 100 mg/ngày; anidulafungin 200 → 100 mg/ngày). Không nặng, chủng nhạy: fluconazol 800 mg → 400 mg/ngày <small>(tr. 51–53)</small>.
     - **Rút catheter** TMTT sớm nếu nghi liên quan catheter; **xuống thang** fluconazol (thường sau 7 ngày) khi ổn định, chủng nhạy <small>(tr. 51–53)</small>.
     - Điều trị **2 tuần sau cấy máu âm tính** và hết triệu chứng <small>(tr. 51–53)</small>.
+    - **Candida niêm mạc ở người nhiễm HIV:** miệng fluconazole 100–200 mg/ngày × 7–14 ngày; thực quản 200–300 mg/ngày × 14–21 ngày; sinh dục 150–200 mg liều duy nhất <small>(QĐ 5968, tr. 65)</small>.
 
 ## 1. Chẩn đoán
 
@@ -64,11 +68,29 @@ title: Nhiễm Candida xâm lấn
 
 \* Văn bản viết "echinocandin **đường uống**"; echinocandin chỉ có dạng tiêm truyền. (Thông tin không rõ ràng) - Kết quả do AI suy luận: đây là lỗi in, cần hiểu là đường tĩnh mạch.
 
+## 3. Candida niêm mạc ở người nhiễm HIV (QĐ 5968/2021)
+
+### Chẩn đoán <small>(QĐ 5968, tr. 65)</small>
+
+- **Miệng:** đốm hoặc đám giả mạc trắng, xốp, mủn, dễ bong ở lưỡi, lợi, mặt trong má, vòm họng, amidan, thành sau họng.
+- **Thực quản:** nuốt đau, có thể kèm nấm họng. Chẩn đoán lâm sàng; soi cấy khi không điển hình hoặc điều trị không kết quả; soi thực quản nếu đã điều trị mà không đỡ.
+- **Sinh dục:** ngứa, rát, khí hư thành mảng trắng như váng sữa, âm hộ/âm đạo đỏ, phù nề, đau, hay tái phát. Soi tươi hoặc nuôi cấy khi không điển hình hoặc điều trị không hiệu quả.
+
+### Điều trị <small>(QĐ 5968, tr. 65)</small>
+
+| Vị trí | Người lớn | Trẻ em |
+|---|---|---|
+| Miệng | Fluconazole 100–200 mg/ngày × 7–14 ngày | Fluconazole 3–6 mg/kg × 1 lần/ngày × 7–14 ngày |
+| Thực quản | Fluconazole 200–300 mg/ngày × 14–21 ngày, hoặc itraconazole 200 mg/ngày × 14–21 ngày | Fluconazole 3–6 mg/kg × 1 lần/ngày × 14–21 ngày |
+| Sinh dục | Fluconazole 150–200 mg uống liều duy nhất (suy giảm miễn dịch nặng: liều cao, kéo dài hơn); hoặc itraconazole 100 mg 2 viên/ngày × 3 ngày; hoặc clotrimazole 100 mg/miconazole 100 mg đặt âm đạo 1 viên/ngày × 3–7 ngày; hoặc clotrimazole 500 mg đặt một lần | – |
+
 ## Nguồn và văn bản gốc
 
 <span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
 
-**Nguồn:** Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn, **QĐ 3429/QĐ-BYT ngày 14/07/2021**. Đối chiếu ngày 06/12/2026.
+**Nguồn mục 1–2:** Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn, **QĐ 3429/QĐ-BYT ngày 14/07/2021**. Đối chiếu ngày 06/12/2026.
+
+**Nguồn mục 3:** mục "Nấm Candida", Hướng dẫn điều trị và chăm sóc HIV/AIDS, **QĐ 5968/QĐ-BYT ngày 31/12/2021** (gộp ngày 07/12/2026). Số trang "(QĐ 5968, tr. …)" là số trang trong file PDF 145 trang, trùng số trang in.
 
 [Mở văn bản gốc](https://vnras.com/huong-dan-chan-doan-va-dieu-tri-nhiem-nam-xam-lan-theo-bo-y-te-quyet-dinh-so-3429-qd-byt-ngay-14-07-2021/){ .md-button .md-button--primary target=_blank }
 

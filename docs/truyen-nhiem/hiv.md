@@ -836,54 +836,8 @@ Gồm <small>(tr. 59)</small>:
 
 ### Nấm Cryptococcus neoformans
 
-#### Sàng lọc CrAg và dự phòng sớm
-
-Sàng lọc kháng nguyên cryptococcus (**CrAg**) nên thực hiện ở **tất cả người nhiễm HIV từ 10 tuổi trở lên chưa điều trị ARV có CD4 < 200 tế bào/mm³**. Người có CrAg dương tính cần được đánh giá triệu chứng viêm màng não và xét chọc dịch não tủy <small>(tr. 61)</small>.
-
-**Chỉ định dự phòng fluconazole:** CrAg dương tính **sau khi đã loại trừ** viêm màng não do cryptococcus bằng lâm sàng hoặc xét nghiệm <small>(tr. 61)</small>.
-
-| Giai đoạn | Người lớn | Trẻ em < 18 tuổi | Thời gian |
-|---|---|---|---|
-| Tấn công | Fluconazole 800 mg/ngày | 12 mg/kg/ngày, không quá 800 mg/ngày | 2 tuần |
-| Củng cố | Fluconazole 400 mg/ngày | 6 mg/kg/ngày, không quá 400 mg/ngày | 8 tuần |
-| Duy trì | Fluconazole 200 mg/ngày | 6 mg/kg/ngày, không quá 200 mg/ngày | Đến khi đủ tiêu chuẩn ngừng |
-
-<small>(tr. 61)</small>
-
-**Ngừng duy trì** khi (1) điều trị ARV ít nhất 1 năm, lâm sàng ổn định, CD4 ≥ 100 tế bào/mm³ **và** tải lượng HIV dưới ngưỡng ức chế; hoặc (2) điều trị ARV ít nhất 1 năm, lâm sàng ổn định và CD4 ≥ 200 tế bào/mm³. **Không ngừng** cho trẻ dưới 2 tuổi. Trẻ 2–5 tuổi: ngừng khi ổn định, đã điều trị ARV cùng thuốc kháng nấm duy trì ít nhất 1 năm và CD4 > 25% hoặc CD4 > 750 tế bào/mm³ <small>(tr. 61)</small>.
-
-#### Chẩn đoán bệnh do cryptococcus
-
-- **Nhiễm nấm huyết:** sốt, tổn thương da dạng sẩn hoại tử, thâm nhiễm phổi. Xét nghiệm: sinh thiết da hoặc chọc hút hạch soi tìm nấm; cấy máu <small>(tr. 61)</small>.
-- **Viêm màng não:** đau đầu, sợ ánh sáng, hội chứng màng não, rối loạn ý thức, dấu hiệu thần kinh khu trú, sốt. Dịch não tủy thường biến loạn nhẹ; nhuộm mực tàu, xét nghiệm CrAg và cấy tìm nấm trong dịch não tủy. Ít gặp ở trẻ nhỏ, thường ở trẻ > 6 tuổi <small>(tr. 62)</small>.
-
-#### Điều trị đặc hiệu
-
-**Giai đoạn tấn công** (một trong các phác đồ) <small>(tr. 62)</small>:
-
-1. **Amphotericin B** (deoxycholate 1 mg/kg/ngày hoặc liposomal 3–4 mg/kg/ngày) + **flucytosine** 100 mg/kg/ngày chia 4 lần × **1 tuần**.
-2. **Fluconazole** 1200 mg/ngày (người lớn); 12 mg/kg/ngày, không quá 800 mg/ngày (< 18 tuổi) + **flucytosine** 100 mg/kg/ngày chia 4 lần × **2 tuần**.
-3. **Amphotericin B** (liều như trên) + **fluconazole** 1200 mg/ngày (người lớn); 12 mg/kg/ngày, không quá 800 mg/ngày (< 18 tuổi) × **2 tuần**.
-4. **Fluconazole** 1200 mg/ngày (người lớn); 12 mg/kg/ngày, không quá 800 mg/ngày (< 18 tuổi) × **2 tuần**, khi **không có** amphotericin B và flucytosine.
-
-**Củng cố:** fluconazole **800–900 mg/ngày** (< 18 tuổi: 12 mg/kg/ngày, không quá 800 mg/ngày) × **8 tuần** <small>(tr. 62)</small>.
-
-**Duy trì:** fluconazole **150–200 mg/ngày** (< 18 tuổi: 6 mg/kg/ngày, không quá 200 mg/ngày). Ngừng khi điều trị ARV ít nhất 1 năm, lâm sàng ổn định và CD4 ≥ 100 tế bào/mm³ **và** tải lượng HIV < 1000 bản sao/mL; hoặc điều trị ARV ít nhất 1 năm, lâm sàng ổn định và CD4 ≥ 200 tế bào/mm³. Không ngừng cho trẻ < 2 tuổi; trẻ 2–5 tuổi theo tiêu chuẩn như phần dự phòng <small>(tr. 62)</small>.
-
-!!! warning "Khi dùng amphotericin B và flucytosine"
-    1) Bù đủ dịch và điện giải; 2) theo dõi tác dụng phụ: **hạ kali máu, thiếu máu, giảm mức lọc cầu thận** <small>(tr. 62)</small>.
-
-#### Điều trị tăng áp lực nội sọ
-
-- Chọc lại dịch não tủy trong vòng **3–5 ngày một lần** để đo và đánh giá áp lực nội sọ <small>(tr. 62)</small>.
-- Áp lực ban đầu rất cao hoặc triệu chứng kéo dài: chọc dịch não tủy **hằng ngày**, mỗi lần dẫn lưu **15–20 ml**, để giảm áp lực xuống **< 20 cmH₂O** cho tới khi triệu chứng thuyên giảm hoặc áp lực mở về bình thường ít nhất 2 ngày <small>(tr. 62–63)</small>.
-
-!!! danger "Lưu ý"
-    **Mannitol và corticoid không có tác dụng** điều trị giảm áp lực nội sọ <small>(tr. 63)</small>.
-
-#### Thời điểm điều trị ARV
-
-**Không bắt đầu ARV ngay** ở người có viêm màng não do cryptococcus (nguy cơ cao hội chứng viêm phục hồi miễn dịch ở hệ thần kinh trung ương, đe dọa tính mạng). Trì hoãn khởi động ARV **4–6 tuần** sau khi bắt đầu thuốc chống nấm <small>(tr. 63)</small>.
+!!! info "Đã gộp sang bài Nhiễm nấm Cryptococcus"
+    Toàn bộ nội dung mục này của QĐ 5968 (sàng lọc CrAg, dự phòng sớm, chẩn đoán, điều trị đặc hiệu, tăng áp lực nội sọ, thời điểm ARV) đã được gộp vào bài [Nhiễm nấm Cryptococcus](nam-cryptococcus.md), mục "Người nhiễm HIV", kèm so sánh với QĐ 3429/2021 về nhiễm nấm xâm lấn <small>(tr. 61–63)</small>.
 
 ### Nấm Histoplasma capsulatum
 
@@ -907,68 +861,18 @@ Sàng lọc kháng nguyên cryptococcus (**CrAg**) nên thực hiện ở **tấ
 
 ### Viêm phổi do Pneumocystis jiroveci (PCP)
 
-#### Chẩn đoán
-
-- Diễn biến bán cấp **1–2 tuần**: ho, khó thở tăng dần, sốt, ra mồ hôi ban đêm. Ở trẻ em thường gặp ở **trẻ dưới 1 tuổi**, diễn biến nặng, nguy cơ tử vong cao <small>(tr. 64)</small>.
-- X quang: văn bản ghi "Trên 90% người bệnh có X quang phổi bình thường; thể điển hình có thâm nhiễm kẽ lan tỏa hai bên" <small>(tr. 64)</small>.
-- Chẩn đoán chủ yếu dựa vào **lâm sàng và đáp ứng với co-trimoxazole**. Nếu có điều kiện: dịch rửa phế quản nhuộm Giemsa, nhuộm bạc, miễn dịch huỳnh quang <small>(tr. 64)</small>.
-
-!!! note "Ghi chú đối chiếu"
-    Câu "Trên 90% người bệnh có X quang phổi bình thường" được chép đúng như bản in (tr. 64). (Thông tin không rõ ràng) - Kết quả do AI suy luận: con số này có thể là lỗi in; khi cần, đối chiếu thêm tài liệu chuyên môn.
-
-#### Điều trị
-
-**Phác đồ ưu tiên:** **co-trimoxazole** (TMP-SMX), liều theo TMP **15–20 mg/kg/ngày chia 3 lần × 21 ngày**, cho cả người lớn và trẻ em <small>(tr. 64)</small>.
-
-**Phác đồ thay thế** (dị ứng sulfamide) <small>(tr. 64)</small>:
-
-- Người lớn: **primaquine** 30 mg base uống 1 lần/ngày × 21 ngày + **clindamycin** 600 mg/lần tĩnh mạch × 3 lần/ngày × 10 ngày, sau đó 300 mg/lần uống × 4 lần/ngày × 11 ngày.
-- Trẻ em: primaquin 0,3 mg base/kg/ngày uống 1 lần + clindamycin 10 mg/kg/lần × 3 lần/ngày × 21 ngày.
-
-**Suy hô hấp** (PaO₂ < 70 mmHg hoặc SpO₂ < 90% khi thở khí phòng): thêm corticoid **trong vòng 72 giờ** từ khi bắt đầu kháng sinh <small>(tr. 64)</small>.
-
-| Đối tượng | Ngày 1–5 | Ngày 6–10 | Ngày 11–21 |
-|---|---|---|---|
-| Người lớn (prednisolon uống) | 40 mg × 2 lần/ngày | 40 mg × 1 lần/ngày | 20 mg × 1 lần/ngày |
-| Trẻ em (prednisone) | 1 mg/kg/lần × 2 lần/ngày | 0,5 mg/kg/lần × 2 lần/ngày | 0,5 mg/kg × 1 lần/ngày, dừng theo tình trạng bệnh |
-
-Methylprednisolon tĩnh mạch tính bằng **75% liều** prednisolon <small>(tr. 64)</small>.
-
-**Duy trì:** CTX **960 mg/ngày** (người lớn), trẻ em 5 mg/kg/ngày theo TMP, cho đến khi điều trị ARV ít nhất 12 tháng, lâm sàng ổn định, CD4 > 350 tế bào/mm³ hoặc tải lượng HIV < 1000 bản sao/mL. **Không ngừng** ở trẻ dưới 5 tuổi <small>(tr. 64)</small>.
+!!! info "Đã gộp sang bài Viêm phổi do Pneumocystis jirovecii"
+    Toàn bộ nội dung mục này của QĐ 5968 (chẩn đoán, phác đồ ưu tiên và thay thế, corticoid, duy trì) đã được gộp vào bài [Viêm phổi do Pneumocystis jirovecii](viem-phoi-pneumocystis.md), mục "Người nhiễm HIV", kèm so sánh với QĐ 3429/2021 về nhiễm nấm xâm lấn <small>(tr. 64)</small>.
 
 ### Nấm Candida
 
-#### Chẩn đoán <small>(tr. 65)</small>
-
-- **Miệng:** đốm hoặc đám giả mạc trắng, xốp, mủn, dễ bong ở lưỡi, lợi, mặt trong má, vòm họng, amidan, thành sau họng.
-- **Thực quản:** nuốt đau, có thể kèm nấm họng. Chẩn đoán lâm sàng; soi cấy khi không điển hình hoặc điều trị không kết quả; soi thực quản nếu đã điều trị mà không đỡ.
-- **Sinh dục:** ngứa, rát, khí hư thành mảng trắng như váng sữa, âm hộ/âm đạo đỏ, phù nề, đau, hay tái phát. Soi tươi hoặc nuôi cấy khi không điển hình hoặc điều trị không hiệu quả.
-
-#### Điều trị <small>(tr. 65)</small>
-
-| Vị trí | Người lớn | Trẻ em |
-|---|---|---|
-| Miệng | Fluconazole 100–200 mg/ngày × 7–14 ngày | Fluconazole 3–6 mg/kg × 1 lần/ngày × 7–14 ngày |
-| Thực quản | Fluconazole 200–300 mg/ngày × 14–21 ngày, hoặc itraconazole 200 mg/ngày × 14–21 ngày | Fluconazole 3–6 mg/kg × 1 lần/ngày × 14–21 ngày |
-| Sinh dục | Fluconazole 150–200 mg uống liều duy nhất (suy giảm miễn dịch nặng: liều cao, kéo dài hơn); hoặc itraconazole 100 mg 2 viên/ngày × 3 ngày; hoặc clotrimazole 100 mg/miconazole 100 mg đặt âm đạo 1 viên/ngày × 3–7 ngày; hoặc clotrimazole 500 mg đặt một lần | – |
+!!! info "Đã gộp sang bài Nhiễm nấm Candida"
+    Toàn bộ nội dung mục này của QĐ 5968 (miệng, thực quản, sinh dục) đã được gộp vào bài [Nhiễm nấm Candida](nam-candida.md), mục "Candida niêm mạc ở người nhiễm HIV" <small>(tr. 65)</small>.
 
 ### Nấm Talaromyces marneffei
 
-#### Chẩn đoán <small>(tr. 65)</small>
-
-- **Da:** sẩn lõm trung tâm, hoại tử tạo vảy đen, không đau, không ngứa; ở mặt hoặc toàn thân.
-- **Nhiễm nấm huyết:** sốt, tổn thương da, thiếu máu, gan lách to, hạch to, suy kiệt.
-- **Phổi:** ho khan, sốt, có thể khó thở nhẹ đến vừa.
-- Soi tươi và cấy bệnh phẩm da, tủy xương, hạch. Tỉ lệ cấy dương tính cao nhất ở **tủy xương (100%)**, da (90%), máu (70%). Môi trường Sabouraud ở 25–37°C.
-
-#### Điều trị <small>(tr. 65–66)</small>
-
-| Giai đoạn | Phác đồ |
-|---|---|
-| Tấn công, ưu tiên | Amphotericin B (deoxycholate 0,7–1 mg/kg/ngày hoặc liposomal 3–5 mg/kg/ngày hoặc lipid complex 3–5 mg/kg/ngày) × 2 tuần |
-| Tấn công, thay thế (không có amphotericin B) | Voriconazole TM 6 mg/kg × 2 lần ngày đầu, sau đó 4 mg/kg × 2 lần/ngày × 2 tuần; hoặc voriconazole uống 600 mg × 2 lần ngày đầu, sau đó 400 mg × 2 lần/ngày × 2 tuần; hoặc itraconazole 200 mg × 2 lần/ngày × 2 tuần |
-| Củng cố | Voriconazole hoặc itraconazole 200 mg × 2 lần/ngày (trẻ em 5–6 mg/kg × 2 lần/ngày) × 10 tuần |
-| Duy trì | Itraconazole 200 mg/ngày (trẻ em 3 mg/kg/ngày); ngừng khi CD4 > 100 tế bào/mm³ liên tục ≥ 6 tháng |
+!!! info "Đã gộp sang bài Nhiễm nấm Talaromyces marneffei"
+    Toàn bộ nội dung mục này của QĐ 5968 (chẩn đoán, tấn công, củng cố, duy trì) đã được gộp vào bài [Nhiễm nấm Talaromyces marneffei](nam-talaromyces.md), mục "Người nhiễm HIV", kèm so sánh với QĐ 3429/2021 về nhiễm nấm xâm lấn <small>(tr. 65–66)</small>.
 
 ### Viêm não do Toxoplasma gondii
 
@@ -1088,53 +992,8 @@ Liều **5 mg TMP/kg/ngày**, uống 1 lần/ngày <small>(tr. 132)</small>.
 
 ### Quản lý bệnh lao ở người nhiễm HIV
 
-Thực hiện ngay từ khi đăng ký điều trị và trong suốt quá trình điều trị, gồm: phát hiện tích cực bệnh lao; điều trị lao tiềm ẩn; điều trị sớm bệnh lao; kết nối, chuyển gửi; kiểm soát nhiễm khuẩn lao tại cơ sở điều trị HIV <small>(tr. 70–71)</small>.
-
-#### Phát hiện tích cực bệnh lao
-
-Khám bệnh, sàng lọc lao bằng triệu chứng, có thể kết hợp <small>(tr. 71)</small>:
-
-- Xét nghiệm **CRP**.
-- **X quang ngực**.
-- **LF-LAM** nước tiểu.
-- **Xpert MTB/RIF, Xpert Ultra** hoặc xét nghiệm sinh học phân tử khác.
-
-Chi tiết theo QĐ 4067/QĐ-BYT ngày 24/8/2021 (phát hiện tích cực bệnh lao và điều trị lao tiềm ẩn ở người nhiễm HIV) <small>(tr. 71)</small>.
-
-!!! warning "Lưu ý chẩn đoán"
-    - **Lao ngoài phổi** gặp nhiều hơn, đặc biệt khi CD4 thấp; triệu chứng không điển hình, đôi khi chỉ là **sốt chưa rõ nguyên nhân**; diễn biến nhanh, dễ tử vong <small>(tr. 71)</small>.
-    - Chẩn đoán phân biệt với *P. jirovecii*, *T. marneffei*, cryptococcus, histoplasma, MAC, CMV, viêm phổi vi khuẩn, vi rút; u lympho, sarcoma Kaposi, viêm não chất trắng đa ổ tiến triển, COPD, ung thư phổi. Trẻ em: phân biệt với viêm phổi kẽ thâm nhiễm lympho bào <small>(tr. 71)</small>.
-
-#### Điều trị lao tiềm ẩn
-
-Cho người nhiễm HIV đủ tiêu chuẩn, **kể cả** người đang điều trị ARV, phụ nữ mang thai, có tiền sử điều trị lao, không kể tình trạng suy giảm miễn dịch và **ngay cả khi không làm xét nghiệm** chẩn đoán lao tiềm ẩn <small>(tr. 72)</small>.
-
-| Phác đồ | Thuốc và thời gian | Đối tượng |
-|---|---|---|
-| **6H** | Isoniazid hằng ngày × 6 tháng | Người lớn, vị thành niên, trẻ < 10 tuổi |
-| **3HP** | Isoniazid + rifapentine hằng tuần × 12 tuần (12 liều) | Người lớn, trẻ ≥ 2 tuổi |
-| **1HP** | Isoniazid + rifapentine hằng ngày × 1 tháng (28 liều) | Người lớn, trẻ ≥ 13 tuổi |
-| **3HR** | Isoniazid + rifampicin hằng ngày × 3 tháng | Người lớn, vị thành niên, trẻ em; an toàn cho phụ nữ mang thai |
-| **4R** | Rifampicin hằng ngày × 4 tháng | Người lớn, vị thành niên, trẻ em; an toàn khi mang thai; tiếp xúc nguồn lao chỉ kháng isoniazid |
-| **6L** | Levofloxacin hằng ngày × 6 tháng | Tiếp xúc gần với bệnh nhân lao kháng đa thuốc (trừ khi chủng nguồn kháng cả levofloxacin) |
-
-<small>(tr. 72)</small>
-
-Quy trình và tương tác với ARV: xem QĐ 4067/QĐ-BYT. Cân nhắc **điều trị viêm gan C trước** điều trị lao tiềm ẩn ở người đồng nhiễm HCV (tránh phản ứng bất lợi và tương tác rifamycin với DAA) <small>(tr. 72)</small>.
-
-#### Điều trị lao ở người nhiễm HIV <small>(tr. 72–73)</small>
-
-- Sàng lọc, phát hiện và điều trị lao sớm **trước khi bắt đầu ARV** giúp phòng IRIS do lao (thời điểm bắt đầu ARV: xem [Điều trị ARV](#3-ieu-tri-arv)).
-- Chẩn đoán và điều trị lao theo Hướng dẫn chẩn đoán và điều trị bệnh lao của Bộ Y tế.
-- **Điều trị lao theo kinh nghiệm** chỉ khuyến cáo khi không tiếp cận được chẩn đoán lao nhanh hoặc không khả thi do lâm sàng nặng.
-- Lưu ý **tương tác thuốc lao và ARV**, điều chỉnh liều ARV khi điều trị lao (Chương 3).
-
-#### Kết nối và kiểm soát nhiễm khuẩn <small>(tr. 73)</small>
-
-- Phối hợp, phản hồi giữa cơ sở điều trị HIV và cơ sở điều trị lao để người đồng nhiễm được điều trị ARV và lao sớm.
-- Biện pháp hành chính: phân loại, ưu tiên khám người có ho hoặc nghi lao; khẩu trang, che miệng khi ho; khu chờ riêng thoáng khí hoặc phòng cách ly; lấy đờm đúng nơi quy định; khu điều trị riêng cho lao phổi có bằng chứng vi khuẩn, đặc biệt lao kháng thuốc.
-- Môi trường: thông khí tốt, bố trí vị trí làm việc theo chiều thông gió, trang bị phòng hộ cá nhân, đèn cực tím diệt khuẩn.
-
+!!! info "Đã gộp sang bài Lao"
+    Toàn bộ nội dung mục này của QĐ 5968 (phát hiện tích cực bệnh lao, điều trị lao tiềm ẩn, điều trị lao, kết nối và kiểm soát nhiễm khuẩn) đã được gộp vào bài [Lao](lao.md), mục "Đồng nhiễm HIV", kèm so sánh với QĐ 162/QĐ-BYT (2024) về bệnh lao <small>(tr. 70–73)</small>.
 
 ## 6. Đồng nhiễm viêm gan B, viêm gan C
 
@@ -1147,120 +1006,8 @@ Quy trình và tương tác với ARV: xem QĐ 4067/QĐ-BYT. Cân nhắc **đi�
     - **12 tuần** nếu không xơ gan hoặc xơ gan còn bù; xơ gan mất bù: **24 tuần** DAA hoặc DAA + RBV 12 tuần <small>(tr. 77)</small>.
     - Khỏi bệnh khi đạt **SVR12** <small>(tr. 77)</small>.
 
-### Viêm gan B
-
-#### Chẩn đoán <small>(tr. 74)</small>
-
-- Xét nghiệm **HBsAg** cho tất cả người nhiễm HIV.
-- **Viêm gan B mạn:** HBsAg và/hoặc HBV DNA dương tính **≥ 6 tháng**, hoặc HBsAg dương tính và **anti-HBc IgM âm tính**.
-- **Bùng phát viêm gan B khi đang ARV:** có thể xảy ra trong vài tháng đầu (liên quan hội chứng viêm phục hồi miễn dịch) hoặc **sau khi ngừng 3TC, TDF**.
-- Có thể xét nghiệm anti-HBs cho người HBsAg âm tính; **tiêm vắc xin** viêm gan B nếu HBsAg âm tính và anti-HBs âm tính hoặc < 10 IU/mL.
-
-#### Điều trị <small>(tr. 74)</small>
-
-Phác đồ ARV **có TDF** (vừa điều trị HIV vừa điều trị viêm gan B).
-
-!!! warning "Lưu ý"
-    - Khi chuyển ARV bậc 2 cho người đồng nhiễm HBV/HIV: **giữ lại hoặc bổ sung TDF**.
-    - Thay TDF bằng **TAF** nếu mức lọc cầu thận **< 50 ml/phút**.
-
-#### Theo dõi <small>(tr. 74)</small>
-
-- Đánh giá và hỗ trợ tuân thủ điều trị viêm gan B và ARV.
-- Theo dõi và xử trí bùng phát viêm gan B.
-- Theo dõi tác dụng không mong muốn của ARV trên gan và của TDF trên thận.
-- Sàng lọc ung thư gan **12–24 tuần/lần** (đặc biệt xơ hóa **≥ F3**) bằng siêu âm gan và AFP.
-- Theo dõi đáp ứng bằng HBV DNA hoặc định lượng HBsAg.
-
-### Viêm gan C
-
-#### Sàng lọc và chẩn đoán <small>(tr. 75)</small>
-
-- **Anti-HCV** cho tất cả người nhiễm HIV; xét nghiệm lại **mỗi năm** nếu âm tính và còn nguy cơ.
-- **Chẩn đoán xác định viêm gan C mạn:** anti-HCV dương tính **và** một trong: HCV RNA dương tính; tải lượng HCV RNA trên ngưỡng phát hiện; kháng nguyên lõi HCV cAg dương tính.
-
-#### Nguyên tắc <small>(tr. 75)</small>
-
-- Điều trị **ARV ngay** khi phát hiện nhiễm HIV; điều trị viêm gan C xem xét theo tình trạng người bệnh.
-- Ưu tiên phác đồ có tác dụng trên **tất cả kiểu gen**.
-- Chọn phác đồ ARV tối ưu để tránh tương tác với DAA (Phụ lục 17).
-
-#### Chỉ định và chống chỉ định <small>(tr. 75)</small>
-
-**Chỉ định:** CD4 **≥ 200 tế bào/mm³** hoặc tải lượng HIV dưới ngưỡng ức chế. Xơ hóa gan **≥ F2**: cân nhắc điều trị ngay khi dung nạp ARV, không phụ thuộc CD4 hoặc tải lượng HIV.
-
-| Phác đồ | Chống chỉ định |
-|---|---|
-| DAA | Trẻ < 3 tuổi; phụ nữ mang thai; dùng cùng thuốc có tương tác ảnh hưởng hiệu quả hoặc tăng tác dụng phụ |
-| Có ribavirin (RBV) | Quá mẫn RBV; thiếu máu nặng (Hb < 8,5 g/dL); bệnh huyết sắc tố (hồng cầu hình liềm, thalassemia); phụ nữ mang thai hoặc không dùng biện pháp tránh thai, đang cho con bú, nam giới có bạn tình đang mang thai |
-
-Lưu ý: AZT dùng cùng RBV làm **tăng thiếu máu** <small>(tr. 75)</small>.
-
-#### Chuẩn bị điều trị <small>(tr. 76)</small>
-
-- Công thức máu, men gan, creatinin/MLCT, HBsAg.
-- Đánh giá xơ hóa bằng **APRI, FIB-4** hoặc FibroScan; phân loại xơ gan còn bù/mất bù bằng **Child-Pugh**.
-- CD4 và/hoặc tải lượng HIV (có thể dùng kết quả trong 6–12 tháng trước).
-- Bệnh kèm theo, thuốc đang dùng, tương tác DAA (Phụ lục 17).
-- Tư vấn lợi ích, tuân thủ, dự phòng tái nhiễm, giảm rượu, tránh thai.
-
-#### Phác đồ cho người ≥ 18 tuổi <small>(tr. 76–77)</small>
-
-| Phác đồ ARV đang dùng | Phác đồ viêm gan C |
-|---|---|
-| **TDF/3TC/DTG (TLD)** | SOF/VEL **hoặc** SOF/DAC |
-| Không có DTG | **Chuyển sang phác đồ có DTG** trước khi điều trị HCV |
-| Có EFV, không chuyển được sang DTG | SOF/DAC, **tăng DAC lên 90 mg** |
-| Có LPV/r, không chuyển được sang DTG | SOF/VEL hoặc SOF/DAC |
-| Suy thận | Chọn ARV và DAA tối ưu, tránh tương tác, ít độc thận |
-
-!!! warning "Lưu ý"
-    - Không dùng được SOF/VEL hoặc SOF/DAC (tương tác, không có DAC 30 mg): dùng **SOF/LDV**; phải **xét nghiệm kiểu gen** trước, **không** dùng cho kiểu gen **2 hoặc 3** <small>(tr. 76)</small>.
-    - Không dùng SOF/VEL, SOF/LDV khi MLCT **< 60 mL/phút** <small>(tr. 77)</small>.
-    - **Không** dùng SOF/VEL cùng **EFV, NVP** <small>(tr. 77)</small>.
-    - **RBV không** dùng cùng **AZT** <small>(tr. 77)</small>.
-
-**Thời gian điều trị** <small>(tr. 77)</small>:
-
-- Không xơ gan hoặc xơ gan còn bù: DAA **12 tuần**.
-- Xơ gan mất bù: DAA **24 tuần** hoặc DAA + RBV **12 tuần**; nên điều trị tại tuyến tỉnh hoặc trung ương.
-
-#### Trẻ 3–17 tuổi (không xơ gan hoặc xơ gan còn bù)
-
-**Bảng 23** <small>(tr. 77)</small>
-
-| Phác đồ | Thời gian |
-|---|---|
-| SOF/VEL | 12 tuần |
-| SOF/LDV | 12 tuần, chỉ cho kiểu gen 1, 4, 5, 6 |
-
-#### Liều thuốc (Phụ lục 16) <small>(tr. 143)</small>
-
-| Dạng | Thuốc | Liều |
-|---|---|---|
-| Phối hợp liều cố định | SOF 400 mg/VEL 100 mg | 1 viên/lần/ngày |
-| | SOF 400 mg/DAC 60 mg | 1 viên/lần/ngày |
-| | SOF 400 mg/LDV 90 mg | 1 viên/lần/ngày |
-| Viên rời | SOF 400 mg | 1 viên/ngày, phối hợp RBV, DAC |
-| | DAC 60 mg | 1 viên/ngày, phối hợp SOF |
-| | DAC 30 mg | 1 viên/ngày phối hợp DAC 60 mg khi cần tăng liều do tương tác; 1 viên/ngày khi cần giảm liều do tương tác |
-| Trẻ 3–17 tuổi | SOF/LDV | < 17 kg: 150/33,75 mg/ngày; 17 đến < 35 kg: 200/45 mg/ngày; ≥ 35 kg: 400/90 mg/ngày |
-| | SOF/VEL (viên trẻ em SOF 50/VEL 12,5 mg và SOF 200/VEL 50 mg) | < 17 kg: 150/37,5 mg/ngày (3 viên SOF 50/VEL 12,5); ≥ 17 kg, trẻ 3–12 tuổi: 200/50 mg/ngày (1 viên SOF 200/VEL 50 hoặc 4 viên SOF 50/VEL 12,5); trẻ > 12 tuổi: như người lớn |
-
-**Ribavirin:** < 75 kg: 1000 mg/ngày; ≥ 75 kg: 1200 mg/ngày; điều chỉnh khi suy thận (xem Hướng dẫn chẩn đoán và điều trị viêm gan C) <small>(tr. 143)</small>.
-
-#### Tương tác DAA và ARV (Phụ lục 17)
-
-[![Phụ lục 17. Tương tác giữa DAA và thuốc ARV](../assets/hiv/pl17-tuong-tac-daa-arv.png){ .byt-img loading=lazy }](../assets/hiv/pl17-tuong-tac-daa-arv.png){ target=_blank }
-<small class="byt-cap">Phụ lục 17. Tương tác giữa các thuốc DAA điều trị viêm gan C với thuốc ARV, QĐ 5968/QĐ-BYT (tr. 144). Xanh: không tương tác; vàng: theo dõi, điều chỉnh liều; đỏ: không kê đơn cùng. Chạm vào hình để phóng to.</small>
-
-#### Theo dõi <small>(tr. 77)</small>
-
-- Tái khám, kê đơn **4 tuần/lần**; đánh giá tương tác, tuân thủ, tác dụng phụ.
-- Công thức máu, creatinin, men gan khi cần.
-- Tải lượng HCV **tuần 12 sau kết thúc điều trị**: dưới ngưỡng phát hiện = khỏi (**SVR12**); trên ngưỡng = thất bại, chuyển tuyến/hội chẩn.
-- AFP, siêu âm gan **12–24 tuần/lần** nếu xơ hóa F3 hoặc xơ gan.
-
+!!! info "Đã gộp sang bài Viêm gan B và Viêm gan C"
+    Nội dung chi tiết chương này của QĐ 5968 đã được gộp vào bài [Viêm gan vi rút B](viem-gan-b.md) (mục Quần thể đặc biệt, tab "Đồng nhiễm HIV", so sánh với QĐ 1740/2026) và bài [Viêm gan vi rút C](viem-gan-c.md) (mục "Đồng nhiễm HIV", so sánh với QĐ 2855/2024). Bảng tương tác DAA – ARV (Phụ lục 17) nằm ở bài Viêm gan vi rút C <small>(tr. 74–77, 143–144)</small>.
 
 ## 7. Nhiễm trùng lây truyền qua đường tình dục
 

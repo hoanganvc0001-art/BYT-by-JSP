@@ -197,6 +197,8 @@ Chỉ cần **1** trong:
 
 ### Quần thể đặc biệt <small>(tr. 14–17)</small>
 
+Tab "Đồng nhiễm HIV" gộp thêm nội dung QĐ 5968/QĐ-BYT (2021) về HIV/AIDS; số trang của văn bản này ghi "(QĐ 5968, tr. …)".
+
 === "Đồng nhiễm HCV"
 
     - Xét nghiệm **anti-HCV cho mọi người nhiễm HBV**; dương tính thì làm HCV RNA hoặc HCVcAg.
@@ -205,8 +207,40 @@ Chỉ cần **1** trong:
 
 === "Đồng nhiễm HIV"
 
+    **Theo QĐ 1740/2026 (khung chính)** <small>(tr. 14)</small>
+
     - Điều trị ARV với phác đồ có **TDF hoặc TAF**; khi đổi phác đồ do kháng thuốc vẫn giữ TDF/TAF.
     - Không dùng được TDF (suy thận, loãng xương): thay **TAF**, hoặc thêm ETV để điều trị viêm gan B. <small>(tr. 14)</small>
+
+    **Bổ sung theo QĐ 5968/2021 (HIV/AIDS)**
+
+    **Chẩn đoán** <small>(QĐ 5968, tr. 74)</small>
+
+    - Xét nghiệm **HBsAg** cho tất cả người nhiễm HIV.
+    - **Viêm gan B mạn:** HBsAg và/hoặc HBV DNA dương tính **≥ 6 tháng**, hoặc HBsAg dương tính và **anti-HBc IgM âm tính**.
+    - **Bùng phát viêm gan B khi đang ARV:** có thể xảy ra trong vài tháng đầu (liên quan hội chứng viêm phục hồi miễn dịch) hoặc **sau khi ngừng 3TC, TDF**.
+    - Có thể xét nghiệm anti-HBs cho người HBsAg âm tính; **tiêm vắc xin** viêm gan B nếu HBsAg âm tính và anti-HBs âm tính hoặc < 10 IU/mL.
+
+    **Điều trị** <small>(QĐ 5968, tr. 74)</small>
+
+    Phác đồ ARV **có TDF** (vừa điều trị HIV vừa điều trị viêm gan B).
+
+    !!! warning "Lưu ý"
+        - Khi chuyển ARV bậc 2 cho người đồng nhiễm HBV/HIV: **giữ lại hoặc bổ sung TDF**.
+        - Thay TDF bằng **TAF** nếu mức lọc cầu thận **< 50 ml/phút**.
+
+    **Theo dõi** <small>(QĐ 5968, tr. 74)</small>
+
+    - Đánh giá và hỗ trợ tuân thủ điều trị viêm gan B và ARV.
+    - Theo dõi và xử trí bùng phát viêm gan B.
+    - Theo dõi tác dụng không mong muốn của ARV trên gan và của TDF trên thận.
+    - Sàng lọc ung thư gan **12–24 tuần/lần** (đặc biệt xơ hóa **≥ F3**) bằng siêu âm gan và AFP.
+    - Theo dõi đáp ứng bằng HBV DNA hoặc định lượng HBsAg.
+
+    !!! note "Khác biệt"
+        - **Thay TDF:** QĐ 5968 thay bằng **TAF khi MLCT < 50 ml/phút** <small>(QĐ 5968, tr. 74)</small>; QĐ 1740 thay TAF khi **suy thận hoặc loãng xương**, hoặc **thêm ETV** <small>(tr. 14)</small>.
+        - QĐ 1740 cho phép phác đồ ARV có **TDF hoặc TAF** ngay từ đầu; QĐ 5968 ghi phác đồ **có TDF**.
+        - QĐ 5968 nêu riêng cho người nhiễm HIV: tiêu chuẩn **viêm gan B mạn**, cảnh báo **bùng phát sau ngừng 3TC, TDF**, tiêm vắc xin khi anti-HBs < 10 IU/mL, sàng lọc ung thư gan **12–24 tuần/lần**.
 
 === "Đồng nhiễm HDV"
 
