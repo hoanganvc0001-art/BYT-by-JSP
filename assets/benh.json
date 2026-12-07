@@ -1,0 +1,5569 @@
+[
+{
+"so": "2760/QĐ-BYT",
+"ngay": "04/07/2023",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue",
+"url": "truyen-nhiem/sot-xuat-huyet-dengue/",
+"ten": "Sốt xuất huyết Dengue",
+"kw": [
+"SXH",
+"SXHD",
+"dengue",
+"sốt xuất huyết"
+],
+"noi_dung": true
+},
+{
+"so": "292/QĐ-BYT",
+"ngay": "06/02/2024",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh tay chân miệng",
+"url": "van-ban/292-qd-byt-2024/",
+"ten": "Tay chân miệng",
+"kw": [
+"TCM",
+"EV71",
+"enterovirus"
+],
+"noi_dung": false
+},
+{
+"so": "1019/QĐ-BYT",
+"ngay": "26/03/2025",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh Sởi",
+"url": "truyen-nhiem/soi/",
+"ten": "Sởi",
+"kw": [
+"measles"
+],
+"noi_dung": true
+},
+{
+"so": "1840/QĐ-BYT",
+"ngay": "03/06/2025",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị cúm mùa",
+"url": "truyen-nhiem/cum-mua/",
+"ten": "Cúm mùa",
+"kw": [
+"influenza",
+"cúm A",
+"cúm B"
+],
+"noi_dung": true
+},
+{
+"so": "1740/QĐ-BYT",
+"ngay": "16/06/2026",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B",
+"url": "truyen-nhiem/viem-gan-b/",
+"ten": "Viêm gan vi rút B",
+"kw": [
+"HBV",
+"viêm gan B",
+"VGB",
+"HBsAg",
+"tenofovir",
+"TDF",
+"TAF",
+"entecavir",
+"lây truyền mẹ con",
+"HBIG"
+],
+"noi_dung": true
+},
+{
+"so": "2855/QĐ-BYT",
+"ngay": "25/09/2024",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị viêm gan vi rút C",
+"url": "truyen-nhiem/viem-gan-c/",
+"ten": "Viêm gan vi rút C",
+"kw": [
+"HCV",
+"viêm gan C"
+],
+"noi_dung": true
+},
+{
+"so": "5447/QĐ-BYT",
+"ngay": "30/12/2014",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút A",
+"url": "van-ban/5447-qd-byt-2014/",
+"ten": "Viêm gan vi rút A",
+"kw": [
+"HAV",
+"viêm gan A"
+],
+"noi_dung": false
+},
+{
+"so": "5449/QĐ-BYT",
+"ngay": "30/12/2014",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút D",
+"url": "van-ban/5449-qd-byt-2014/",
+"ten": "Viêm gan vi rút D",
+"kw": [
+"HDV",
+"viêm gan D"
+],
+"noi_dung": false
+},
+{
+"so": "5450/QĐ-BYT",
+"ngay": "30/12/2014",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh viêm gan vi rút E",
+"url": "van-ban/5450-qd-byt-2014/",
+"ten": "Viêm gan vi rút E",
+"kw": [
+"HEV",
+"viêm gan E"
+],
+"noi_dung": false
+},
+{
+"so": "493/QĐ-BYT",
+"ngay": "13/02/2026",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Nipah",
+"url": "truyen-nhiem/nipah/",
+"ten": "Bệnh do vi rút Nipah",
+"kw": [
+"Nipah",
+"NiV",
+"henipavirus",
+"viêm não Nipah",
+"dơi ăn quả"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/viem-nao-herpes/",
+"ten": "Viêm não do vi rút Herpes simplex",
+"kw": [
+"HSV",
+"viêm não herpes"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/viem-mang-nao-nhiem-khuan/",
+"ten": "Viêm màng não nhiễm khuẩn",
+"kw": [
+"viêm màng não mủ",
+"VMN"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/thuy-dau/",
+"ten": "Thủy đậu",
+"kw": [
+"varicella",
+"trái rạ"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/uon-van/",
+"ten": "Uốn ván",
+"kw": [
+"tetanus"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/thuong-han/",
+"ten": "Thương hàn",
+"kw": [
+"typhoid",
+"Salmonella"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/ly-truc-khuan/",
+"ten": "Lỵ trực khuẩn",
+"kw": [
+"Shigella"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/viem-mang-nao-ai-toan/",
+"ten": "Viêm màng não tăng bạch cầu ái toan",
+"kw": [
+"eosinophilic meningitis"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/sot-mo/",
+"ten": "Sốt mò",
+"kw": [
+"scrub typhus",
+"Orientia",
+"Rickettsia"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/nhiem-trung-da-mo-mem/",
+"ten": "Nhiễm trùng da và mô mềm",
+"kw": [
+"viêm mô tế bào",
+"cellulitis"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/dich-hach/",
+"ten": "Dịch hạch",
+"kw": [
+"plague"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/tieu-chay-vi-khuan/",
+"ten": "Tiêu chảy do vi khuẩn",
+"kw": [
+"tiêu chảy nhiễm khuẩn"
+],
+"noi_dung": true
+},
+{
+"so": "5642/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm",
+"url": "truyen-nhiem/nhiem-khuan-huyet/",
+"ten": "Nhiễm khuẩn huyết",
+"kw": [
+"sepsis",
+"nhiễm trùng huyết"
+],
+"noi_dung": true
+},
+{
+"so": "2699/QĐ-BYT",
+"ngay": "26/06/2020",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh sốt rét",
+"url": "truyen-nhiem/sot-ret/",
+"ten": "Sốt rét",
+"kw": [
+"Sốt rét kháng thuốc",
+"malaria",
+"Plasmodium",
+"sốt rét kháng thuốc",
+"falciparum",
+"vivax"
+],
+"noi_dung": true
+},
+{
+"so": "2957/QĐ-BYT",
+"ngay": "10/07/2020",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh bạch hầu",
+"url": "van-ban/2957-qd-byt-2020/",
+"ten": "Bạch hầu",
+"kw": [
+"diphtheria"
+],
+"noi_dung": false
+},
+{
+"so": "6101/QĐ-BYT",
+"ngay": "30/12/2019",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh Whitmore",
+"url": "truyen-nhiem/whitmore/",
+"ten": "Bệnh Whitmore",
+"kw": [
+"melioidosis",
+"Burkholderia pseudomallei"
+],
+"noi_dung": true
+},
+{
+"so": "465/QĐ-BYT",
+"ngay": "29/02/2024",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh Mpox (đậu mùa khỉ) ở người",
+"url": "truyen-nhiem/mpox/",
+"ten": "Mpox (đậu mùa khỉ)",
+"kw": [
+"monkeypox",
+"đậu mùa khỉ"
+],
+"noi_dung": true
+},
+{
+"so": "3429/QĐ-BYT",
+"ngay": "14/07/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn",
+"url": "truyen-nhiem/nhiem-nam-xam-lan/",
+"ten": "Nhiễm nấm xâm lấn: đại cương",
+"kw": [
+"nấm xâm lấn",
+"nhiễm nấm",
+"EORTC",
+"galactomannan",
+"beta-D-glucan",
+"nấm"
+],
+"noi_dung": true
+},
+{
+"so": "3429/QĐ-BYT",
+"ngay": "14/07/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn",
+"url": "truyen-nhiem/nam-candida/",
+"ten": "Nhiễm nấm Candida",
+"kw": [
+"Candida xâm lấn",
+"Candida",
+"nấm máu",
+"candidemia",
+"nấm Candida",
+"nấm miệng",
+"nấm thực quản",
+"nấm âm đạo"
+],
+"noi_dung": true
+},
+{
+"so": "3429/QĐ-BYT",
+"ngay": "14/07/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn",
+"url": "truyen-nhiem/nam-aspergillus/",
+"ten": "Nhiễm Aspergillus xâm lấn",
+"kw": [
+"Aspergillus",
+"nấm phổi",
+"aspergillosis"
+],
+"noi_dung": true
+},
+{
+"so": "3429/QĐ-BYT",
+"ngay": "14/07/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn",
+"url": "truyen-nhiem/nam-cryptococcus/",
+"ten": "Nhiễm nấm Cryptococcus",
+"kw": [
+"Cryptococcus",
+"viêm màng não do nấm",
+"cryptococcal",
+"CrAg"
+],
+"noi_dung": true
+},
+{
+"so": "3429/QĐ-BYT",
+"ngay": "14/07/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn",
+"url": "truyen-nhiem/viem-phoi-pneumocystis/",
+"ten": "Viêm phổi do Pneumocystis jirovecii",
+"kw": [
+"PCP",
+"PJP",
+"Pneumocystis",
+"viêm phổi pneumocystis"
+],
+"noi_dung": true
+},
+{
+"so": "3429/QĐ-BYT",
+"ngay": "14/07/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị nhiễm nấm xâm lấn",
+"url": "truyen-nhiem/nam-talaromyces/",
+"ten": "Nhiễm nấm Talaromyces marneffei",
+"kw": [
+"Talaromyces",
+"Penicillium marneffei",
+"nấm Penicillium"
+],
+"noi_dung": true
+},
+{
+"so": "5968/QĐ-BYT",
+"ngay": "31/12/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn điều trị và chăm sóc HIV/AIDS",
+"url": "truyen-nhiem/hiv/",
+"ten": "HIV/AIDS",
+"kw": [
+"HIV",
+"AIDS",
+"ARV",
+"PrEP",
+"PEP",
+"nhiễm trùng cơ hội",
+"NTCH",
+"TLD",
+"dolutegravir",
+"co-trimoxazole",
+"lao tiềm ẩn",
+"giang mai",
+"lậu",
+"STI",
+"LTQĐTD",
+"zona",
+"tiêm chủng HIV"
+],
+"noi_dung": true
+},
+{
+"so": "162/QĐ-BYT",
+"ngay": "19/01/2024",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và dự phòng bệnh lao",
+"url": "truyen-nhiem/lao/",
+"ten": "Lao",
+"kw": [
+"tuberculosis",
+"TB",
+"lao phổi",
+"lao ngoài phổi",
+"lao tiềm ẩn",
+"lao màng não",
+"lao đa kháng",
+"MDR",
+"BPaLM",
+"GeneXpert",
+"Xpert",
+"3HP",
+"NTM"
+],
+"noi_dung": true
+},
+{
+"so": "3875/QĐ-BYT",
+"ngay": "07/09/2020",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn tạm thời chẩn đoán, điều trị ngộ độc Botulinum",
+"url": "van-ban/3875-qd-byt-2020/",
+"ten": "Ngộ độc Botulinum",
+"kw": [
+"botulism",
+"Clostridium botulinum"
+],
+"noi_dung": false
+},
+{
+"so": "250/QĐ-BYT",
+"ngay": "28/01/2022",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị COVID-19",
+"url": "van-ban/250-qd-byt-2022/",
+"ten": "COVID-19",
+"kw": [
+"SARS-CoV-2",
+"corona"
+],
+"noi_dung": false
+},
+{
+"so": "439/QĐ-BYT",
+"ngay": "05/02/2016",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Zika",
+"url": "van-ban/439-qd-byt-2016/",
+"ten": "Bệnh do vi rút Zika",
+"kw": [
+"Zika"
+],
+"noi_dung": false
+},
+{
+"so": "1505/QĐ-BYT",
+"ngay": "25/05/2026",
+"ck": "Truyền nhiễm",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Ebola",
+"url": "truyen-nhiem/ebola/",
+"ten": "Bệnh do vi rút Ebola",
+"kw": [
+"Ebola",
+"EBOV",
+"sốt xuất huyết Ebola",
+"filovirus",
+"INMAZEB",
+"EBANGA",
+"Ervebo"
+],
+"noi_dung": true
+},
+{
+"so": "3014/QĐ-BYT",
+"ngay": "13/08/2014",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị hội chứng viêm đường hô hấp vùng Trung Đông do vi rút Corona (MERS-CoV)",
+"url": "van-ban/3014-qd-byt-2014/",
+"ten": "MERS-CoV",
+"kw": [
+"hội chứng hô hấp Trung Đông"
+],
+"noi_dung": false
+},
+{
+"so": "1176/QĐ-BYT",
+"ngay": "10/04/2013",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng lây nhiễm cúm A (H7N9) ở người",
+"url": "van-ban/1176-qd-byt-2013/",
+"ten": "Cúm A (H7N9)",
+"kw": [
+"cúm gia cầm",
+"H7N9"
+],
+"noi_dung": false
+},
+{
+"so": "5464/QĐ-BYT",
+"ngay": "31/12/2014",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, xử trí và phòng lây nhiễm cúm A (H5N6) ở người",
+"url": "van-ban/5464-qd-byt-2014/",
+"ten": "Cúm A (H5N6)",
+"kw": [
+"cúm gia cầm",
+"H5N6"
+],
+"noi_dung": false
+},
+{
+"so": "2354/QĐ-BYT",
+"ngay": "04/07/2013",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị Rubella",
+"url": "van-ban/2354-qd-byt-2013/",
+"ten": "Rubella",
+"kw": [
+"sởi Đức"
+],
+"noi_dung": false
+},
+{
+"so": "4178/QĐ-BYT",
+"ngay": "31/10/2007",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh tả",
+"url": "van-ban/4178-qd-byt-2007/",
+"ten": "Tả",
+"kw": [
+"cholera",
+"Vibrio cholerae"
+],
+"noi_dung": false
+},
+{
+"so": "4991/QĐ-BYT",
+"ngay": "14/12/2012",
+"ck": "Truyền nhiễm",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị bệnh viêm não, màng não do đơn bào Naegleria fowleri",
+"url": "van-ban/4991-qd-byt-2012/",
+"ten": "Viêm não màng não do Naegleria fowleri",
+"kw": [
+"amip ăn não"
+],
+"noi_dung": false
+},
+{
+"so": "1172/QĐ-BYT",
+"ngay": "13/05/2022",
+"ck": "Ký sinh trùng",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá gan nhỏ",
+"url": "van-ban/1172-qd-byt-2022/",
+"ten": "Sán lá gan nhỏ",
+"kw": [
+"Clonorchis",
+"Opisthorchis"
+],
+"noi_dung": false
+},
+{
+"so": "1203/QĐ-BYT",
+"ngay": "16/05/2022",
+"ck": "Ký sinh trùng",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá gan lớn",
+"url": "ky-sinh-trung/san-la-gan-lon/",
+"ten": "Sán lá gan lớn",
+"kw": [
+"Fasciola",
+"fascioliasis",
+"triclabendazole",
+"áp xe gan do sán"
+],
+"noi_dung": true
+},
+{
+"so": "1202/QĐ-BYT",
+"ngay": "16/05/2022",
+"ck": "Ký sinh trùng",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán dây",
+"url": "van-ban/1202-qd-byt-2022/",
+"ten": "Sán dây",
+"kw": [
+"Taenia"
+],
+"noi_dung": false
+},
+{
+"so": "1383/QĐ-BYT",
+"ngay": "30/05/2022",
+"ck": "Ký sinh trùng",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng sán dây lợn",
+"url": "ky-sinh-trung/au-trung-san-day-lon/",
+"ten": "Ấu trùng sán dây lợn",
+"kw": [
+"cysticercosis",
+"sán lợn",
+"sán não",
+"Taenia solium",
+"kén sán"
+],
+"noi_dung": true
+},
+{
+"so": "1384/QĐ-BYT",
+"ngay": "30/05/2022",
+"ck": "Ký sinh trùng",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh giun lươn",
+"url": "ky-sinh-trung/giun-luon/",
+"ten": "Giun lươn",
+"kw": [
+"Strongyloides",
+"strongyloidiasis",
+"ivermectin"
+],
+"noi_dung": true
+},
+{
+"so": "1385/QĐ-BYT",
+"ngay": "30/05/2022",
+"ck": "Ký sinh trùng",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đũa chó/mèo",
+"url": "ky-sinh-trung/au-trung-giun-dua-cho-meo/",
+"ten": "Ấu trùng giun đũa chó mèo",
+"kw": [
+"Toxocara",
+"giun đũa chó",
+"giun đũa mèo",
+"toxocariasis"
+],
+"noi_dung": true
+},
+{
+"so": "1572/QĐ-BYT",
+"ngay": "17/06/2022",
+"ck": "Ký sinh trùng",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá ruột nhỏ",
+"url": "van-ban/1572-qd-byt-2022/",
+"ten": "Sán lá ruột nhỏ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "1573/QĐ-BYT",
+"ngay": "17/06/2022",
+"ck": "Ký sinh trùng",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá phổi",
+"url": "ky-sinh-trung/san-la-phoi/",
+"ten": "Sán lá phổi",
+"kw": [
+"Paragonimus",
+"ho ra máu",
+"cua đá"
+],
+"noi_dung": true
+},
+{
+"so": "1574/QĐ-BYT",
+"ngay": "17/06/2022",
+"ck": "Ký sinh trùng",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đầu gai",
+"url": "ky-sinh-trung/au-trung-giun-dau-gai/",
+"ten": "Ấu trùng giun đầu gai",
+"kw": [
+"Gnathostoma",
+"giun đầu gai",
+"gnathostomiasis"
+],
+"noi_dung": true
+},
+{
+"so": "1803/QĐ-BYT",
+"ngay": "30/06/2022",
+"ck": "Ký sinh trùng",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh viêm da do ấu trùng giun móc chó/mèo ở người",
+"url": "van-ban/1803-qd-byt-2022/",
+"ten": "Viêm da do ấu trùng giun móc chó mèo",
+"kw": [
+"larva migrans"
+],
+"noi_dung": false
+},
+{
+"so": "2131/QĐ-BYT",
+"ngay": "14/07/2026",
+"ck": "Hô hấp",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính",
+"url": "van-ban/2131-qd-byt-2026/",
+"ten": "Bệnh phổi tắc nghẽn mạn tính",
+"kw": [
+"COPD",
+"BPTNMT"
+],
+"noi_dung": false
+},
+{
+"so": "2147/QĐ-BYT",
+"ngay": "15/07/2026",
+"ck": "Hô hấp",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn",
+"url": "ho-hap/viem-phoi-cong-dong/",
+"ten": "Viêm phổi mắc phải cộng đồng ở người lớn",
+"kw": [
+"CAP",
+"viêm phổi"
+],
+"noi_dung": true
+},
+{
+"so": "1851/QĐ-BYT",
+"ngay": "24/04/2020",
+"ck": "Hô hấp",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị hen phế quản người lớn và trẻ em ≥ 12 tuổi",
+"url": "van-ban/1851-qd-byt-2020/",
+"ten": "Hen phế quản người lớn",
+"kw": [
+"hen",
+"asthma"
+],
+"noi_dung": false
+},
+{
+"so": "4235/QĐ-BYT",
+"ngay": "31/10/2012",
+"ck": "Hô hấp",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh hô hấp",
+"url": "van-ban/4235-qd-byt-2012/",
+"ten": "Hướng dẫn chẩn đoán và điều trị bệnh hô hấp",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3192/QĐ-BYT",
+"ngay": "31/08/2010",
+"ck": "Tim mạch",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị tăng huyết áp",
+"url": "tim-mach/tang-huyet-ap/",
+"ten": "Tăng huyết áp",
+"kw": [
+"THA",
+"cao huyết áp",
+"hypertension"
+],
+"noi_dung": false
+},
+{
+"so": "1857/QĐ-BYT",
+"ngay": "05/07/2022",
+"ck": "Tim mạch",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị suy tim cấp và mạn",
+"url": "van-ban/1857-qd-byt-2022/",
+"ten": "Suy tim cấp và mạn",
+"kw": [
+"heart failure",
+"suy tim"
+],
+"noi_dung": false
+},
+{
+"so": "2248/QĐ-BYT",
+"ngay": "19/05/2023",
+"ck": "Tim mạch",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị hội chứng mạch vành mạn",
+"url": "van-ban/2248-qd-byt-2023/",
+"ten": "Hội chứng mạch vành mạn",
+"kw": [
+"CCS",
+"đau thắt ngực ổn định",
+"bệnh mạch vành"
+],
+"noi_dung": false
+},
+{
+"so": "2187/QĐ-BYT",
+"ngay": "03/06/2019",
+"ck": "Tim mạch",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí hội chứng mạch vành cấp",
+"url": "van-ban/2187-qd-byt-2019/",
+"ten": "Hội chứng mạch vành cấp",
+"kw": [
+"ACS",
+"nhồi máu cơ tim",
+"NMCT",
+"STEMI",
+"NSTEMI"
+],
+"noi_dung": false
+},
+{
+"so": "2475/QĐ-BYT",
+"ngay": "09/09/2022",
+"ck": "Tim mạch",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh động mạch chi dưới",
+"url": "van-ban/2475-qd-byt-2022/",
+"ten": "Bệnh động mạch ngoại biên",
+"kw": [
+"PAD",
+"bệnh động mạch chi dưới"
+],
+"noi_dung": false
+},
+{
+"so": "3908/QĐ-BYT",
+"ngay": "20/10/2023",
+"ck": "Tim mạch",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn điều trị dự phòng thuyên tắc huyết khối tĩnh mạch",
+"url": "van-ban/3908-qd-byt-2023/",
+"ten": "Dự phòng thuyên tắc huyết khối tĩnh mạch",
+"kw": [
+"VTE",
+"DVT",
+"huyết khối tĩnh mạch sâu",
+"thuyên tắc phổi"
+],
+"noi_dung": false
+},
+{
+"so": "3312/QĐ-BYT",
+"ngay": "05/11/2024",
+"ck": "Thần kinh",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị đột quỵ não",
+"url": "van-ban/3312-qd-byt-2024/",
+"ten": "Đột quỵ não",
+"kw": [
+"tai biến mạch máu não",
+"nhồi máu não",
+"xuất huyết não",
+"stroke"
+],
+"noi_dung": false
+},
+{
+"so": "5481/QĐ-BYT",
+"ngay": "30/12/2020",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị đái tháo đường típ 2",
+"url": "noi-tiet/dai-thao-duong-tip-2/",
+"ten": "Đái tháo đường típ 2",
+"kw": [
+"ĐTĐ",
+"DTD",
+"tiểu đường",
+"diabetes",
+"T2DM"
+],
+"noi_dung": true
+},
+{
+"so": "3087/QĐ-BYT",
+"ngay": "16/07/2020",
+"ck": "Nội tiết",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị tiền đái tháo đường",
+"url": "van-ban/3087-qd-byt-2020/",
+"ten": "Tiền đái tháo đường",
+"kw": [
+"prediabetes",
+"tiền tiểu đường"
+],
+"noi_dung": false
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/nhiem-toan-ceton-tang-ap-luc-tham-thau/",
+"ten": "Nhiễm toan ceton và tăng áp lực thẩm thấu do đái tháo đường",
+"kw": [
+"Nhiễm toan ceton do đái tháo đường",
+"DKA",
+"nhiem toan ceton",
+"cap cuu dai thao duong",
+"cơn tăng glucose máu",
+"tăng đường huyết cấp",
+"hyperglycemic crisis",
+"Tăng áp lực thẩm thấu do đái tháo đường",
+"HHS",
+"tang ap luc tham thau",
+"tang ALTT"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/ha-glucose-mau/",
+"ten": "Hạ glucose máu",
+"kw": [
+"ha duong huyet",
+"ha glucose",
+"hypoglycemia"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/cuong-giap-basedow/",
+"ten": "Cường giáp – Basedow và cơn bão giáp",
+"kw": [
+"Cơn bão giáp",
+"thyroid storm",
+"bao giap",
+"cuong giap cap",
+"Cường giáp – Basedow",
+"basedow",
+"graves",
+"cuong giap",
+"nhiem doc giap",
+"buou giap",
+"ben",
+"kháng giáp",
+"PTU",
+"methimazol",
+"iod phong xa"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/suy-giap/",
+"ten": "Suy giáp và hôn mê suy giáp",
+"kw": [
+"Hôn mê suy giáp",
+"myxedema coma",
+"suy giap nang",
+"Suy giáp",
+"hypothyroidism",
+"suy giap",
+"phu niem",
+"myxedema",
+"hashimoto",
+"levothyroxin",
+"TSH tang"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/suy-thuong-than/",
+"ten": "Suy thượng thận (mạn tính và cơn cấp)",
+"kw": [
+"Suy thượng thận cấp",
+"adrenal crisis",
+"con suy thuong than",
+"Suy thượng thận mạn (Addison)",
+"addison",
+"suy thuong than man",
+"hydrocortison",
+"fludrocortison",
+"synacthen"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/roi-loan-lipid-mau/",
+"ten": "Rối loạn chuyển hóa lipid máu",
+"kw": [
+"RLLM",
+"RLLPM",
+"mo mau",
+"cholesterol",
+"triglycerid",
+"LDL",
+"HDL",
+"statin",
+"fibrat",
+"fredrickson",
+"dyslipidemia"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/tang-calci-mau/",
+"ten": "Tăng calci máu",
+"kw": [
+"hypercalcemia",
+"tang canxi",
+"cuong can giap",
+"pamidronat",
+"zoledronat",
+"calcitonin"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/ha-calci-mau/",
+"ten": "Hạ calci máu",
+"kw": [
+"hypocalcemia",
+"ha canxi",
+"tetany",
+"chvostek",
+"trousseau",
+"calci gluconat",
+"calcitriol"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/u-tuyen-yen/",
+"ten": "U tuyến yên",
+"kw": [
+"pituitary adenoma",
+"u tuyen yen",
+"prolactinoma",
+"u tiết prolactin",
+"bromocriptin",
+"cabergolin"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/to-dau-chi/",
+"ten": "Bệnh to đầu chi (Acromegaly)",
+"kw": [
+"acromegaly",
+"to dau chi",
+"GH",
+"IGF-1",
+"octreotid",
+"khổng lồ"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/suy-tuyen-yen/",
+"ten": "Suy tuyến yên",
+"kw": [
+"hypopituitarism",
+"suy tuyen yen",
+"Sheehan",
+"suy yên"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/dai-thao-nhat/",
+"ten": "Đái tháo nhạt",
+"kw": [
+"diabetes insipidus",
+"dai thao nhat",
+"desmopressin",
+"DDAVP",
+"tiểu nhiều",
+"nghiệm pháp nhịn nước"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/siadh/",
+"ten": "Hội chứng tiết ADH không thích hợp (SIADH)",
+"kw": [
+"SIADH",
+"hạ natri",
+"ha natri mau",
+"hyponatremia",
+"ADH"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/suy-giap-bam-sinh/",
+"ten": "Suy giáp bẩm sinh",
+"kw": [
+"congenital hypothyroidism",
+"suy giap bam sinh",
+"sàng lọc sơ sinh",
+"trẻ em"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/buou-giap-don-thuan/",
+"ten": "Bướu giáp đơn thuần",
+"kw": [
+"buou co",
+"bướu cổ",
+"goiter",
+"bướu giáp lan tỏa",
+"thiếu iod"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/u-tuyen-doc-tuyen-giap/",
+"ten": "U tuyến độc tuyến giáp (bệnh Plummer)",
+"kw": [
+"plummer",
+"nhân độc",
+"toxic adenoma",
+"nhan giap doc"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/buou-giap-doc-da-nhan/",
+"ten": "Bướu giáp độc đa nhân",
+"kw": [
+"toxic multinodular goiter",
+"buou giap da nhan",
+"nhân giáp"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/viem-giap-hashimoto/",
+"ten": "Viêm tuyến giáp Hashimoto",
+"kw": [
+"hashimoto",
+"viem giap tu mien",
+"anti-TPO"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/viem-giap-ban-cap/",
+"ten": "Viêm tuyến giáp bán cấp (De Quervain)",
+"kw": [
+"de quervain",
+"viem giap ban cap",
+"đau tuyến giáp"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/viem-giap-mu/",
+"ten": "Viêm tuyến giáp mủ",
+"kw": [
+"viem giap cap",
+"áp xe tuyến giáp",
+"viêm giáp nhiễm khuẩn"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/ung-thu-tuyen-giap/",
+"ten": "Ung thư tuyến giáp",
+"kw": [
+"thyroid cancer",
+"ung thu giap",
+"K giáp",
+"carcinom nhú",
+"thể nang",
+"thể tủy",
+"I-131"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/hoi-chung-cushing/",
+"ten": "Hội chứng Cushing",
+"kw": [
+"cushing",
+"cường vỏ thượng thận",
+"cuong cortisol",
+"dexamethason"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/suy-thuong-than-do-corticoid/",
+"ten": "Suy thượng thận do dùng corticoid",
+"kw": [
+"suy thuong than thu phat",
+"cai corticoid",
+"giam lieu corticoid",
+"glucocorticoid"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/cuong-aldosteron-tien-phat/",
+"ten": "Cường aldosteron tiên phát (hội chứng Conn)",
+"kw": [
+"conn",
+"cuong aldosteron",
+"hạ kali",
+"aldosteron/renin",
+"spironolacton"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/u-tuy-thuong-than/",
+"ten": "U tủy thượng thận (Pheochromocytoma)",
+"kw": [
+"pheochromocytoma",
+"pheo",
+"u tuy thuong than",
+"metanephrin",
+"catecholamin",
+"cơn tăng huyết áp"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/benh-tim-mach-dai-thao-duong/",
+"ten": "Bệnh tim mạch và đái tháo đường",
+"kw": [
+"tim mach DTD",
+"bệnh mạch vành",
+"tăng huyết áp ĐTĐ",
+"suy tim",
+"đột quỵ",
+"bệnh mạch máu ngoại vi",
+"ABI",
+"aspirin"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/ban-chan-dai-thao-duong/",
+"ten": "Bàn chân đái tháo đường",
+"kw": [
+"ban chan DTD",
+"loét bàn chân",
+"diabetic foot",
+"Wagner",
+"monofilament",
+"Charcot"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/dai-thao-duong-va-thai-ky/",
+"ten": "Đái tháo đường và thai kỳ",
+"kw": [
+"DTD thai ky",
+"ĐTĐ thai kỳ",
+"gestational diabetes",
+"GDM",
+"nghiệm pháp 75 g",
+"có thai",
+"insulin thai"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/benh-than-dai-thao-duong/",
+"ten": "Bệnh thận đái tháo đường",
+"kw": [
+"benh than DTD",
+"diabetic nephropathy",
+"albumin niệu",
+"microalbumin",
+"eGFR",
+"metformin suy thận"
+],
+"noi_dung": true
+},
+{
+"so": "3879/QĐ-BYT",
+"ngay": "30/09/2014",
+"ck": "Nội tiết",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa",
+"url": "noi-tiet/beo-phi/",
+"ten": "Béo phì",
+"kw": [
+"beo phi",
+"obesity",
+"BMI",
+"thừa cân",
+"giảm cân",
+"orlistat"
+],
+"noi_dung": true
+},
+{
+"so": "2388/QĐ-BYT",
+"ngay": "12/08/2024",
+"ck": "Thận – tiết niệu",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh thận mạn và một số bệnh lý thận",
+"url": "van-ban/2388-qd-byt-2024/",
+"ten": "Bệnh thận mạn",
+"kw": [
+"CKD",
+"suy thận mạn"
+],
+"noi_dung": false
+},
+{
+"so": "3931/QĐ-BYT",
+"ngay": "21/09/2015",
+"ck": "Thận – tiết niệu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh về thận – tiết niệu",
+"url": "van-ban/3931-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và điều trị một số bệnh về thận – tiết niệu",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Thiếu máu: phân loại, chẩn đoán, điều trị",
+"kw": [
+"anemia"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Thiếu máu thiếu sắt",
+"kw": [
+"IDA",
+"thiếu sắt"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Bệnh huyết sắc tố (thalassemia)",
+"kw": [
+"thalassemia",
+"tan máu bẩm sinh"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Suy tủy xương",
+"kw": [
+"aplastic anemia"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Đái huyết sắc tố kịch phát ban đêm",
+"kw": [
+"PNH"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Thiếu máu tan máu tự miễn",
+"kw": [
+"AIHA"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Hội chứng Evans",
+"kw": [
+"Evans"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Giảm tiểu cầu miễn dịch nguyên phát",
+"kw": [
+"ITP",
+"xuất huyết giảm tiểu cầu"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Rối loạn chức năng tiểu cầu",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Đông máu rải rác trong lòng mạch",
+"kw": [
+"DIC"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Hội chứng antiphospholipid",
+"kw": [
+"APS",
+"kháng phospholipid"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Hemophilia mắc phải",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Bệnh von Willebrand",
+"kw": [
+"vWD"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Rối loạn chảy máu bẩm sinh hiếm gặp",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Hội chứng TTP-HUS",
+"kw": [
+"TTP",
+"HUS",
+"ban xuất huyết giảm tiểu cầu huyết khối"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "huyet-hoc/hoi-chung-thuc-bao-mau/",
+"ten": "Hội chứng thực bào tế bào máu",
+"kw": [
+"HLH",
+"thực bào máu",
+"hemophagocytic"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Sốt giảm bạch cầu hạt",
+"kw": [
+"febrile neutropenia",
+"sốt giảm bạch cầu trung tính"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Hồi sức huyết học",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Nhiễm nấm xâm nhập ở bệnh nhân huyết học",
+"kw": [
+"nấm"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi cấp",
+"kw": [
+"bạch cầu cấp",
+"AML",
+"ALL",
+"leukemia"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi lympho cấp ở trẻ em",
+"kw": [
+"ALL trẻ em"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi tủy cấp ở trẻ em",
+"kw": [
+"AML trẻ em"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi tủy mạn",
+"kw": [
+"CML",
+"bạch cầu tủy mạn"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi tủy-mono mạn",
+"kw": [
+"CMML"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Đa hồng cầu nguyên phát",
+"kw": [
+"PV",
+"polycythemia vera"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Tăng tiểu cầu tiên phát",
+"kw": [
+"ET"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Xơ tủy nguyên phát",
+"kw": [
+"PMF",
+"myelofibrosis"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Hội chứng rối loạn sinh tủy",
+"kw": [
+"MDS"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "U lympho Hodgkin",
+"kw": [
+"Hodgkin lymphoma"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "U lympho không Hodgkin",
+"kw": [
+"NHL",
+"lymphoma"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "U lympho Hodgkin ở trẻ em",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "U lympho không Hodgkin ở trẻ em",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi lympho mạn",
+"kw": [
+"CLL"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi tế bào tóc",
+"kw": [
+"hairy cell leukemia"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Lơ xê mi tế bào plasma",
+"kw": [
+"PCL"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Bệnh Waldenström",
+"kw": [
+"macroglobulinemia"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Đa u tủy xương",
+"kw": [
+"multiple myeloma",
+"đa u tủy"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "U plasma đơn độc",
+"kw": [
+"plasmacytoma"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Chỉ định sử dụng máu và chế phẩm máu",
+"kw": [
+"truyền máu"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Gạn tách thành phần máu trong điều trị",
+"kw": [
+"apheresis"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Xử trí tai biến truyền máu",
+"kw": [
+"phản ứng truyền máu"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Ghép tế bào gốc tự thân",
+"kw": [
+"ghép tủy"
+],
+"noi_dung": false
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "van-ban/1832-qd-byt-2022/",
+"ten": "Ghép tế bào gốc đồng loài",
+"kw": [
+"ghép tủy"
+],
+"noi_dung": false
+},
+{
+"so": "4984/QĐ-BYT",
+"ngay": "16/09/2016",
+"ck": "Huyết học",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh Hemophilia (sửa đổi)",
+"url": "van-ban/4984-qd-byt-2016/",
+"ten": "Hemophilia",
+"kw": [
+"hemophilia A",
+"hemophilia B",
+"máu khó đông"
+],
+"noi_dung": false
+},
+{
+"so": "1514/QĐ-BYT",
+"ngay": "01/04/2020",
+"ck": "Ung bướu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh ung bướu",
+"url": "van-ban/1514-qd-byt-2020/",
+"ten": "Hướng dẫn chẩn đoán và điều trị một số bệnh ung bướu",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3127/QĐ-BYT",
+"ngay": "17/07/2020",
+"ck": "Ung bướu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị ung thư dạ dày",
+"url": "van-ban/3127-qd-byt-2020/",
+"ten": "Ung thư dạ dày",
+"kw": [
+"gastric cancer"
+],
+"noi_dung": false
+},
+{
+"so": "3128/QĐ-BYT",
+"ngay": "17/07/2020",
+"ck": "Ung bướu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị ung thư vú",
+"url": "van-ban/3128-qd-byt-2020/",
+"ten": "Ung thư vú",
+"kw": [
+"breast cancer"
+],
+"noi_dung": false
+},
+{
+"so": "3129/QĐ-BYT",
+"ngay": "17/07/2020",
+"ck": "Ung bướu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị ung thư biểu mô tế bào gan",
+"url": "van-ban/3129-qd-byt-2020/",
+"ten": "Ung thư biểu mô tế bào gan",
+"kw": [
+"HCC",
+"ung thư gan"
+],
+"noi_dung": false
+},
+{
+"so": "3130/QĐ-BYT",
+"ngay": "17/07/2020",
+"ck": "Ung bướu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị ung thư tuyến tiền liệt",
+"url": "van-ban/3130-qd-byt-2020/",
+"ten": "Ung thư tuyến tiền liệt",
+"kw": [
+"prostate cancer"
+],
+"noi_dung": false
+},
+{
+"so": "2549/QĐ-BYT",
+"ngay": "19/04/2018",
+"ck": "Ung bướu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị ung thư đại – trực tràng",
+"url": "van-ban/2549-qd-byt-2018/",
+"ten": "Ung thư đại trực tràng",
+"kw": [
+"colorectal cancer",
+"ung thư ruột"
+],
+"noi_dung": false
+},
+{
+"so": "4825/QĐ-BYT",
+"ngay": "06/08/2018",
+"ck": "Ung bướu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị ung thư phổi không tế bào nhỏ",
+"url": "van-ban/4825-qd-byt-2018/",
+"ten": "Ung thư phổi không tế bào nhỏ",
+"kw": [
+"NSCLC",
+"ung thư phổi"
+],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp dạng thấp",
+"kw": [
+"VKDT",
+"RA"
+],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Bệnh Still ở người lớn",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm màng hoạt dịch khớp gối mạn tính không đặc hiệu",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm cột sống dính khớp",
+"kw": [
+"VCSDK",
+"AS"
+],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp phản ứng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp vảy nến",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp thiếu niên tự phát thể đa khớp",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp thiếu niên tự phát thể viêm cột sống dính khớp",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp thiếu niên tự phát thể hệ thống",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp thiếu niên tự phát thể viêm khớp vảy nến",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm màng hoạt dịch khớp háng thoáng qua",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Gút",
+"kw": [
+"gout",
+"acid uric"
+],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm khớp nhiễm khuẩn",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm cơ, áp xe cơ nhiễm khuẩn",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm xương tủy nhiễm khuẩn",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Nhiễm khuẩn da và mô mềm (cơ xương khớp)",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Hồng ban nút (cơ xương khớp)",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Loạn dưỡng cơ tiến triển",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Nhược cơ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Thoái hóa khớp gối",
+"kw": [
+"THK gối",
+"OA"
+],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "U sụn màng hoạt dịch",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Thoái hóa cột sống thắt lưng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Hội chứng đau thắt lưng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Đau thần kinh tọa",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Thoái hóa cột sống cổ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Hội chứng cổ - vai - cánh tay",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm quanh khớp vai",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm gân vùng mỏm trâm quay cổ tay",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm gân gấp ngón tay (ngón tay lò xo)",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Viêm lồi cầu ngoài xương cánh tay",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Loãng xương",
+"kw": [
+"osteoporosis",
+"DXA"
+],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Hoại tử vô mạch chỏm xương đùi",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "U tế bào khổng lồ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "U xương dạng xương",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Loạn sản xơ xương",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "361/QĐ-BYT",
+"ngay": "25/01/2014",
+"ck": "Cơ xương khớp",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
+"url": "van-ban/361-qd-byt-2014/",
+"ten": "Ung thư di căn xương",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/di-ung-thuoc/",
+"ten": "Dị ứng thuốc",
+"kw": [
+"SJS",
+"TEN",
+"DRESS",
+"AGEP",
+"phản vệ do thuốc",
+"Stevens-Johnson",
+"Lyell"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/hen-phe-quan/",
+"ten": "Hen phế quản",
+"kw": [
+"Cơn hen phế quản cấp",
+"hen cấp",
+"cơn hen",
+"asthma exacerbation",
+"Hen phế quản – điều trị dài hạn",
+"hen",
+"hen phế quản",
+"asthma",
+"GINA",
+"ICS",
+"điều trị dài hạn"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/may-day-phu-quincke/",
+"ten": "Mày đay – phù Quincke",
+"kw": [
+"mề đay",
+"nổi mề đay",
+"urticaria",
+"phù mạch",
+"angioedema"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/di-ung-thuc-an/",
+"ten": "Dị ứng thức ăn",
+"kw": [
+"food allergy",
+"Dị ứng dứa",
+"dua",
+"phan ve dua",
+"bromelain"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/viem-mui-di-ung/",
+"ten": "Viêm mũi dị ứng",
+"kw": [
+"allergic rhinitis"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/viem-ket-mac-di-ung/",
+"ten": "Viêm kết mạc dị ứng",
+"kw": [
+"allergic conjunctivitis"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/viem-da-co-dia/",
+"ten": "Viêm da cơ địa",
+"kw": [
+"chàm",
+"eczema",
+"atopic dermatitis"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/qua-man-vac-xin/",
+"ten": "Phản ứng quá mẫn với vắc xin",
+"kw": [
+"dị ứng vắc xin"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/di-ung-noc-con-trung/",
+"ten": "Ong đốt và dị ứng nọc côn trùng",
+"kw": [
+"Dị ứng nọc côn trùng",
+"ong đốt",
+"kiến đốt",
+"Ong đốt",
+"ong vo ve",
+"ong bap cay",
+"soc phan ve",
+"tieu co van"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/phu-mach-di-truyen/",
+"ten": "Phù mạch di truyền",
+"kw": [
+"HAE",
+"hereditary angioedema"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/lupus-ban-do-he-thong/",
+"ten": "Lupus ban đỏ hệ thống",
+"kw": [
+"Lupus ban đỏ hệ thống (cơ xương khớp)",
+"SLE",
+"lupus",
+"ban canh buom",
+"viem than lupus",
+"SLEDAI",
+"SLICC",
+"hydroxychloroquin",
+"belimumab"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/xo-cung-bi-he-thong/",
+"ten": "Xơ cứng bì hệ thống",
+"kw": [
+"Xơ cứng bì toàn thể",
+"systemic sclerosis",
+"xo cung bi",
+"scleroderma",
+"raynaud",
+"CREST",
+"Rodnan",
+"Scl-70",
+"khung hoang than"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/viem-da-co-viem-da-co/",
+"ten": "Viêm da cơ, viêm đa cơ",
+"kw": [
+"Viêm da cơ và viêm đa cơ",
+"dermatomyositis",
+"polymyositis",
+"viem co tu mien",
+"heliotrope",
+"gottron",
+"MDA5",
+"Jo-1",
+"khang synthetase",
+"CK tang"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/hoi-chung-khang-phospholipid/",
+"ten": "Hội chứng kháng phospholipid",
+"kw": [
+"APS",
+"antiphospholipid",
+"khang phospholipid",
+"CAPS",
+"khang dong lupus",
+"cardiolipin",
+"sapporo",
+"say thai lien tiep"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/viem-mach-schonlein-henoch/",
+"ten": "Viêm mạch Schönlein – Henoch",
+"kw": [
+"IgA vasculitis",
+"Henoch",
+"schonlein",
+"ban xuat huyet dang thap",
+"IgAV"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/viem-mach-anca/",
+"ten": "Viêm mạch ANCA",
+"kw": [
+"GPA",
+"MPA",
+"EGPA",
+"Wegener",
+"Churg-Strauss",
+"PR3",
+"MPO",
+"c-ANCA",
+"p-ANCA",
+"hoi chung phoi than"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/viem-gan-tu-mien/",
+"ten": "Viêm gan tự miễn",
+"kw": [
+"AIH",
+"autoimmune hepatitis",
+"IAIHG",
+"anti-SMA",
+"anti-LKM1",
+"IgG tang"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/hoi-chung-sjogren/",
+"ten": "Hội chứng Sjögren",
+"kw": [
+"Sjogren",
+"khô mắt khô miệng",
+"kho mat kho mieng",
+"SSA",
+"Ro60",
+"ESSDAI",
+"Schirmer"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/benh-mo-lien-ket-hon-hop/",
+"ten": "Bệnh mô liên kết hỗn hợp",
+"kw": [
+"MCTD",
+"U1RNP",
+"Sharp",
+"Alarcon"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/phuong-phap-chan-doan/",
+"ten": "Phương pháp chẩn đoán bệnh dị ứng và tự miễn",
+"kw": [
+"test da",
+"test lẩy da",
+"test áp",
+"test kích thích",
+"IgE đặc hiệu",
+"ANA",
+"tự kháng thể"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/khang-histamin-h1/",
+"ten": "Thuốc kháng histamine H1 trong bệnh dị ứng",
+"kw": [
+"kháng histamin"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/glucocorticoid/",
+"ten": "Glucocorticoid trong bệnh dị ứng – tự miễn",
+"kw": [
+"corticoid"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/thuoc-uc-che-mien-dich/",
+"ten": "Thuốc ức chế miễn dịch trong bệnh dị ứng và tự miễn",
+"kw": [
+"methotrexat",
+"cyclosporin",
+"cyclophosphamid",
+"azathioprin",
+"mycophenolat",
+"rituximab"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/vac-xin-benh-tu-mien/",
+"ten": "Tiêm phòng vắc xin ở người bệnh tự miễn",
+"kw": [
+"vắc xin tự miễn",
+"tiêm chủng",
+"ức chế miễn dịch"
+],
+"noi_dung": true
+},
+{
+"so": "3592/QĐ-BYT",
+"ngay": "20/11/2026",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"url": "di-ung-mien-dich/lieu-phap-mien-dich-dac-hieu/",
+"ten": "Liệu pháp miễn dịch đặc hiệu dị nguyên",
+"kw": [
+"SLIT",
+"SCIT",
+"giảm mẫn cảm"
+],
+"noi_dung": true
+},
+{
+"so": "51/2017/TT-BYT",
+"ngay": "29/12/2017",
+"ck": "Dị ứng – Miễn dịch",
+"xm": false,
+"moi": false,
+"van_ban": "Thông tư hướng dẫn phòng, chẩn đoán và xử trí phản vệ",
+"url": "van-ban/51-2017-tt-byt-2017/",
+"ten": "Phản vệ",
+"kw": [
+"anaphylaxis",
+"sốc phản vệ"
+],
+"noi_dung": false
+},
+{
+"so": "1493/QĐ-BYT",
+"ngay": "22/04/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí hồi sức tích cực",
+"url": "van-ban/1493-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và xử trí hồi sức tích cực",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/xu-tri-chung/",
+"ten": "Chẩn đoán và xử trí chung ngộ độc cấp",
+"kw": [
+"ngo doc cap",
+"xu tri chung",
+"than hoat",
+"rua da day",
+"hoi chung ngo doc",
+"thuoc giai doc"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/barbiturat/",
+"ten": "Ngộ độc barbiturat",
+"kw": [
+"gardenal",
+"phenobarbital",
+"thuoc ngu",
+"kiem hoa nuoc tieu"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/benzodiazepin/",
+"ten": "Ngộ độc benzodiazepin",
+"kw": [
+"seduxen",
+"diazepam",
+"flumazenil",
+"anexate",
+"thuoc an than"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/rotundin/",
+"ten": "Ngộ độc rotundin",
+"kw": [
+"rotunda",
+"tetrahydropalmatin",
+"binh voi"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/paracetamol/",
+"ten": "Ngộ độc paracetamol",
+"kw": [
+"acetaminophen",
+"NAC",
+"N-acetylcystein",
+"Rumack-Matthew",
+"panadol",
+"efferalgan"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/phospho-huu-co/",
+"ten": "Ngộ độc phospho hữu cơ",
+"kw": [
+"thuoc tru sau",
+"PHC",
+"atropin",
+"PAM",
+"pralidoxim",
+"cholinesterase",
+"organophosphate"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/nereistoxin/",
+"ten": "Ngộ độc nereistoxin",
+"kw": [
+"thuoc tru sau bot xanh",
+"shachongshuang",
+"netoxin",
+"vinetox"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/paraquat/",
+"ten": "Ngộ độc paraquat",
+"kw": [
+"thuoc diet co",
+"gramoxone",
+"dithionit",
+"loc hap phu"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/phosphua-kem-nhom/",
+"ten": "Ngộ độc phosphua kẽm, phosphua nhôm",
+"kw": [
+"thuoc chuot",
+"zinc phosphide",
+"aluminium phosphide",
+"phosphin",
+"fokeba"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/fluoroacetat/",
+"ten": "Ngộ độc natri fluoroacetat, fluoroacetamid",
+"kw": [
+"thuoc chuot trung quoc",
+"1080",
+"1081",
+"co giat",
+"ha calci"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/carbamat/",
+"ten": "Ngộ độc carbamat",
+"kw": [
+"thuoc tru sau",
+"atropin",
+"cholinesterase"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/clo-huu-co/",
+"ten": "Ngộ độc clo hữu cơ",
+"kw": [
+"DDT",
+"666",
+"thuoc tru sau",
+"co giat"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/strychnin/",
+"ten": "Ngộ độc strychnin",
+"kw": [
+"ma tien",
+"ruou ngam ma tien",
+"co cung co"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/khang-vitamin-k/",
+"ten": "Ngộ độc các chất kháng vitamin K",
+"kw": [
+"warfarin",
+"thuoc chuot chong dong",
+"sieu warfarin",
+"brodifacoum",
+"vitamin K1",
+"INR"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/ran-ho-mang/",
+"ten": "Rắn hổ mang cắn",
+"kw": [
+"Naja",
+"ho mang",
+"huyet thanh khang noc",
+"HTKN",
+"ran can"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/ran-ho-meo/",
+"ten": "Rắn hổ mèo cắn",
+"kw": [
+"ran can",
+"huyet thanh khang noc"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/ran-cap-nia/",
+"ten": "Rắn cạp nia cắn",
+"kw": [
+"Bungarus",
+"cap nia",
+"liet",
+"ran can"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/ran-luc/",
+"ten": "Rắn lục cắn",
+"kw": [
+"ran luc xanh",
+"roi loan dong mau",
+"ran can",
+"huyet thanh khang noc"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/ran-cham-quap/",
+"ten": "Rắn chàm quạp cắn",
+"kw": [
+"Calloselasma",
+"cham quap",
+"ran can"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/mat-ca/",
+"ten": "Ngộ độc mật cá trắm, cá trôi",
+"kw": [
+"mat ca tram",
+"ca troi",
+"suy than cap"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/nam-doc/",
+"ten": "Ngộ độc nấm độc",
+"kw": [
+"nam doc",
+"amanita",
+"amatoxin",
+"muscarin",
+"silibinin"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/tetrodotoxin/",
+"ten": "Ngộ độc tetrodotoxin (cá nóc)",
+"kw": [
+"ca noc",
+"TTX",
+"liet",
+"bach tuoc vong xanh",
+"con sam",
+"con so"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/la-ngon/",
+"ten": "Ngộ độc lá ngón",
+"kw": [
+"Gelsemium",
+"la ngon",
+"ngon vang",
+"thuoc rut ruot"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/noc-coc/",
+"ten": "Ngộ độc nọc cóc",
+"kw": [
+"coc",
+"bufadienolid",
+"digoxin"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/aconitin/",
+"ten": "Ngộ độc aconitin (ô đầu, phụ tử)",
+"kw": [
+"o dau",
+"phu tu",
+"cu gau tau",
+"au tau",
+"ruou ngam"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/ruou-ethanol/",
+"ten": "Ngộ độc rượu ethanol",
+"kw": [
+"ruou",
+"say ruou",
+"ethanol"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/ruou-methanol/",
+"ten": "Ngộ độc rượu methanol",
+"kw": [
+"methanol",
+"ruou gia",
+"fomepizol",
+"toan chuyen hoa"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/amphetamin/",
+"ten": "Ngộ độc cấp amphetamin",
+"kw": [
+"ma tuy da",
+"MDMA",
+"thuoc lac",
+"ecstasy",
+"ma tuy tong hop"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/opi/",
+"ten": "Ngộ độc ma túy nhóm opi (heroin)",
+"kw": [
+"heroin",
+"morphin",
+"naloxon",
+"thuoc phien"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/chi/",
+"ten": "Ngộ độc chì",
+"kw": [
+"chi",
+"lead",
+"EDTA",
+"DMSA"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/carbon-monoxid/",
+"ten": "Ngộ độc khí carbon monoxid (CO)",
+"kw": [
+"CO",
+"khi than",
+"oxy cao ap",
+"HbCO"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/cyanua/",
+"ten": "Ngộ độc cyanua",
+"kw": [
+"cyanid",
+"cyanide",
+"san",
+"mang tuoi",
+"hydroxocobalamin",
+"thiosulfat"
+],
+"noi_dung": true
+},
+{
+"so": "3610/QĐ-BYT",
+"ngay": "31/08/2015",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí ngộ độc",
+"url": "chong-doc/methemoglobin/",
+"ten": "Ngộ độc các chất gây methemoglobin",
+"kw": [
+"MetHb",
+"xanh methylen",
+"nitrit"
+],
+"noi_dung": true
+},
+{
+"so": "5152/QĐ-BYT",
+"ngay": "12/12/2014",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị rắn lục xanh đuôi đỏ cắn",
+"url": "van-ban/5152-qd-byt-2014/",
+"ten": "Rắn lục xanh đuôi đỏ cắn",
+"kw": [
+"rắn cắn"
+],
+"noi_dung": false
+},
+{
+"so": "1548/QĐ-BYT",
+"ngay": "10/05/2012",
+"ck": "Hồi sức cấp cứu, chống độc",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị ngộ độc chì",
+"url": "van-ban/1548-qd-byt-2012/",
+"ten": "Ngộ độc chì",
+"kw": [
+"lead poisoning"
+],
+"noi_dung": false
+},
+{
+"so": "315/QĐ-BYT",
+"ngay": "29/01/2015",
+"ck": "Sản phụ khoa",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh sản phụ khoa",
+"url": "van-ban/315-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và điều trị các bệnh sản phụ khoa",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "1154/QĐ-BYT",
+"ngay": "04/05/2024",
+"ck": "Sản phụ khoa",
+"xm": true,
+"moi": true,
+"van_ban": "Hướng dẫn sàng lọc, chẩn đoán và xử trí tăng huyết áp ở phụ nữ mang thai, tiền sản giật và sản giật",
+"url": "van-ban/1154-qd-byt-2024/",
+"ten": "Tăng huyết áp thai kỳ, tiền sản giật, sản giật",
+"kw": [
+"TSG",
+"preeclampsia",
+"THA thai kỳ"
+],
+"noi_dung": false
+},
+{
+"so": "5306/QĐ-BYT",
+"ngay": "07/11/2019",
+"ck": "Sản phụ khoa",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị lạc nội mạc tử cung",
+"url": "van-ban/5306-qd-byt-2019/",
+"ten": "Lạc nội mạc tử cung",
+"kw": [
+"endometriosis"
+],
+"noi_dung": false
+},
+{
+"so": "3312/QĐ-BYT (2015)",
+"ngay": "07/08/2015",
+"ck": "Nhi khoa",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em",
+"url": "van-ban/3312-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và điều trị một số bệnh thường gặp ở trẻ em",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "4888/QĐ-BYT",
+"ngay": "12/09/2016",
+"ck": "Nhi khoa",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị hen trẻ em dưới 5 tuổi",
+"url": "van-ban/4888-qd-byt-2016/",
+"ten": "Hen trẻ em dưới 5 tuổi",
+"kw": [
+"hen",
+"asthma trẻ em"
+],
+"noi_dung": false
+},
+{
+"so": "4487/QĐ-BYT",
+"ngay": "18/08/2016",
+"ck": "Nhi khoa",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn điều trị suy dinh dưỡng cấp tính ở trẻ em từ 0 đến 72 tháng tuổi",
+"url": "van-ban/4487-qd-byt-2016/",
+"ten": "Suy dinh dưỡng cấp tính ở trẻ em",
+"kw": [
+"SDD",
+"malnutrition"
+],
+"noi_dung": false
+},
+{
+"so": "2322/QĐ-BYT",
+"ngay": "30/06/2016",
+"ck": "Nhi khoa",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và xử trí bệnh viêm não cấp do vi rút ở trẻ em",
+"url": "van-ban/2322-qd-byt-2016/",
+"ten": "Viêm não cấp do vi rút ở trẻ em",
+"kw": [
+"viêm não Nhật Bản"
+],
+"noi_dung": false
+},
+{
+"so": "1862/QĐ-BYT",
+"ngay": "06/07/2022",
+"ck": "Nhi khoa",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và can thiệp cho trẻ có rối loạn phổ tự kỷ",
+"url": "van-ban/1862-qd-byt-2022/",
+"ten": "Rối loạn phổ tự kỷ",
+"kw": [
+"tự kỷ",
+"autism",
+"ASD"
+],
+"noi_dung": false
+},
+{
+"so": "2058/QĐ-BYT",
+"ngay": "14/05/2020",
+"ck": "Tâm thần",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp",
+"url": "van-ban/2058-qd-byt-2020/",
+"ten": "Hướng dẫn chẩn đoán và điều trị một số rối loạn tâm thần thường gặp",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "40/QĐ-BYT",
+"ngay": "11/01/2015",
+"ck": "Mắt",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về mắt",
+"url": "van-ban/40-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và điều trị các bệnh về mắt",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "7328/QĐ-BYT",
+"ngay": "10/12/2018",
+"ck": "Mắt",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị đục thủy tinh thể",
+"url": "van-ban/7328-qd-byt-2018/",
+"ten": "Đục thủy tinh thể",
+"kw": [
+"cataract",
+"cườm khô"
+],
+"noi_dung": false
+},
+{
+"so": "4928/QĐ-BYT",
+"ngay": "22/10/2019",
+"ck": "Mắt",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh dịch kính võng mạc",
+"url": "van-ban/4928-qd-byt-2019/",
+"ten": "Hướng dẫn chẩn đoán và điều trị một số bệnh dịch kính võng mạc",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "2558/QĐ-BYT",
+"ngay": "20/09/2022",
+"ck": "Mắt",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và quản lý bệnh võng mạc đái tháo đường",
+"url": "van-ban/2558-qd-byt-2022/",
+"ten": "Bệnh võng mạc đái tháo đường",
+"kw": [
+"diabetic retinopathy"
+],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh chốc",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Nhọt, áp xe da",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm nang lông",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Hội chứng bong vảy da do tụ cầu",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh lao da",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh phong",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Phản ứng phong",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Phản ứng phong loại 1",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Phản ứng phong loại 2",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh ghẻ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da do Demodex",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh lang ben",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh da do nấm sợi",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh da và niêm mạc do Candida",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm âm hộ - âm đạo do nấm Candida",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Nấm da đầu, nấm râu, nấm tóc",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Nấm móng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh zona",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh do Herpes simplex",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh thủy đậu",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh hạt cơm",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U mềm lây",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh lupus ban đỏ hệ thống",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da cơ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh xơ cứng bì hệ thống",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Hội chứng trùng lắp",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh pemphigus",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Pemphigoid bọng nước",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da dạng herpes",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh IgA thành dải",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da tiếp xúc",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da cơ địa",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da tiếp xúc do ánh sáng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Hồng ban đa dạng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Sẩn ngứa",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh mày đay",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Hồng ban nút",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh áp tơ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da dầu",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Vảy phấn hồng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Vảy phấn đỏ nang lông",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Vảy nến thể thông thường",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Vảy nến thể mủ",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Vảy phấn dạng lichen",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Đỏ da toàn thân",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh lichen phẳng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh giang mai",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm âm đạo do trùng roi",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh lậu",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Nhiễm Herpes simplex sinh dục",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh do Chlamydia trachomatis",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh sùi mào gà",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Ung thư biểu mô tế bào đáy",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Ung thư biểu mô tế bào vảy",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Ung thư tế bào hắc tố",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Ung thư biểu mô tế bào vảy dương vật",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh Paget",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U ống tuyến mồ hôi",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bớt hắc tố bẩm sinh",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bớt sùi thượng bì",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U lympho b ở da",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U lympho t ở da",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U mạch máu trẻ em",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bớt rượu vang",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U mạch sừng hóa",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh sarcoidose",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Dày sừng lòng bàn tay, bàn chân di truyền",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Ly thượng bì bọng nước bẩm sinh",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh khô da sắc tố",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U xơ thần kinh",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Dị sừng Darier",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh vảy cá",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh bạch biến",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Tăng sắc tố sau viêm",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Rám má",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "U vàng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh gai đen",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Viêm da đầu chi ruột",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh Pellagra",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Bệnh porphyrin da chậm",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Trứng cá",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Kén thượng bì",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Rụng tóc mảng",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "4416/QĐ-BYT",
+"ngay": "06/12/2023",
+"ck": "Da liễu",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/4416-qd-byt-2023/",
+"ten": "Rụng tóc do nội tiết tố nam",
+"kw": [],
+"noi_dung": false
+},
+{
+"so": "75/QĐ-BYT",
+"ngay": "13/01/2015",
+"ck": "Da liễu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"url": "van-ban/75-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3805/QĐ-BYT",
+"ngay": "25/09/2014",
+"ck": "Tiêu hóa",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn quy trình kỹ thuật Nội khoa, chuyên ngành Tiêu hóa",
+"url": "van-ban/3805-qd-byt-2014/",
+"ten": "Hướng dẫn quy trình kỹ thuật Nội khoa, chuyên ngành Tiêu hóa",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "5186/QĐ-BYT",
+"ngay": "09/11/2021",
+"ck": "Da liễu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh giang mai",
+"url": "van-ban/5186-qd-byt-2021/",
+"ten": "Giang mai",
+"kw": [
+"syphilis",
+"Treponema pallidum"
+],
+"noi_dung": false
+},
+{
+"so": "5165/QĐ-BYT",
+"ngay": "09/11/2021",
+"ck": "Da liễu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh lậu",
+"url": "van-ban/5165-qd-byt-2021/",
+"ten": "Lậu",
+"kw": [
+"gonorrhea",
+"Neisseria gonorrhoeae"
+],
+"noi_dung": false
+},
+{
+"so": "5169/QĐ-BYT",
+"ngay": "09/11/2021",
+"ck": "Da liễu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh do Chlamydia trachomatis",
+"url": "van-ban/5169-qd-byt-2021/",
+"ten": "Nhiễm Chlamydia trachomatis",
+"kw": [
+"chlamydia"
+],
+"noi_dung": false
+},
+{
+"so": "5183/QĐ-BYT",
+"ngay": "09/11/2021",
+"ck": "Da liễu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị nhiễm Herpes simplex sinh dục",
+"url": "van-ban/5183-qd-byt-2021/",
+"ten": "Herpes sinh dục",
+"kw": [
+"HSV",
+"herpes simplex"
+],
+"noi_dung": false
+},
+{
+"so": "5185/QĐ-BYT",
+"ngay": "09/11/2021",
+"ck": "Da liễu",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh sùi mào gà",
+"url": "van-ban/5185-qd-byt-2021/",
+"ten": "Sùi mào gà",
+"kw": [
+"HPV",
+"mụn cóc sinh dục"
+],
+"noi_dung": false
+},
+{
+"so": "5643/QĐ-BYT",
+"ngay": "31/12/2015",
+"ck": "Tai mũi họng",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh về tai mũi họng",
+"url": "van-ban/5643-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và điều trị một số bệnh về tai mũi họng",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3108/QĐ-BYT",
+"ngay": "28/07/2015",
+"ck": "Răng hàm mặt",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh về răng hàm mặt",
+"url": "van-ban/3108-qd-byt-2015/",
+"ten": "Hướng dẫn chẩn đoán và điều trị một số bệnh về răng hàm mặt",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3109/QĐ-BYT",
+"ngay": "19/08/2014",
+"ck": "Phục hồi chức năng",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị chuyên ngành phục hồi chức năng",
+"url": "van-ban/3109-qd-byt-2014/",
+"ten": "Hướng dẫn chẩn đoán và điều trị chuyên ngành phục hồi chức năng",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "5904/QĐ-BYT",
+"ngay": "20/12/2019",
+"ck": "Y tế cơ sở",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã",
+"url": "van-ban/5904-qd-byt-2019/",
+"ten": "Hướng dẫn chẩn đoán, điều trị và quản lý một số bệnh không lây nhiễm tại trạm y tế xã",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "2730/QĐ-BYT",
+"ngay": "2026",
+"ck": "Y học cổ truyền",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại – Tập III",
+"url": "van-ban/2730-qd-byt-2026/",
+"ten": "Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại – Tập III",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3991/QĐ-BYT",
+"ngay": "2025",
+"ck": "Y học cổ truyền",
+"xm": false,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại – Tập II",
+"url": "van-ban/3991-qd-byt-2025/",
+"ten": "Hướng dẫn chẩn đoán và điều trị bệnh theo y học cổ truyền, kết hợp y học cổ truyền với y học hiện đại – Tập II",
+"kw": [],
+"noi_dung": false,
+"nhom": true
+},
+{
+"so": "3705/QĐ-BYT",
+"ngay": "22/08/2019",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue",
+"ten": "3705/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/2760-qd-byt-2023/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "2760/QĐ-BYT (04/07/2023)"
+},
+{
+"so": "1003/QĐ-BYT",
+"ngay": "30/03/2012",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh tay chân miệng",
+"ten": "1003/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/292-qd-byt-2024/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "292/QĐ-BYT (06/02/2024)"
+},
+{
+"so": "1327/QĐ-BYT",
+"ngay": "18/04/2014",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh Sởi",
+"ten": "1327/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1019-qd-byt-2025/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1019/QĐ-BYT (26/03/2025)"
+},
+{
+"so": "3310/QĐ-BYT",
+"ngay": "29/07/2019",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị viêm gan vi rút B",
+"ten": "3310/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1740-qd-byt-2026/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1740/QĐ-BYT (16/06/2026)"
+},
+{
+"so": "2065/QĐ-BYT",
+"ngay": "29/04/2021",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị viêm gan vi rút C",
+"ten": "2065/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/2855-qd-byt-2024/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "2855/QĐ-BYT (25/09/2024)"
+},
+{
+"so": "2099/QĐ-BYT",
+"ngay": "29/07/2022",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh Mpox (đậu mùa khỉ) ở người",
+"ten": "2099/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/465-qd-byt-2024/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "465/QĐ-BYT (29/02/2024)"
+},
+{
+"so": "4600/QĐ-BYT",
+"ngay": "05/11/2014",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Ebola",
+"ten": "4600/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1505-qd-byt-2026/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1505/QĐ-BYT (25/05/2026)"
+},
+{
+"so": "2270/QĐ-BYT",
+"ngay": "01/06/2020",
+"ck": "Ký sinh trùng",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng sán dây lợn",
+"ten": "2270/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1383-qd-byt-2022/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1383/QĐ-BYT (30/05/2022)"
+},
+{
+"so": "2139/QĐ-BYT",
+"ngay": "22/05/2020",
+"ck": "Ký sinh trùng",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh giun lươn",
+"ten": "2139/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1384-qd-byt-2022/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1384/QĐ-BYT (30/05/2022)"
+},
+{
+"so": "2140/QĐ-BYT",
+"ngay": "22/05/2020",
+"ck": "Ký sinh trùng",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đũa chó/mèo",
+"ten": "2140/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1385-qd-byt-2022/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1385/QĐ-BYT (30/05/2022)"
+},
+{
+"so": "1450/2004/QĐ-BYT",
+"ngay": "26/04/2004",
+"ck": "Ký sinh trùng",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá phổi",
+"ten": "1450/2004/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1573-qd-byt-2022/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1573/QĐ-BYT (17/06/2022)"
+},
+{
+"so": "2157/QĐ-BYT",
+"ngay": "25/05/2020",
+"ck": "Ký sinh trùng",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đầu gai",
+"ten": "2157/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1574-qd-byt-2022/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1574/QĐ-BYT (17/06/2022)"
+},
+{
+"so": "2767/QĐ-BYT",
+"ngay": "04/07/2023",
+"ck": "Hô hấp",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị bệnh phổi tắc nghẽn mạn tính",
+"ten": "2767/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/2131-qd-byt-2026/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "2131/QĐ-BYT (14/07/2026)"
+},
+{
+"so": "4815/QĐ-BYT",
+"ngay": "20/11/2020",
+"ck": "Hô hấp",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị viêm phổi mắc phải cộng đồng ở người lớn",
+"ten": "4815/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/2147-qd-byt-2026/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "2147/QĐ-BYT (15/07/2026)"
+},
+{
+"so": "5331/QĐ-BYT",
+"ngay": "23/12/2020",
+"ck": "Thần kinh",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị đột quỵ não",
+"ten": "5331/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/3312-qd-byt-2024/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "3312/QĐ-BYT (05/11/2024)"
+},
+{
+"so": "1494/QĐ-BYT",
+"ngay": "22/04/2015",
+"ck": "Huyết học",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"ten": "1494/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1832-qd-byt-2022/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1832/QĐ-BYT (01/07/2022)"
+},
+{
+"so": "3942/QĐ-BYT",
+"ngay": "02/10/2014",
+"ck": "Dị ứng – Miễn dịch",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng",
+"ten": "3942/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/3592-qd-byt-2026/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "3592/QĐ-BYT (20/11/2026)"
+},
+{
+"so": "1911/QĐ-BYT",
+"ngay": "19/04/2021",
+"ck": "Sản phụ khoa",
+"xm": true,
+"van_ban": "Hướng dẫn sàng lọc, chẩn đoán và xử trí tăng huyết áp ở phụ nữ mang thai, tiền sản giật và sản giật",
+"ten": "1911/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/1154-qd-byt-2024/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "1154/QĐ-BYT (04/05/2024)"
+}
+]

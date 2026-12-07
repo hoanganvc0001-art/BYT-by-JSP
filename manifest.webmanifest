@@ -1,0 +1,15 @@
+{
+  "name": "Phác đồ BYT",
+  "short_name": "BYT by JSP",
+  "description": "Tra cứu phác đồ chẩn đoán, điều trị theo văn bản Bộ Y tế",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#042C53",
+  "lang": "vi",
+  "icons": [
+    {"src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
