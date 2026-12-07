@@ -433,9 +433,15 @@
     "Nhiễm toan ceton do đái tháo đường": noi-tiet/nhiem-toan-ceton-tang-ap-luc-tham-thau.md
     "Tăng áp lực thẩm thấu do đái tháo đường": noi-tiet/nhiem-toan-ceton-tang-ap-luc-tham-thau.md
     "Hạ glucose máu": noi-tiet/ha-glucose-mau.md
-    "Cơn bão giáp": noi-tiet/con-bao-giap.md
-    "Hôn mê suy giáp": noi-tiet/hon-me-suy-giap.md
-    "Suy thượng thận cấp": noi-tiet/suy-thuong-than-cap.md
+    "Cường giáp – Basedow": noi-tiet/cuong-giap-basedow.md
+    "Cơn bão giáp": noi-tiet/cuong-giap-basedow.md
+    "Suy giáp": noi-tiet/suy-giap.md
+    "Hôn mê suy giáp": noi-tiet/suy-giap.md
+    "Suy thượng thận mạn (Addison)": noi-tiet/suy-thuong-than.md
+    "Suy thượng thận cấp": noi-tiet/suy-thuong-than.md
+    "Rối loạn chuyển hóa lipid máu": noi-tiet/roi-loan-lipid-mau.md
+    "Tăng calci máu": noi-tiet/tang-calci-mau.md
+    "Hạ calci máu": noi-tiet/ha-calci-mau.md
   ngay: 30/09/2014
   ten: Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa
   ck: Nội tiết
@@ -450,6 +456,12 @@
     - "Cơn bão giáp | thyroid storm, bao giap, cuong giap cap"
     - "Hôn mê suy giáp | myxedema coma, suy giap nang"
     - "Suy thượng thận cấp | adrenal crisis, con suy thuong than"
+    - "Cường giáp – Basedow | basedow, graves, cuong giap, nhiem doc giap, buou giap, ben, kháng giáp, PTU, methimazol, iod phong xa"
+    - "Suy giáp | hypothyroidism, suy giap, phu niem, myxedema, hashimoto, levothyroxin, TSH tang"
+    - "Suy thượng thận mạn (Addison) | addison, suy thuong than man, hydrocortison, fludrocortison, synacthen"
+    - "Rối loạn chuyển hóa lipid máu | RLLM, RLLPM, mo mau, cholesterol, triglycerid, LDL, HDL, statin, fibrat, fredrickson, dyslipidemia"
+    - "Tăng calci máu | hypercalcemia, tang canxi, cuong can giap, pamidronat, zoledronat, calcitonin"
+    - "Hạ calci máu | hypocalcemia, ha canxi, tetany, chvostek, trousseau, calci gluconat, calcitriol"
 
 - so: 2388/QĐ-BYT
   moi: true
