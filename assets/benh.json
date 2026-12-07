@@ -3064,7 +3064,11 @@
 "CREST",
 "Rodnan",
 "Scl-70",
-"khung hoang than"
+"khung hoang than",
+"Bệnh xơ cứng bì hệ thống",
+"xơ cứng bì",
+"SSc",
+"Raynaud"
 ],
 "noi_dung": true
 },
@@ -3087,7 +3091,10 @@
 "MDA5",
 "Jo-1",
 "khang synthetase",
-"CK tang"
+"CK tang",
+"Viêm da cơ",
+"viêm bì cơ",
+"Gottron"
 ],
 "noi_dung": true
 },
@@ -4487,10 +4494,18 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/hat-com/",
 "ten": "Bệnh hạt cơm",
-"kw": [],
-"noi_dung": false
+"kw": [
+"hạt cơm",
+"hat com",
+"mụn cóc",
+"mun coc",
+"warts",
+"HPV",
+"mụn cơm"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4499,34 +4514,14 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/u-mem-lay/",
 "ten": "U mềm lây",
-"kw": [],
-"noi_dung": false
-},
-{
-"so": "4416/QĐ-BYT",
-"ngay": "06/12/2023",
-"ck": "Da liễu",
-"xm": true,
-"moi": false,
-"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
-"ten": "Viêm da cơ",
-"kw": [],
-"noi_dung": false
-},
-{
-"so": "4416/QĐ-BYT",
-"ngay": "06/12/2023",
-"ck": "Da liễu",
-"xm": true,
-"moi": false,
-"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
-"ten": "Bệnh xơ cứng bì hệ thống",
-"kw": [],
-"noi_dung": false
+"kw": [
+"u mem lay",
+"molluscum contagiosum",
+"MCV"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4644,10 +4639,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "di-ung-mien-dich/viem-da-co-dia/",
 "ten": "Viêm da cơ địa",
-"kw": [],
-"noi_dung": false
+"kw": [
+"chàm",
+"eczema",
+"atopic dermatitis",
+"chàm thể tạng"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4760,10 +4760,16 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/ap-to/",
 "ten": "Bệnh áp tơ",
-"kw": [],
-"noi_dung": false
+"kw": [
+"nhiệt miệng",
+"aphthous",
+"loét miệng",
+"ap to",
+"apthe"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4968,10 +4974,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/ung-thu-te-bao-day/",
 "ten": "Ung thư biểu mô tế bào đáy",
-"kw": [],
-"noi_dung": false
+"kw": [
+"BCC ung thu da te bao day"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4980,10 +4988,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/ung-thu-te-bao-vay/",
 "ten": "Ung thư biểu mô tế bào vảy",
-"kw": [],
-"noi_dung": false
+"kw": [
+"SCC ung thu da te bao vay gai"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4992,10 +5002,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/ung-thu-hac-to/",
 "ten": "Ung thư tế bào hắc tố",
-"kw": [],
-"noi_dung": false
+"kw": [
+"melanoma u hac to ac tinh"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5004,10 +5016,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/ung-thu-te-bao-vay-duong-vat/",
 "ten": "Ung thư biểu mô tế bào vảy dương vật",
-"kw": [],
-"noi_dung": false
+"kw": [
+"ung thu duong vat SCC"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5016,10 +5030,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/paget/",
 "ten": "Bệnh Paget",
-"kw": [],
-"noi_dung": false
+"kw": [
+"Paget vu ngoai vu"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5028,10 +5044,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/u-ong-tuyen-mo-hoi/",
 "ten": "U ống tuyến mồ hôi",
-"kw": [],
-"noi_dung": false
+"kw": [
+"syringoma"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5040,10 +5058,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/bot-hac-to-bam-sinh/",
 "ten": "Bớt hắc tố bẩm sinh",
-"kw": [],
-"noi_dung": false
+"kw": [
+"not ruoi bam sinh nevus"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5052,10 +5072,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/bot-sui-thuong-bi/",
 "ten": "Bớt sùi thượng bì",
-"kw": [],
-"noi_dung": false
+"kw": [
+"epidermal nevus"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5064,10 +5086,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/u-lympho-b-o-da/",
 "ten": "U lympho b ở da",
-"kw": [],
-"noi_dung": false
+"kw": [
+"lymphoma B da"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5076,10 +5100,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/u-lympho-t-o-da/",
 "ten": "U lympho t ở da",
-"kw": [],
-"noi_dung": false
+"kw": [
+"mycosis fungoides Sezary lymphoma T da"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5088,10 +5114,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/u-mach-mau-tre-em/",
 "ten": "U mạch máu trẻ em",
-"kw": [],
-"noi_dung": false
+"kw": [
+"hemangioma u mau propranolol"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5100,10 +5128,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/bot-ruou-vang/",
 "ten": "Bớt rượu vang",
-"kw": [],
-"noi_dung": false
+"kw": [
+"port wine stain Sturge Weber"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5112,10 +5142,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/u-mach-sung-hoa/",
 "ten": "U mạch sừng hóa",
-"kw": [],
-"noi_dung": false
+"kw": [
+"angiokeratoma Fabry"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5124,10 +5156,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/sarcoidose/",
 "ten": "Bệnh sarcoidose",
-"kw": [],
-"noi_dung": false
+"kw": [
+"sarcoidosis sarcoid Lofgren"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5136,10 +5170,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/day-sung-long-ban-tay-chan-di-truyen/",
 "ten": "Dày sừng lòng bàn tay, bàn chân di truyền",
-"kw": [],
-"noi_dung": false
+"kw": [
+"keratoderma day sung Nagashima"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5148,10 +5184,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/ly-thuong-bi-bong-nuoc-bam-sinh/",
 "ten": "Ly thượng bì bọng nước bẩm sinh",
-"kw": [],
-"noi_dung": false
+"kw": [
+"epidermolysis bullosa EB"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5160,10 +5198,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/kho-da-sac-to/",
 "ten": "Bệnh khô da sắc tố",
-"kw": [],
-"noi_dung": false
+"kw": [
+"xeroderma pigmentosum XP"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5172,10 +5212,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/u-xo-than-kinh/",
 "ten": "U xơ thần kinh",
-"kw": [],
-"noi_dung": false
+"kw": [
+"neurofibromatosis NF1 Recklinghausen"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5184,10 +5226,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/di-sung-darier/",
 "ten": "Dị sừng Darier",
-"kw": [],
-"noi_dung": false
+"kw": [
+"Darier"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -5196,10 +5240,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/vay-ca/",
 "ten": "Bệnh vảy cá",
-"kw": [],
-"noi_dung": false
+"kw": [
+"ichthyosis vay ca"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
