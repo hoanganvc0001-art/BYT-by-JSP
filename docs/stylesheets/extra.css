@@ -281,3 +281,60 @@ body:not(.pd-ts-home) .md-header label[for="__search"] { display:none; }
 .pd-home #pd-results { gap:.4rem; }
 .pd-home .pd-card { padding:.55rem .9rem; border-radius:10px; }
 .pd-home .pd-card .pd-name { font-size:15.5px; font-weight:500; line-height:1.35; }
+
+/* ===== Màu nhấn mới (07/12/2026): xanh ngọc = điều trị, cam đào = cảnh báo ===== */
+:root{
+  --pd-teal:#0F766E; --pd-teal-bg:#E3F5F1; --pd-teal-line:#7CCFC0;
+  --pd-coral:#B4431F; --pd-coral-bg:#FDEDE6; --pd-coral-line:#F2A88C; --pd-coral-fg:#7E2A10;
+}
+/* Đề mục phần điều trị */
+.md-typeset h2.pd-dt{background:var(--pd-teal-bg);border-left-color:var(--pd-teal);color:#0B4F49}
+/* Tóm tắt 30 giây: xanh ngọc */
+.md-typeset .admonition.tomtat{border-color:var(--pd-teal);background:#F4FBF9;border-radius:10px;overflow:hidden}
+.md-typeset .tomtat > .admonition-title{background:var(--pd-teal);color:#fff}
+.md-typeset .tomtat strong{color:#0B4F49}
+/* Cảnh báo, chống chỉ định, lỗi in: cam đào */
+.md-typeset .admonition.warning,.md-typeset .admonition.danger,.md-typeset .admonition.caution{
+  border-color:var(--pd-coral-line);background:var(--pd-coral-bg);border-radius:10px;overflow:hidden;box-shadow:none}
+.md-typeset .warning > .admonition-title,.md-typeset .danger > .admonition-title,.md-typeset .caution > .admonition-title{
+  background:#FAD9CC;color:var(--pd-coral-fg);font-weight:700}
+.md-typeset .warning > .admonition-title::before,.md-typeset .danger > .admonition-title::before{background-color:var(--pd-coral)}
+.md-typeset .admonition.danger{border-left:5px solid var(--pd-coral)}
+.md-typeset .admonition.warning p,.md-typeset .admonition.danger p{color:#4A1D0C}
+/* Note: bo góc đồng đều */
+.md-typeset .admonition.note,.md-typeset .admonition.info{border-radius:10px;overflow:hidden}
+/* Bảng: hàng xen màu, bo góc */
+.md-typeset table:not([class]){border-radius:10px;overflow:hidden;border:1px solid #B5D4F4}
+.md-typeset table:not([class]) tbody tr:nth-child(even){background:#F3F8FD}
+.md-typeset table:not([class]) tbody tr:hover{background:#E6F1FB}
+/* Nhãn chuyên khoa */
+.md-typeset .pd-ck{display:inline-block;font-size:.68rem;font-weight:600;padding:.2rem .7rem;border-radius:999px;margin:-.3rem 0 .5rem;border:1px solid}
+.pd-ck-tn{background:var(--pd-teal-bg);color:#0B4F49;border-color:var(--pd-teal-line)}
+.pd-ck-nt{background:#EEE9FB;color:#4B3596;border-color:#C3B5EE}
+.pd-ck-du{background:#FCE8F0;color:#8C2453;border-color:#EFB3CB}
+.pd-ck-hh{background:#E6F1FB;color:#0C447C;border-color:#85B7EB}
+/* Khoảng trống đồng đều */
+.md-typeset .admonition,.md-typeset details,.md-typeset table:not([class]),.md-typeset .pd-toc{margin:1em 0}
+.md-typeset img.byt-img{border-radius:8px}
+
+/* Chế độ tối */
+[data-md-color-scheme="slate"] .md-typeset h2.pd-dt{background:#0E2B2A;border-left-color:#3FBFA9;color:#BDEBE2}
+[data-md-color-scheme="slate"] .md-typeset .admonition.tomtat{background:#0F2322;border-color:#2C8F80}
+[data-md-color-scheme="slate"] .md-typeset .tomtat > .admonition-title{background:#1C6E64}
+[data-md-color-scheme="slate"] .md-typeset .tomtat strong{color:#A7E6DA}
+[data-md-color-scheme="slate"] .md-typeset .admonition.warning,
+[data-md-color-scheme="slate"] .md-typeset .admonition.danger{background:#2C1812;border-color:#8A4630}
+[data-md-color-scheme="slate"] .md-typeset .warning > .admonition-title,
+[data-md-color-scheme="slate"] .md-typeset .danger > .admonition-title{background:#4A2418;color:#FFCDB8}
+[data-md-color-scheme="slate"] .md-typeset .warning > .admonition-title::before,
+[data-md-color-scheme="slate"] .md-typeset .danger > .admonition-title::before{background-color:#FF9F7E}
+[data-md-color-scheme="slate"] .md-typeset .admonition.danger{border-left-color:#E07856}
+[data-md-color-scheme="slate"] .md-typeset .admonition.warning p,
+[data-md-color-scheme="slate"] .md-typeset .admonition.danger p{color:#F6DDD3}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]){border-color:#2E4E72}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) tbody tr:nth-child(even){background:#12233A}
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) tbody tr:hover{background:#17304D}
+[data-md-color-scheme="slate"] .pd-ck-tn{background:#0E2B2A;color:#A7E6DA;border-color:#2C8F80}
+[data-md-color-scheme="slate"] .pd-ck-nt{background:#221B3D;color:#CFC3F5;border-color:#5A4A9A}
+[data-md-color-scheme="slate"] .pd-ck-du{background:#35182A;color:#F5C2D7;border-color:#8E3E64}
+[data-md-color-scheme="slate"] .pd-ck-hh{background:#13263D;color:#BFD9F3;border-color:#2E4E72}

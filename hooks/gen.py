@@ -204,4 +204,22 @@ def on_page_content(html, page, config, files, **kw):
             sub.append(f'<li><a href="{c.url}">{(num + " ") if num else ""}{clean(c.title)}</a></li>')
         li.append(f'<li><a href="{t.url}">{clean(t.title)}</a>' + (f'<ul>{"".join(sub)}</ul>' if sub else "") + "</li>")
     nav = f'<nav class="pd-toc" aria-label="Mục lục"><div class="pd-toc-h">Mục lục</div><ul>{"".join(li)}</ul></nav>'
+    # Đề mục điều trị: màu xanh ngọc (h2 có chữ điều trị/xử trí/truyền/thuốc)
+    for t in items:
+        if _re.search(r"điều trị|xử trí|truyền|thuốc|nhóm [abc]\b", clean(t.title), _re.I):
+            html = html.replace(f'<h2 id="{t.id}">', f'<h2 id="{t.id}" class="pd-dt">', 1)
+    # Nhãn chuyên khoa cạnh tiêu đề
+    ck = CK_NHAN.get(page.file.src_uri.split("/")[0])
+    if ck:
+        nav = f'<div class="pd-ck pd-ck-{ck[0]}">{ck[1]}</div>' + nav
     return html.replace("</h1>", "</h1>" + nav, 1)
+
+
+CK_NHAN = {
+    "truyen-nhiem": ("tn", "Truyền nhiễm"),
+    "noi-tiet": ("nt", "Nội tiết"),
+    "di-ung-mien-dich": ("du", "Dị ứng – Miễn dịch"),
+    "ho-hap": ("hh", "Hô hấp"),
+    "tim-mach": ("hh", "Tim mạch"),
+    "huyet-hoc": ("hh", "Huyết học"),
+}
