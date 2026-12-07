@@ -727,6 +727,27 @@
     "Ngộ độc clo hữu cơ": chong-doc/clo-huu-co.md
     "Ngộ độc strychnin": chong-doc/strychnin.md
     "Ngộ độc các chất kháng vitamin K": chong-doc/khang-vitamin-k.md
+    "Rắn hổ mang cắn": chong-doc/ran-ho-mang.md
+    "Rắn hổ mèo cắn": chong-doc/ran-ho-meo.md
+    "Rắn cạp nia cắn": chong-doc/ran-cap-nia.md
+    "Rắn lục cắn": chong-doc/ran-luc.md
+    "Rắn chàm quạp cắn": chong-doc/ran-cham-quap.md
+    "Ong đốt": chong-doc/ong-dot.md
+    "Ngộ độc mật cá trắm, cá trôi": chong-doc/mat-ca.md
+    "Ngộ độc nấm độc": chong-doc/nam-doc.md
+    "Ngộ độc tetrodotoxin (cá nóc)": chong-doc/tetrodotoxin.md
+    "Ngộ độc lá ngón": chong-doc/la-ngon.md
+    "Dị ứng dứa": chong-doc/di-ung-dua.md
+    "Ngộ độc nọc cóc": chong-doc/noc-coc.md
+    "Ngộ độc aconitin (ô đầu, phụ tử)": chong-doc/aconitin.md
+    "Ngộ độc rượu ethanol": chong-doc/ruou-ethanol.md
+    "Ngộ độc rượu methanol": chong-doc/ruou-methanol.md
+    "Ngộ độc cấp amphetamin": chong-doc/amphetamin.md
+    "Ngộ độc ma túy nhóm opi (heroin)": chong-doc/opi.md
+    "Ngộ độc chì": chong-doc/chi.md
+    "Ngộ độc khí carbon monoxid (CO)": chong-doc/carbon-monoxid.md
+    "Ngộ độc cyanua": chong-doc/cyanua.md
+    "Ngộ độc các chất gây methemoglobin": chong-doc/methemoglobin.md
   benh:
     - "Chẩn đoán và xử trí chung ngộ độc cấp | ngo doc cap, xu tri chung, than hoat, rua da day, hoi chung ngo doc, thuoc giai doc"
     - "Ngộ độc barbiturat | gardenal, phenobarbital, thuoc ngu, kiem hoa nuoc tieu"
@@ -748,20 +769,20 @@
     - "Rắn lục cắn | ran luc xanh, roi loan dong mau, ran can, huyet thanh khang noc"
     - "Rắn chàm quạp cắn | Calloselasma, cham quap, ran can"
     - "Ong đốt | ong vo ve, ong bap cay, soc phan ve, tieu co van"
-    - "Ngộ độc mật cá trắm, cá trôi | mat ca tram, suy than cap"
-    - "Ngộ độc nấm độc | nam doc, amanita, muscarin"
-    - "Ngộ độc tetrodotoxin | ca noc, TTX, liet"
-    - "Ngộ độc lá ngón | Gelsemium, la ngon"
+    - "Ngộ độc mật cá trắm, cá trôi | mat ca tram, ca troi, suy than cap"
+    - "Ngộ độc nấm độc | nam doc, amanita, amatoxin, muscarin, silibinin"
+    - "Ngộ độc tetrodotoxin (cá nóc) | ca noc, TTX, liet, bach tuoc vong xanh, con sam, con so"
+    - "Ngộ độc lá ngón | Gelsemium, la ngon, ngon vang, thuoc rut ruot"
     - "Dị ứng dứa | dua, phan ve dua, bromelain"
     - "Ngộ độc nọc cóc | coc, bufadienolid, digoxin"
-    - "Ngộ độc aconitin | phu tu, au tau, ruou ngam"
+    - "Ngộ độc aconitin (ô đầu, phụ tử) | o dau, phu tu, cu gau tau, au tau, ruou ngam"
     - "Ngộ độc rượu ethanol | ruou, say ruou, ethanol"
     - "Ngộ độc rượu methanol | methanol, ruou gia, fomepizol, toan chuyen hoa"
     - "Ngộ độc cấp amphetamin | ma tuy da, MDMA, thuoc lac, ecstasy, ma tuy tong hop"
-    - "Ngộ độc ma túy nhóm opi | heroin, morphin, naloxon, thuoc phien"
+    - "Ngộ độc ma túy nhóm opi (heroin) | heroin, morphin, naloxon, thuoc phien"
     - "Ngộ độc chì | chi, lead, EDTA, DMSA"
     - "Ngộ độc khí carbon monoxid (CO) | CO, khi than, oxy cao ap, HbCO"
-    - "Ngộ độc cyanua | cyanid, san day, hydroxocobalamin"
+    - "Ngộ độc cyanua | cyanid, cyanide, san, mang tuoi, hydroxocobalamin, thiosulfat"
     - "Ngộ độc các chất gây methemoglobin | MetHb, xanh methylen, nitrit"
 - so: 5152/QĐ-BYT
   ngay: 12/12/2014
