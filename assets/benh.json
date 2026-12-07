@@ -4278,10 +4278,18 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/ghe/",
 "ten": "Bệnh ghẻ",
-"kw": [],
-"noi_dung": false
+"kw": [
+"ghe",
+"scabies",
+"Sarcoptes",
+"ghẻ Na Uy",
+"ghẻ vảy",
+"permethrin",
+"ivermectin"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4290,10 +4298,14 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/viem-da-do-demodex/",
 "ten": "Viêm da do Demodex",
-"kw": [],
-"noi_dung": false
+"kw": [
+"demodex",
+"demodicosis",
+"viêm da do mò"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4302,10 +4314,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/lang-ben/",
 "ten": "Bệnh lang ben",
-"kw": [],
-"noi_dung": false
+"kw": [
+"lang ben",
+"pityriasis versicolor",
+"tinea versicolor",
+"Malassezia"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4314,10 +4331,22 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/nam-da/",
 "ten": "Bệnh da do nấm sợi",
-"kw": [],
-"noi_dung": false
+"kw": [
+"nấm da",
+"nam da",
+"hắc lào",
+"lác",
+"nấm thân",
+"nấm bẹn",
+"nấm kẽ",
+"tinea corporis",
+"tinea cruris",
+"tinea pedis",
+"dermatophyte"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4326,10 +4355,17 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/nhiem-candida-da-niem-mac/",
 "ten": "Bệnh da và niêm mạc do Candida",
-"kw": [],
-"noi_dung": false
+"kw": [
+"candida da",
+"tưa miệng",
+"tua mieng",
+"nấm miệng",
+"nấm kẽ candida",
+"viêm quanh móng candida"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4338,10 +4374,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/nhiem-candida-da-niem-mac/",
 "ten": "Viêm âm hộ - âm đạo do nấm Candida",
-"kw": [],
-"noi_dung": false
+"kw": [
+"viêm âm đạo nấm",
+"nấm âm đạo",
+"VVC",
+"vulvovaginal candidiasis"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4350,10 +4391,18 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/nam-da-dau-toc-rau/",
 "ten": "Nấm da đầu, nấm râu, nấm tóc",
-"kw": [],
-"noi_dung": false
+"kw": [
+"nấm tóc",
+"nam toc",
+"nấm da đầu",
+"tinea capitis",
+"kerion",
+"nấm râu",
+"tinea barbae"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4362,10 +4411,14 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/nam-mong/",
 "ten": "Nấm móng",
-"kw": [],
-"noi_dung": false
+"kw": [
+"nam mong",
+"onychomycosis",
+"tinea unguium"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4374,10 +4427,19 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/zona/",
 "ten": "Bệnh zona",
-"kw": [],
-"noi_dung": false
+"kw": [
+"zona",
+"giời leo",
+"gioi leo",
+"herpes zoster",
+"shingles",
+"đau sau zona",
+"PHN",
+"Ramsay Hunt"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4386,10 +4448,17 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/herpes-simplex/",
 "ten": "Bệnh do Herpes simplex",
-"kw": [],
-"noi_dung": false
+"kw": [
+"herpes",
+"HSV",
+"mụn rộp",
+"herpes môi",
+"herpes sinh dục",
+"aciclovir"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4398,10 +4467,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "truyen-nhiem/thuy-dau/",
 "ten": "Bệnh thủy đậu",
-"kw": [],
-"noi_dung": false
+"kw": [
+"thủy đậu",
+"thuy dau",
+"varicella",
+"VZV"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
