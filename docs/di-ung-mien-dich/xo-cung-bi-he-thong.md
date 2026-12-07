@@ -4,6 +4,10 @@ title: Xơ cứng bì hệ thống
 
 # Xơ cứng bì hệ thống
 
+
+!!! warning "Bài gộp từ 2 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Bệnh xơ cứng bì toàn thể" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp: phần còn giá trị và phác đồ cũ để đối chiếu. **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)" là của QĐ 361; còn lại là của QĐ 3592.
+
 !!! tomtat "Tóm tắt 30 giây"
     - Bệnh tự miễn mạn: **dày cứng da** do tích lũy collagen, tổn thương tiêu hóa, tim, phổi, thận, mạch máu; chủ yếu **nữ 30–50 tuổi** <small>(tr. 114)</small>.
     - **Raynaud > 90%**, thường có trước cứng da vài tháng đến vài năm; "ngón tay sưng phù" là dấu hiệu sớm <small>(tr. 114–115, 119)</small>.
@@ -97,6 +101,16 @@ title: Xơ cứng bì hệ thống
 
 **Chẩn đoán XCB khi tổng điểm ≥ 9.**
 
+### Tiêu chuẩn cũ trong QĐ 361/2014 <small>(QĐ 361, tr. 25–26)</small>
+
+- **ACR 1980** (độ nhạy 97%, độ đặc hiệu 98%): tiêu chí chính **xơ cứng da lan tỏa**; tiêu chí phụ: xơ cứng da đầu chi, sẹo hoặc loét hoại tử đầu ngón, xơ phổi vùng đáy. Chẩn đoán khi có tiêu chí chính **hoặc 2/3 tiêu chí phụ**.
+- **ABCDCREST** (Hội Da liễu Đức): A tự kháng thể (kháng centromere, Scl-70); B xơ phổi vùng đáy; C co cứng khớp; D dày da; C calci hóa đầu chi; R Raynaud; E rối loạn vận động thực quản; S xơ cứng da đầu ngón; T giãn mạch. Chẩn đoán khi **> 3 tiêu chí**.
+- **Thể lâm sàng:** lan tỏa; khu trú (CREST); hội chứng phối hợp với lupus, viêm da cơ, viêm khớp dạng thấp (overlap) <small>(QĐ 361, tr. 26)</small>.
+- QĐ 361 ghi kháng thể kháng nhân dương tính ở **30–70%**; **soi mao mạch đầu chi** thấy giảm số lượng và co thắt mao mạch <small>(QĐ 361, tr. 25)</small>.
+
+!!! note "Khác biệt"
+    QĐ 3592 dùng **ACR/EULAR 2013 (≥ 9 điểm)** và tiêu chí chẩn đoán sớm 2024; QĐ 361 dùng **ACR 1980** và ABCDCREST. ACR 1980 kém nhạy với bệnh sớm và thể khu trú (Thông tin không rõ ràng) - Kết quả do AI suy luận; khi chẩn đoán, theo QĐ 3592.
+
 ### Chẩn đoán sớm (Hội Thấp khớp học Anh 2024) <small>(tr. 119)</small>
 
 - Độ trễ chẩn đoán trung bình **> 10 năm** từ khi có Raynaud và > 12 tháng từ triệu chứng khác.
@@ -159,6 +173,24 @@ title: Xơ cứng bì hệ thống
 | Canxi hóa | Phát hiện sớm nhiễm trùng; phẫu thuật khi nặng |
 | Thai kỳ, sinh sản | Phối hợp sản, tiết niệu; lập kế hoạch khi mang thai (biến chứng thận, tim, phổi; đổi thuốc an toàn cho thai) |
 
+### Phác đồ của QĐ 361/2014 (để đối chiếu) <small>(QĐ 361, tr. 26–28)</small>
+
+- **Nguyên tắc:** chưa có thuốc chữa khỏi; điều trị triệu chứng, kiểm soát đợt tiến triển, hạn chế biến chứng.
+- **Không dùng thuốc:** giáo dục; giữ ấm, găng tay, tất, không hút thuốc, **không dùng thuốc co mạch** (amphetamin, ergotamin); xà phòng ít khô da, kem làm mềm, xoa bóp; chống trào ngược; tập thể dục, tập thở; chế độ ăn giàu protein, vitamin; nhiệt trị liệu đầu chi, ngâm bùn, nước khoáng, ánh sáng trị liệu.
+- **Raynaud:** nifedipin 10 mg/ngày, buflomedil 150–300 mg/ngày, ginkgo biloba 40–80 mg/ngày.
+- **Xơ cứng da, calci hóa:** d-penicillamin 150–300 mg/ngày, colchicin 1 mg/ngày, kháng H1, relaxin 0,25–1 mg/kg/ngày.
+- **Trào ngược:** ức chế bơm proton 20–40 mg/ngày. **Khớp:** diclofenac 50–100 mg/ngày, meloxicam 7,5–15 mg/ngày, celecoxib 200 mg/ngày.
+- **Tăng áp động mạch phổi:** prostacyclin (khí dung 0,5 mg/kg/ngày hoặc uống 0,05 mg/ngày), bosentan 62,5 mg × 2 lần/ngày, sildenafil 50–100 mg/ngày, ức chế men chuyển.
+- **Ức chế miễn dịch** (tổn thương mạch nhiều, nguy cơ hoại tử đầu chi, phổi kẽ): prednisolon 10–60 mg/ngày (tránh liều cao kéo dài, nguy cơ **cơn khủng hoảng thận**); azathioprin "1,5–3 mg/ngày"; cyclophosphamide 3–6 mg/kg/ngày (uống hoặc TM); cyclosporin A 50–100 mg/ngày; mycophenolate mofetil 250–500 mg/ngày. Lọc huyết tương khi tiến triển nặng. **Ngoại khoa:** cắt bỏ phần chi hoại tử khi nội khoa không kết quả <small>(QĐ 361, tr. 28)</small>.
+
+!!! danger "Khác biệt quan trọng giữa QĐ 3592 và QĐ 361"
+    - **MMF:** QĐ 3592 **1–3 g/ngày**, đầu tay cho phổi kẽ và da lan tỏa; QĐ 361 **250–500 mg/ngày**.
+    - **Cyclophosphamide:** QĐ 3592 uống 1–2 mg/kg/ngày hoặc TM **500–750 mg/m² mỗi 4 tuần**; QĐ 361 **3–6 mg/kg/ngày**.
+    - **Bosentan:** QĐ 3592 **125–250 mg/ngày**; QĐ 361 62,5 mg × 2 lần/ngày (125 mg/ngày). **Nifedipin:** QĐ 3592 tối đa 120 mg/ngày; QĐ 361 10 mg/ngày.
+    - **D-penicillamin:** QĐ 3592 500–1000 mg/ngày (liều chuẩn) hoặc 120–150 mg cách ngày; QĐ 361 150–300 mg/ngày.
+    - Chỉ QĐ 3592 có **nintedanib, tocilizumab, rituximab, iloprost, selexipag**, điều trị theo cơ quan và tầm soát ung thư. Chỉ QĐ 361 nêu **buflomedil, ginkgo biloba, relaxin, colchicin**.
+    - QĐ 361 ghi azathioprin "1,5–3 mg/ngày" và cyclosporin "50–100 mg/ngày" (chép đúng bản in); QĐ 3592 ghi azathioprin **1 → 2–3 mg/kg/ngày**, cyclosporin **2–5 mg/kg/ngày**. (Thông tin không rõ ràng) - Kết quả do AI suy luận: liều azathioprin của QĐ 361 nhiều khả năng thiếu "/kg".
+
 ## 5. Quản lý và phòng bệnh <small>(tr. 125–127)</small>
 
 **Theo dõi mỗi 1–3 tháng:** CTM, máu lắng; gan, thận, men cơ, lipid, albumin; nước tiểu; FVC, DLCO khi có ILD; siêu âm tim khi có PAH; soi mao mạch nếp gấp móng; ANA, Scl-70, centromere mỗi 6 tháng hoặc khi bệnh hoạt động; tác dụng phụ thuốc.
@@ -177,11 +209,15 @@ title: Xơ cứng bì hệ thống
 
 **Phòng bệnh:** không hút thuốc; **giữ ấm tay chân**, tránh lạnh đột ngột; chống trào ngược (ăn nhiều bữa nhỏ, nằm đầu cao, không nằm ngay sau ăn); dinh dưỡng đủ; xà phòng ít khô da, kem làm mềm, xoa bóp da; tập thể dục, vật lý trị liệu, tập thở; tái khám và dùng thuốc đều.
 
+**Tiên lượng (QĐ 361)** <small>(QĐ 361, tr. 28)</small>: bệnh mạn tính, có đợt tiến triển; chỉ tổn thương da tiên lượng tốt hơn có tổn thương nội tạng; tiên lượng phụ thuộc chẩn đoán, điều trị sớm và xơ phổi, tăng áp động mạch phổi, suy tim, suy thận. Khám định kỳ **1–3 tháng/lần** <small>(QĐ 361, tr. 28–29)</small>.
+
 ## Nguồn và văn bản gốc
 
-<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span>
+<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span> <span class="pd-badge">Cơ xương khớp</span>
 
 **Nguồn:** bài "Xơ cứng bì hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
+
+**Nguồn bổ sung:** bài "Bệnh xơ cứng bì toàn thể" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014** (gộp ngày 07/12/2026). Số trang "(QĐ 361, tr. …)" là số trang trong file PDF 218 trang, trùng số trang in (tr. 24–29).
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 

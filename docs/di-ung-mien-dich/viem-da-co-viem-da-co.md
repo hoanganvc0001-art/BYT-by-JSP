@@ -4,6 +4,10 @@ title: Viêm da cơ, viêm đa cơ
 
 # Viêm da cơ, viêm đa cơ
 
+
+!!! warning "Bài gộp từ 2 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Viêm da cơ và viêm đa cơ" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp: phần còn giá trị và phác đồ cũ để đối chiếu. **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)" là của QĐ 361; còn lại là của QĐ 3592.
+
 !!! tomtat "Tóm tắt 30 giây"
     - Viêm cơ tự miễn: **yếu cơ gốc chi đối xứng**, dấu hiệu ghế đẩu (+), thường không đau; viêm da cơ có thêm **ban Heliotrope, sẩn/dấu hiệu Gottron** <small>(tr. 128)</small>.
     - **Ung thư kèm theo 15–27%**, cao nhất năm đầu; sàng lọc mọi người khởi phát **≥ 40 tuổi** hoặc có **anti-TIF1-γ, NXP2**, CADM <small>(tr. 130, 143)</small>.
@@ -69,6 +73,14 @@ title: Viêm da cơ, viêm đa cơ
 | | **Anti-HMGCR** | Liên quan **statin**; đáp ứng tốt IVIg + corticoid |
 
 - **Khác:** công thức máu; C3, C4 có thể giảm; siêu âm tim, điện tim; X-quang khớp; **HRCT** (xơ phổi, viêm phế nang); chức năng hô hấp; soi mao mạch giường móng; **tầm soát ung thư** (nội soi TMH, dạ dày, đại tràng; siêu âm giáp, bụng, vú, tinh hoàn) <small>(tr. 133)</small>.
+
+### Bổ sung theo QĐ 361/2014 (Cơ xương khớp)
+
+- **Yếu tố khởi phát:** nhiễm trùng, thuốc, môi trường; di truyền HLA-DR3, DRW52. Bệnh nhân anti-Jo-1 (+) hay tiến triển **mùa xuân**, anti-SRP (+) hay tiến triển **mùa thu** (theo Leff) <small>(QĐ 361, tr. 35)</small>.
+- **Phổi** 4 thể: viêm phế nang lan tỏa tiến triển nhanh (nặng nhất); viêm phổi kẽ tiến triển chậm (hay gặp nhất); viêm phổi do sặc khi khó nuốt; phổi kẽ không triệu chứng chỉ thấy trên X-quang, chức năng hô hấp <small>(QĐ 361, tr. 36)</small>.
+- **Ung thư kèm theo** tùy tuổi: hay gặp **buồng trứng** (nữ), phổi, dạ dày, gan <small>(QĐ 361, tr. 36)</small>.
+- **CK** tăng trước yếu cơ vài tuần đến vài tháng; có thể **không tăng** khi teo cơ nhiều giai đoạn muộn, giai đoạn sớm (nhất là viêm da cơ), hoặc kết hợp ung thư <small>(QĐ 361, tr. 37)</small>.
+- **Sinh thiết da:** teo da, thoái hóa và hóa lỏng lớp tế bào đáy, thâm nhiễm lympho, mô bào quanh mạch. **Kháng thể:** anti-Jo-1 khoảng **20%**, anti-Mi-2 **5–10%** viêm da cơ; ít gặp anti-SRP, anti-CADM-140, anti-SAE, anti-p155/140 <small>(QĐ 361, tr. 37)</small>.
 
 ## 3. Chẩn đoán
 
@@ -184,6 +196,22 @@ Bệnh da nhạy cảm ánh sáng (viêm da ánh sáng, lupus); viêm da tiếp 
 - **Mạch máu:** corticoid toàn thân; kém đáp ứng: rituximab (không hiệu quả với loét); loét: nifedipin, sildenafil, bosentan, prostaglandin sớm.
 - **Canxi hóa:** ít đáp ứng ức chế miễn dịch; **diltiazem 240–360 mg/ngày**, bisphosphonat, colchicin, natri thiosulfat (bôi hoặc TM, ca nặng); phẫu thuật khi đau, loét kéo dài, hạn chế vận động.
 
+### Phác đồ của QĐ 361/2014 (để đối chiếu) <small>(QĐ 361, tr. 39–40)</small>
+
+- **Nguyên tắc:** kết hợp thuốc và phục hồi chức năng cơ; corticoid + methotrexat hoặc azathioprin (thể thông thường), cyclophosphamid (kháng trị hoặc phổi kẽ); IVIg hiệu quả nhưng đắt; khảo sát ung thư kết hợp, nhất là cơ quan sinh dục nữ.
+- **Corticoid uống 1–2 mg/kg/ngày** (1 lần hoặc chia 3–4 lần), giữ liều cao đến khi triệu chứng giảm và CK về bình thường (**6–8 tuần**), duy trì 5–10 mg/ngày. **Bolus methylprednisolon 500–1000 mg/ngày × 3 ngày** khi nặng, tiến triển cấp, tổn thương tim hoặc phổi kẽ nặng.
+- **Methotrexat 7,5–15 mg/tuần**, có thể tăng tới 20 mg/tuần; theo dõi CTM, men gan hằng tháng.
+- **Azathioprin** khi không đáp ứng methotrexat: 1,5–2 mg/kg/ngày, trung bình 150–200 mg/ngày <small>(QĐ 361, tr. 40)</small>.
+- **Cyclophosphamid** (kháng trị hoặc phổi kẽ): **500–1000 mg TM mỗi tháng × 6 tháng**, có thể duy trì 3 tháng/lần; uống 1–2 mg/kg/ngày (tối đa 150 mg/ngày, tăng nguy cơ ung thư bàng quang); kèm **mesna** liều tương đương. Chườm lạnh đầu khi truyền để giảm nóng bừng, rụng tóc <small>(QĐ 361, tr. 40)</small>.
+- **IVIg 1–2 g/kg**, chia 2–5 ngày, mỗi 4 tuần, khi nặng, không đáp ứng; **lọc huyết tương** hỗ trợ khi nặng <small>(QĐ 361, tr. 40)</small>.
+
+!!! danger "Khác biệt quan trọng giữa QĐ 3592 và QĐ 361"
+    - **Prednison khởi đầu:** QĐ 3592 **0,5–2 mg/kg/ngày** (có thể tới 60 mg/ngày), nên **kết hợp sớm** ức chế miễn dịch; QĐ 361 **1–2 mg/kg/ngày** giữ 6–8 tuần.
+    - **Methotrexat:** QĐ 3592 **15–25 mg/tuần**, không dùng khi phổi kẽ nặng; QĐ 361 **7,5–15 (đến 20) mg/tuần**.
+    - **Cyclophosphamide:** QĐ 3592 **500–750 mg/m²** mỗi 3–4 tuần × 6 tháng (phổi kẽ tiến triển nhanh 500–1000 mg/m² mỗi 2–4 tuần); QĐ 361 **500–1000 mg** (liều cố định) mỗi tháng.
+    - **IVIg:** QĐ 3592 **2 g/kg/tháng**, chỉ định sớm khi khó nuốt; QĐ 361 1–2 g/kg mỗi 4 tuần, chỉ khi không đáp ứng.
+    - Chỉ QĐ 3592 có **MMF (ưu tiên khi phổi kẽ), tacrolimus, rituximab, JAKi**, EULAR/ACR 2017 và phân nhóm theo kháng thể.
+
 ## 5. Quản lý, sàng lọc ung thư, phòng bệnh <small>(tr. 142–143)</small>
 
 **Theo dõi mỗi 1–3 tháng:** CTM, máu lắng, **CK**, gan, thận, lipid, nước tiểu; **ferritin, IL-6 hằng tháng** khi ILD tiến triển; **đi bộ 6 phút mỗi 3 tháng**; **HRCT và chức năng hô hấp mỗi 3–6 tháng** trong năm đầu; ANA, anti-Jo-1 mỗi 3–6 tháng; tác dụng phụ thuốc.
@@ -197,11 +225,19 @@ Bệnh da nhạy cảm ánh sáng (viêm da ánh sáng, lupus); viêm da tiếp 
 
 **Phòng bệnh:** chống nắng; nghỉ ngơi, luyện tập hợp lý; dinh dưỡng phù hợp thuốc; tầm soát ung thư hằng năm.
 
+**Bổ sung theo QĐ 361/2014** <small>(QĐ 361, tr. 40–41)</small>
+
+- Tiên lượng phụ thuộc mức nặng tổn thương cơ, tim phổi, ung thư kết hợp; yếu cơ hồi phục nhưng thường tồn tại lâu; đa số có đợt nặng xen đợt thuyên giảm. **Sống trên 5 năm > 90%** (trừ khi kết hợp ung thư).
+- Theo dõi: cơ lực, trương lực cơ, CK, SGOT, SGPT, CRP, creatinin, CTM, máu lắng; tác dụng phụ của corticoid và ức chế miễn dịch (điện giải, calci, đường máu, nhiễm trùng, huyết áp).
+- Người **≥ 50 tuổi** tầm soát ung thư **hằng năm**.
+
 ## Nguồn và văn bản gốc
 
-<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span>
+<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span> <span class="pd-badge">Cơ xương khớp</span>
 
 **Nguồn:** bài "Viêm da cơ, viêm đa cơ" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
+
+**Nguồn bổ sung:** bài "Viêm da cơ và viêm đa cơ" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014** (gộp ngày 07/12/2026). Số trang "(QĐ 361, tr. …)" là số trang trong file PDF 218 trang, trùng số trang in (tr. 35–41).
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 
