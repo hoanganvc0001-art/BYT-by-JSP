@@ -443,12 +443,34 @@
     "Rối loạn chuyển hóa lipid máu": noi-tiet/roi-loan-lipid-mau.md
     "Tăng calci máu": noi-tiet/tang-calci-mau.md
     "Hạ calci máu": noi-tiet/ha-calci-mau.md
+    "U tuyến yên": noi-tiet/u-tuyen-yen.md
+    "Bệnh to đầu chi (Acromegaly)": noi-tiet/to-dau-chi.md
+    "Suy tuyến yên": noi-tiet/suy-tuyen-yen.md
+    "Đái tháo nhạt": noi-tiet/dai-thao-nhat.md
+    "Hội chứng tiết ADH không thích hợp (SIADH)": noi-tiet/siadh.md
+    "Suy giáp bẩm sinh": noi-tiet/suy-giap-bam-sinh.md
+    "Bướu giáp đơn thuần": noi-tiet/buou-giap-don-thuan.md
+    "U tuyến độc tuyến giáp (bệnh Plummer)": noi-tiet/u-tuyen-doc-tuyen-giap.md
+    "Bướu giáp độc đa nhân": noi-tiet/buou-giap-doc-da-nhan.md
+    "Viêm tuyến giáp Hashimoto": noi-tiet/viem-giap-hashimoto.md
+    "Viêm tuyến giáp bán cấp (De Quervain)": noi-tiet/viem-giap-ban-cap.md
+    "Viêm tuyến giáp mủ": noi-tiet/viem-giap-mu.md
+    "Ung thư tuyến giáp": noi-tiet/ung-thu-tuyen-giap.md
+    "Hội chứng Cushing": noi-tiet/hoi-chung-cushing.md
+    "Suy thượng thận do dùng corticoid": noi-tiet/suy-thuong-than-do-corticoid.md
+    "Cường aldosteron tiên phát (hội chứng Conn)": noi-tiet/cuong-aldosteron-tien-phat.md
+    "U tủy thượng thận (Pheochromocytoma)": noi-tiet/u-tuy-thuong-than.md
+    "Bệnh tim mạch và đái tháo đường": noi-tiet/benh-tim-mach-dai-thao-duong.md
+    "Bàn chân đái tháo đường": noi-tiet/ban-chan-dai-thao-duong.md
+    "Đái tháo đường và thai kỳ": noi-tiet/dai-thao-duong-va-thai-ky.md
+    "Bệnh thận đái tháo đường": noi-tiet/benh-than-dai-thao-duong.md
+    "Béo phì": noi-tiet/beo-phi.md
   ngay: 30/09/2014
   ten: Hướng dẫn chẩn đoán và điều trị bệnh nội tiết – chuyển hóa
   ck: Nội tiết
   xm: true
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-3879-qd-byt-bo-y-te-90224-d1.html
-  ghi_chu: "Văn bản 2014. Riêng đái tháo đường típ 2 dùng QĐ 5481/2020. Đã đối chiếu với PDF người dùng cung cấp."
+  ghi_chu: "Văn bản 2014. Riêng đái tháo đường típ 2 (tr. 174–187) dùng QĐ 5481/2020 nên không nhập lại. Đã đối chiếu với PDF người dùng cung cấp."
   muc_luc: false
   benh:
     - "Nhiễm toan ceton do đái tháo đường | DKA, nhiem toan ceton, cap cuu dai thao duong, cơn tăng glucose máu, tăng đường huyết cấp, hyperglycemic crisis"
@@ -463,6 +485,28 @@
     - "Rối loạn chuyển hóa lipid máu | RLLM, RLLPM, mo mau, cholesterol, triglycerid, LDL, HDL, statin, fibrat, fredrickson, dyslipidemia"
     - "Tăng calci máu | hypercalcemia, tang canxi, cuong can giap, pamidronat, zoledronat, calcitonin"
     - "Hạ calci máu | hypocalcemia, ha canxi, tetany, chvostek, trousseau, calci gluconat, calcitriol"
+    - "U tuyến yên | pituitary adenoma, u tuyen yen, prolactinoma, u tiết prolactin, bromocriptin, cabergolin"
+    - "Bệnh to đầu chi (Acromegaly) | acromegaly, to dau chi, GH, IGF-1, octreotid, khổng lồ"
+    - "Suy tuyến yên | hypopituitarism, suy tuyen yen, Sheehan, suy yên"
+    - "Đái tháo nhạt | diabetes insipidus, dai thao nhat, desmopressin, DDAVP, tiểu nhiều, nghiệm pháp nhịn nước"
+    - "Hội chứng tiết ADH không thích hợp (SIADH) | SIADH, hạ natri, ha natri mau, hyponatremia, ADH"
+    - "Suy giáp bẩm sinh | congenital hypothyroidism, suy giap bam sinh, sàng lọc sơ sinh, trẻ em"
+    - "Bướu giáp đơn thuần | buou co, bướu cổ, goiter, bướu giáp lan tỏa, thiếu iod"
+    - "U tuyến độc tuyến giáp (bệnh Plummer) | plummer, nhân độc, toxic adenoma, nhan giap doc"
+    - "Bướu giáp độc đa nhân | toxic multinodular goiter, buou giap da nhan, nhân giáp"
+    - "Viêm tuyến giáp Hashimoto | hashimoto, viem giap tu mien, anti-TPO"
+    - "Viêm tuyến giáp bán cấp (De Quervain) | de quervain, viem giap ban cap, đau tuyến giáp"
+    - "Viêm tuyến giáp mủ | viem giap cap, áp xe tuyến giáp, viêm giáp nhiễm khuẩn"
+    - "Ung thư tuyến giáp | thyroid cancer, ung thu giap, K giáp, carcinom nhú, thể nang, thể tủy, I-131"
+    - "Hội chứng Cushing | cushing, cường vỏ thượng thận, cuong cortisol, dexamethason"
+    - "Suy thượng thận do dùng corticoid | suy thuong than thu phat, cai corticoid, giam lieu corticoid, glucocorticoid"
+    - "Cường aldosteron tiên phát (hội chứng Conn) | conn, cuong aldosteron, hạ kali, aldosteron/renin, spironolacton"
+    - "U tủy thượng thận (Pheochromocytoma) | pheochromocytoma, pheo, u tuy thuong than, metanephrin, catecholamin, cơn tăng huyết áp"
+    - "Bệnh tim mạch và đái tháo đường | tim mach DTD, bệnh mạch vành, tăng huyết áp ĐTĐ, suy tim, đột quỵ, bệnh mạch máu ngoại vi, ABI, aspirin"
+    - "Bàn chân đái tháo đường | ban chan DTD, loét bàn chân, diabetic foot, Wagner, monofilament, Charcot"
+    - "Đái tháo đường và thai kỳ | DTD thai ky, ĐTĐ thai kỳ, gestational diabetes, GDM, nghiệm pháp 75 g, có thai, insulin thai"
+    - "Bệnh thận đái tháo đường | benh than DTD, diabetic nephropathy, albumin niệu, microalbumin, eGFR, metformin suy thận"
+    - "Béo phì | beo phi, obesity, BMI, thừa cân, giảm cân, orlistat"
 
 - so: 2388/QĐ-BYT
   moi: true
