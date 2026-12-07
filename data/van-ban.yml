@@ -658,6 +658,11 @@
     "Lupus ban đỏ hệ thống": di-ung-mien-dich/lupus-ban-do-he-thong.md
     "Hội chứng kháng phospholipid": di-ung-mien-dich/hoi-chung-khang-phospholipid.md
     "Xơ cứng bì hệ thống": di-ung-mien-dich/xo-cung-bi-he-thong.md
+    "Viêm da cơ, viêm đa cơ": di-ung-mien-dich/viem-da-co-viem-da-co.md
+    "Viêm mạch Schönlein – Henoch": di-ung-mien-dich/viem-mach-schonlein-henoch.md
+    "Viêm mạch ANCA": di-ung-mien-dich/viem-mach-anca.md
+    "Viêm gan tự miễn": di-ung-mien-dich/viem-gan-tu-mien.md
+    "Hội chứng Sjögren": di-ung-mien-dich/hoi-chung-sjogren.md
   benh:
     - "Dị ứng thuốc | SJS, TEN, DRESS, AGEP, phản vệ do thuốc, Stevens-Johnson, Lyell"
     - "Cơn hen phế quản cấp | hen cấp, cơn hen, asthma exacerbation"
@@ -672,12 +677,12 @@
     - "Phù mạch di truyền | HAE, hereditary angioedema"
     - "Lupus ban đỏ hệ thống | SLE, lupus, ban canh buom, viem than lupus, SLEDAI, SLICC, hydroxychloroquin, belimumab"
     - "Xơ cứng bì hệ thống | systemic sclerosis, xo cung bi, scleroderma, raynaud, CREST, Rodnan, Scl-70, khung hoang than"
-    - "Viêm da cơ, viêm đa cơ | dermatomyositis, polymyositis"
+    - "Viêm da cơ, viêm đa cơ | dermatomyositis, polymyositis, viem co tu mien, heliotrope, gottron, MDA5, Jo-1, khang synthetase, CK tang"
     - "Hội chứng kháng phospholipid | APS, antiphospholipid, khang phospholipid, CAPS, khang dong lupus, cardiolipin, sapporo, say thai lien tiep"
-    - "Viêm mạch Schönlein – Henoch | IgA vasculitis, Henoch"
-    - "Viêm mạch ANCA | GPA, MPA, EGPA"
-    - "Viêm gan tự miễn | AIH"
-    - "Hội chứng Sjögren | Sjogren, khô mắt khô miệng"
+    - "Viêm mạch Schönlein – Henoch | IgA vasculitis, Henoch, schonlein, ban xuat huyet dang thap, IgAV"
+    - "Viêm mạch ANCA | GPA, MPA, EGPA, Wegener, Churg-Strauss, PR3, MPO, c-ANCA, p-ANCA, hoi chung phoi than"
+    - "Viêm gan tự miễn | AIH, autoimmune hepatitis, IAIHG, anti-SMA, anti-LKM1, IgG tang"
+    - "Hội chứng Sjögren | Sjogren, khô mắt khô miệng, kho mat kho mieng, SSA, Ro60, ESSDAI, Schirmer"
     - "Bệnh mô liên kết hỗn hợp | MCTD"
     - "Phương pháp chẩn đoán bệnh dị ứng và tự miễn | test da, IgE đặc hiệu, ANA"
     - "Thuốc kháng histamine H1 trong bệnh dị ứng | kháng histamin"
