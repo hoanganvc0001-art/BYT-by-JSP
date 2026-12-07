@@ -964,19 +964,25 @@
     "Bệnh zona": da-lieu/zona.md
     "Bệnh do Herpes simplex": da-lieu/herpes-simplex.md
     "Bệnh thủy đậu": truyen-nhiem/thuy-dau.md
+    "Bệnh hạt cơm": da-lieu/hat-com.md
+    "U mềm lây": da-lieu/u-mem-lay.md
     "Bệnh lupus ban đỏ hệ thống": di-ung-mien-dich/lupus-ban-do-he-thong.md
+    "Viêm da cơ": di-ung-mien-dich/viem-da-co-viem-da-co.md
+    "Bệnh xơ cứng bì hệ thống": di-ung-mien-dich/xo-cung-bi-he-thong.md
     "Hội chứng trùng lắp": da-lieu/hoi-chung-trung-lap.md
     "Bệnh pemphigus": da-lieu/pemphigus.md
     "Pemphigoid bọng nước": da-lieu/pemphigoid-bong-nuoc.md
     "Viêm da dạng herpes": da-lieu/viem-da-dang-herpes.md
     "Bệnh IgA thành dải": da-lieu/iga-thanh-dai.md
     "Viêm da tiếp xúc": da-lieu/viem-da-tiep-xuc.md
+    "Viêm da cơ địa": di-ung-mien-dich/viem-da-co-dia.md
     "Viêm da tiếp xúc do ánh sáng": da-lieu/viem-da-tiep-xuc-anh-sang.md
     "Hồng ban đa dạng": da-lieu/hong-ban-da-dang.md
     "Hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc": di-ung-mien-dich/di-ung-thuoc.md
     "Sẩn ngứa": da-lieu/san-ngua.md
     "Bệnh mày đay": di-ung-mien-dich/may-day-phu-quincke.md
     "Hồng ban nút": da-lieu/hong-ban-nut.md
+    "Bệnh áp tơ": da-lieu/ap-to.md
     "Viêm da dầu": da-lieu/viem-da-dau.md
     "Vảy phấn hồng": da-lieu/vay-phan-hong.md
     "Vảy phấn đỏ nang lông": da-lieu/vay-phan-do-nang-long.md
@@ -994,6 +1000,7 @@
     "Ung thư biểu mô tế bào đáy": da-lieu/ung-thu-te-bao-day.md
     "Ung thư biểu mô tế bào vảy": da-lieu/ung-thu-te-bao-vay.md
     "Ung thư tế bào hắc tố": da-lieu/ung-thu-hac-to.md
+    "Ung thư biểu mô tế bào vảy dương vật": da-lieu/ung-thu-te-bao-vay-duong-vat.md
     "Bệnh Paget": da-lieu/paget.md
     "U ống tuyến mồ hôi": da-lieu/u-ong-tuyen-mo-hoi.md
     "Bớt hắc tố bẩm sinh": da-lieu/bot-hac-to-bam-sinh.md
@@ -1004,6 +1011,12 @@
     "Bớt rượu vang": da-lieu/bot-ruou-vang.md
     "U mạch sừng hóa": da-lieu/u-mach-sung-hoa.md
     "Bệnh sarcoidose": da-lieu/sarcoidose.md
+    "Dày sừng lòng bàn tay, bàn chân di truyền": da-lieu/day-sung-long-ban-tay-chan-di-truyen.md
+    "Ly thượng bì bọng nước bẩm sinh": da-lieu/ly-thuong-bi-bong-nuoc-bam-sinh.md
+    "Bệnh khô da sắc tố": da-lieu/kho-da-sac-to.md
+    "U xơ thần kinh": da-lieu/u-xo-than-kinh.md
+    "Dị sừng Darier": da-lieu/di-sung-darier.md
+    "Bệnh vảy cá": da-lieu/vay-ca.md
   ngay: 06/12/2023
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
   ck: Da liễu
@@ -1031,25 +1044,25 @@
     - "Bệnh zona | zona, giời leo, gioi leo, herpes zoster, shingles, đau sau zona, PHN, Ramsay Hunt"
     - "Bệnh do Herpes simplex | herpes, HSV, mụn rộp, herpes môi, herpes sinh dục, aciclovir"
     - "Bệnh thủy đậu | thủy đậu, thuy dau, varicella, VZV"
-    - "Bệnh hạt cơm"
-    - "U mềm lây"
+    - "Bệnh hạt cơm | hạt cơm, hat com, mụn cóc, mun coc, warts, HPV, mụn cơm"
+    - "U mềm lây | u mem lay, molluscum contagiosum, MCV"
     - "Bệnh lupus ban đỏ hệ thống | lupus, SLE, ban cánh bướm, lupus dạng đĩa"
-    - "Viêm da cơ"
-    - "Bệnh xơ cứng bì hệ thống"
+    - "Viêm da cơ | viêm bì cơ, dermatomyositis, Gottron, heliotrope"
+    - "Bệnh xơ cứng bì hệ thống | xơ cứng bì, scleroderma, SSc, CREST, Raynaud"
     - "Hội chứng trùng lắp | overlap syndrome, hoi chung trung lap, Rhupus, trùng lặp"
     - "Bệnh pemphigus | pemphigus, bọng nước, desmoglein, Nikolsky, pemphigus vảy lá, á u"
     - "Pemphigoid bọng nước | pemphigoid, bullous pemphigoid, BP180, BP230, clobetasol"
     - "Viêm da dạng herpes | Duhring-Brocq, Duhring, dermatitis herpetiformis, gluten, celiac"
     - "Bệnh IgA thành dải | linear IgA, LAD, CBDC, IgA thanh dai, vancomycin bọng nước"
     - "Viêm da tiếp xúc | viem da tiep xuc, contact dermatitis, chàm tiếp xúc, patch test, test áp, dị ứng nickel"
-    - "Viêm da cơ địa"
+    - "Viêm da cơ địa | chàm, eczema, atopic dermatitis, chàm thể tạng"
     - "Viêm da tiếp xúc do ánh sáng | nhạy cảm ánh sáng, photocontact, phytophotodermatitis, psoralen, viêm da ánh nắng"
     - "Hồng ban đa dạng | erythema multiforme, EM, bia bắn, hong ban da dang"
     - "Hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc | SJS, TEN, Lyell, Stevens-Johnson, SCORTEN, hoại tử thượng bì"
     - "Sẩn ngứa | prurigo, sẩn cục, san ngua, prurigo nodularis"
     - "Bệnh mày đay | mề đay, mày đay, urticaria, nổi mề đay"
     - "Hồng ban nút | erythema nodosum, hong ban nut, viêm mô mỡ"
-    - "Bệnh áp tơ"
+    - "Bệnh áp tơ | nhiệt miệng, aphthous, loét miệng, ap to, apthe"
     - "Viêm da dầu | seborrheic dermatitis gau"
     - "Vảy phấn hồng | pityriasis rosea"
     - "Vảy phấn đỏ nang lông | PRP pityriasis rubra pilaris"
@@ -1067,7 +1080,7 @@
     - "Ung thư biểu mô tế bào đáy | BCC ung thu da te bao day"
     - "Ung thư biểu mô tế bào vảy | SCC ung thu da te bao vay gai"
     - "Ung thư tế bào hắc tố | melanoma u hac to ac tinh"
-    - "Ung thư biểu mô tế bào vảy dương vật"
+    - "Ung thư biểu mô tế bào vảy dương vật | ung thu duong vat SCC"
     - "Bệnh Paget | Paget vu ngoai vu"
     - "U ống tuyến mồ hôi | syringoma"
     - "Bớt hắc tố bẩm sinh | not ruoi bam sinh nevus"
@@ -1078,12 +1091,12 @@
     - "Bớt rượu vang | port wine stain Sturge Weber"
     - "U mạch sừng hóa | angiokeratoma Fabry"
     - "Bệnh sarcoidose | sarcoidosis sarcoid Lofgren"
-    - "Dày sừng lòng bàn tay, bàn chân di truyền"
-    - "Ly thượng bì bọng nước bẩm sinh"
-    - "Bệnh khô da sắc tố"
-    - "U xơ thần kinh"
-    - "Dị sừng Darier"
-    - "Bệnh vảy cá"
+    - "Dày sừng lòng bàn tay, bàn chân di truyền | keratoderma day sung Nagashima"
+    - "Ly thượng bì bọng nước bẩm sinh | epidermolysis bullosa EB"
+    - "Bệnh khô da sắc tố | xeroderma pigmentosum XP"
+    - "U xơ thần kinh | neurofibromatosis NF1 Recklinghausen"
+    - "Dị sừng Darier | Darier"
+    - "Bệnh vảy cá | ichthyosis vay ca"
     - "Bệnh bạch biến"
     - "Tăng sắc tố sau viêm"
     - "Rám má"
