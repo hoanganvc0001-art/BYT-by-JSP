@@ -3039,7 +3039,10 @@
 "SLEDAI",
 "SLICC",
 "hydroxychloroquin",
-"belimumab"
+"belimumab",
+"Bệnh lupus ban đỏ hệ thống",
+"ban cánh bướm",
+"lupus dạng đĩa"
 ],
 "noi_dung": true
 },
@@ -4509,18 +4512,6 @@
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
 "url": "van-ban/4416-qd-byt-2023/",
-"ten": "Bệnh lupus ban đỏ hệ thống",
-"kw": [],
-"noi_dung": false
-},
-{
-"so": "4416/QĐ-BYT",
-"ngay": "06/12/2023",
-"ck": "Da liễu",
-"xm": true,
-"moi": false,
-"van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
 "ten": "Viêm da cơ",
 "kw": [],
 "noi_dung": false
@@ -4544,10 +4535,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/hoi-chung-trung-lap/",
 "ten": "Hội chứng trùng lắp",
-"kw": [],
-"noi_dung": false
+"kw": [
+"overlap syndrome",
+"hoi chung trung lap",
+"Rhupus",
+"trùng lặp"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4556,10 +4552,17 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/pemphigus/",
 "ten": "Bệnh pemphigus",
-"kw": [],
-"noi_dung": false
+"kw": [
+"pemphigus",
+"bọng nước",
+"desmoglein",
+"Nikolsky",
+"pemphigus vảy lá",
+"á u"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4568,10 +4571,16 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/pemphigoid-bong-nuoc/",
 "ten": "Pemphigoid bọng nước",
-"kw": [],
-"noi_dung": false
+"kw": [
+"pemphigoid",
+"bullous pemphigoid",
+"BP180",
+"BP230",
+"clobetasol"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4580,10 +4589,16 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/viem-da-dang-herpes/",
 "ten": "Viêm da dạng herpes",
-"kw": [],
-"noi_dung": false
+"kw": [
+"Duhring-Brocq",
+"Duhring",
+"dermatitis herpetiformis",
+"gluten",
+"celiac"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4592,10 +4607,16 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/iga-thanh-dai/",
 "ten": "Bệnh IgA thành dải",
-"kw": [],
-"noi_dung": false
+"kw": [
+"linear IgA",
+"LAD",
+"CBDC",
+"IgA thanh dai",
+"vancomycin bọng nước"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
