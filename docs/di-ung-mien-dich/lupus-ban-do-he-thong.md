@@ -1,0 +1,228 @@
+---
+title: Lupus ban đỏ hệ thống
+---
+
+# Lupus ban đỏ hệ thống
+
+!!! tomtat "Tóm tắt 30 giây"
+    - Bệnh tự miễn, **nữ/nam 9:1**, hay gặp **15–44 tuổi**; tổn thương thận khoảng **30%**, là biến chứng nguy hiểm nhất <small>(tr. 97)</small>.
+    - Chẩn đoán dùng 1 trong 3 bộ tiêu chuẩn phân loại: **ACR 1997 (≥ 4/11)**, **SLICC 2012**, **EULAR/ACR 2019** (ANA ≥ 1:80 + **≥ 10 điểm**) <small>(tr. 98–102)</small>.
+    - Mức độ hoạt động theo **SLEDAI-2K**: nhẹ ≤ 6, trung bình 7–12, nặng > 12 <small>(tr. 103–106)</small>.
+    - **Hydroxychloroquine cho mọi bệnh nhân** (trừ chống chỉ định), liều đích **5 mg/kg/ngày, ≤ 400 mg/ngày**; khám mắt trước điều trị và **6 tháng/lần** <small>(tr. 105)</small>.
+    - Glucocorticoid theo mức độ (Sơ đồ 1), giảm dần về **prednison ≤ 5 mg/ngày** <small>(tr. 105–106)</small>.
+    - **Viêm thận lupus class III/IV ± V:** methylprednisolon 500–1000 mg/ngày × 1–3 ngày, sau đó prednisolon 0,3–0,5 mg/kg/ngày + **CYC** hoặc **MMF 2–3 g/ngày**; duy trì MMF hoặc AZA **≥ 36 tháng** <small>(tr. 110)</small>.
+
+## 1. Đại cương <small>(tr. 97)</small>
+
+- **Lupus ban đỏ hệ thống (SLE):** bệnh tự miễn, tế bào và tổ chức bị tổn thương bởi sự lắng đọng các **tự kháng thể bệnh lý và phức hợp miễn dịch**.
+- Chủ yếu ở **nữ, tỷ lệ nữ/nam 9:1**, tuổi hay gặp nhất **15–44**. Ở Mỹ ước tính 100–120 trường hợp/100.000 dân; người da đen mắc nhiều hơn da trắng.
+
+## 2. Lâm sàng và cận lâm sàng
+
+### Triệu chứng lâm sàng <small>(tr. 97)</small>
+
+| Cơ quan | Biểu hiện |
+|---|---|
+| Toàn thân | Mệt mỏi, sốt, gầy sút cân, rụng tóc, rối loạn kinh nguyệt |
+| Thần kinh, tâm thần | Giảm nhận thức, **co giật**, đau đầu, hội chứng não thực tổn, bệnh thần kinh ngoại biên, trầm cảm, lo âu, hưng cảm |
+| Cơ xương khớp | Viêm một hay nhiều khớp; viêm cơ gây đau cơ, hạn chế vận động |
+| **Da, niêm mạc** (khoảng **70%**) | **Ban cánh bướm**, ban dạng đĩa, ban nhạy cảm ánh sáng, **loét vô khuẩn** mũi, vòm miệng họng, thường **không đau** |
+| Huyết học | Giảm các dòng tế bào máu; thiếu máu tan máu tự miễn, giảm bạch cầu hạt, lympho; **giảm tiểu cầu khá phổ biến** |
+| Tiêu hóa (khoảng 50%) | Chán ăn, buồn nôn, nôn, tiêu chảy, đau bụng |
+| Phổi | **Viêm màng phổi** (có hoặc không tràn dịch) hay gặp nhất; viêm phổi, bệnh phổi kẽ, tăng áp phổi, hội chứng phổi co rút, **chảy máu phế nang** |
+| **Thận** (khoảng **30%**) | Thường khởi phát những năm đầu, không triệu chứng; đặc trưng **protein niệu > 0,5 g/24h** và/hoặc trụ hồng cầu. **Sinh thiết thận sớm** rất cần thiết |
+| Tim (khoảng 20%) | Viêm, tràn dịch màng ngoài tim, viêm cơ tim; viêm nội tâm mạc Libman-Sacks; block dẫn truyền. **Block tim sơ sinh** ở con của mẹ SLE, nhất là khi **kháng SSA/SSB (+)** |
+
+### Cận lâm sàng <small>(tr. 98)</small>
+
+- **Tự kháng thể:**
+    - **ANA** bằng miễn dịch huỳnh quang gián tiếp trên tế bào Hep-2 (mô hình nhân đồng nhất); hoặc ELISA, hóa phát quang.
+    - Khác: **anti-dsDNA**, kháng nucleosome, **anti-Sm**, kháng histone, Ro (SSA)/La (SSB), kháng phospholipid, cardiolipin, β2-glycoprotein IgG/IgM, kháng đông lupus, kháng C1q.
+    - Khi nghi chồng lấn bệnh mô liên kết khác: U1RNP, Jo-1, Scl-70, RNP-70, centromere, RF, anti-CCP, aquaporin 4.
+- **Máu:** công thức máu, máu lắng, **Coombs** trực tiếp và gián tiếp, đông máu; **bổ thể C3, C4, CH50**, CRP, ferritin, chức năng gan thận, men cơ, đường máu, điện giải, albumin, acid uric, IgG/IgE/IgA/IgM.
+- **Vi sinh:** loại trừ nhiễm trùng, nhất là HIV, viêm gan B, C, E, A, CMV, EBV, HSV.
+- **Nước tiểu:** tổng phân tích, trụ niệu, protein niệu 24 giờ, protein/creatinin niệu.
+- **Hình ảnh và khác:** siêu âm tim, điện tim, X-quang ngực, chức năng hô hấp, CT phổi, siêu âm bụng, MRI sọ não, điện não, soi đáy mắt, sinh thiết da, **sinh thiết thận**. **HRCT** sàng lọc sớm bệnh phổi kẽ khi nghi bệnh mô liên kết hỗn hợp hoặc có Scl-70, SS-A, RNP, Jo-1 (+).
+
+## 3. Chẩn đoán
+
+### Chẩn đoán xác định <small>(tr. 98–102)</small>
+
+SLE **không có tiêu chuẩn vàng**; dùng các bộ tiêu chuẩn phân loại. **Tùy điều kiện thực tiễn, có thể dùng 1 trong 3 bộ** dưới đây <small>(tr. 102)</small>.
+
+**Bảng 1. ACR 1997:** chẩn đoán khi có **≥ 4/11 tiêu chuẩn**, đồng thời hoặc ở bất kỳ thời điểm nào <small>(tr. 98–99)</small>.
+
+| STT | Tiêu chuẩn | Định nghĩa |
+|---|---|---|
+| 1 | Ban cánh bướm | Ban đỏ cố định, phẳng hoặc gờ nhẹ, không xâm phạm rãnh mũi má |
+| 2 | Ban dạng đĩa | Ban đỏ gồ, vảy trắng, nút sừng; sẹo teo ở tổn thương cũ |
+| 3 | Nhạy cảm ánh sáng | Ban da do phản ứng bất thường với ánh nắng |
+| 4 | Loét miệng | Miệng hoặc hầu họng, thường không đau |
+| 5 | Viêm khớp | Không bào mòn, **≥ 2 khớp ngoại vi**, sưng, cứng hoặc tràn dịch |
+| 6 | Viêm thanh mạc | Viêm màng phổi hoặc viêm màng ngoài tim |
+| 7 | Tổn thương thận | Protein niệu dai dẳng **> 0,5 g/24 giờ** hoặc > 3+; hoặc trụ tế bào |
+| 8 | Thần kinh | Co giật hoặc rối loạn tâm thần (loại trừ thuốc, rối loạn chuyển hóa) |
+| 9 | Huyết học | Tan máu có tăng hồng cầu lưới; hoặc BC **< 4.000/mm³**, lympho **< 1.500/mm³** (≥ 2 lần); hoặc TC **< 100.000/mm³** |
+| 10 | Rối loạn miễn dịch | Anti-dsDNA hiệu giá cao; anti-Sm; hoặc kháng phospholipid (aCL IgG/IgM, kháng đông lupus, giang mai dương tính giả ≥ 6 tháng) |
+| 11 | Kháng thể kháng nhân | ANA hiệu giá bất thường, loại trừ lupus do thuốc |
+
+**Bảng 2. SLICC 2012:** 11 tiêu chuẩn lâm sàng + 6 tiêu chuẩn miễn dịch. Phân loại SLE khi **≥ 4 tiêu chuẩn, trong đó ≥ 1 lâm sàng và ≥ 1 miễn dịch**, hoặc **viêm thận lupus trên sinh thiết + ANA hoặc anti-dsDNA** <small>(tr. 100–101)</small>.
+
+| Nhóm | Tiêu chuẩn |
+|---|---|
+| **Lâm sàng** | (1) Lupus da cấp hoặc bán cấp; (2) lupus da mạn (ban dạng đĩa…); (3) loét miệng hoặc mũi; (4) rụng tóc không sẹo; (5) viêm khớp ≥ 2 khớp hoặc cứng khớp buổi sáng ≥ 30 phút; (6) viêm thanh mạc; (7) thận: protein > 500 mg/24 giờ hoặc trụ hồng cầu; (8) thần kinh; (9) thiếu máu tan máu; (10) BC **< 4.000/mm³** hoặc lympho **< 1.000/mm³** (ít nhất 1 lần); (11) TC **< 100.000/mm³** |
+| **Miễn dịch** | (1) ANA; (2) anti-dsDNA (hoặc > 2 lần ngưỡng nếu ELISA); (3) anti-Sm; (4) kháng phospholipid; (5) **giảm C3, C4 hoặc CH50**; (6) Coombs trực tiếp (+) khi không có thiếu máu tan máu |
+
+Độ nhạy/độ đặc hiệu tại cộng đồng: **ACR 1997 82,8%/93,4%**; **SLICC 2012 96,7%/83,7%** <small>(tr. 100)</small>.
+
+**Bảng 3. EULAR/ACR 2019** <small>(tr. 102)</small>. **Tiêu chuẩn đầu vào: ANA ≥ 1:80** trên Hep-2 (hoặc tương đương). **Chẩn đoán SLE khi tổng ≥ 10 điểm**, có ít nhất 1 tiêu chuẩn lâm sàng; mỗi nhóm chỉ tính điểm cao nhất; không tính nếu có nguyên nhân khác hợp lý hơn.
+
+| Lâm sàng | Điểm | Miễn dịch | Điểm |
+|---|---|---|---|
+| Sốt | 2 | Kháng cardiolipin, hoặc kháng β2-GPI, hoặc kháng đông lupus | 2 |
+| Giảm BC < 4 G/L | 3 | C3 **hoặc** C4 thấp | 3 |
+| Giảm TC < 100 G/L; tan máu tự miễn | 4 | C3 **và** C4 đều thấp | 4 |
+| Mê sảng / loạn thần / **động kinh** | 2 / 3 / 5 | **Anti-dsDNA** hoặc **anti-Sm** | **6** |
+| Rụng tóc không sẹo; loét miệng | 2 | | |
+| Ban bán cấp hoặc dạng đĩa / ban lupus cấp | 4 / 6 | | |
+| Tràn dịch màng phổi/tim / viêm màng ngoài tim cấp | 5 / 6 | | |
+| Tổn thương khớp | 6 | | |
+| Protein niệu > 0,5 g/24h | 4 | | |
+| Sinh thiết thận class II hoặc V / **class III hoặc IV** | 8 / **10** | | |
+
+### Chẩn đoán phân biệt <small>(tr. 102–103)</small>
+
+| Bệnh | Điểm phân biệt |
+|---|---|
+| Viêm khớp dạng thấp | Viêm nhiều khớp nhỏ bàn tay, cứng khớp buổi sáng, **RF (+) khoảng 80%**; tiêu chuẩn ACR 1987 |
+| Xơ cứng bì hệ thống | Đau khớp, căng cứng đầu chi, ANA (+); sau đó da xạm, dày cứng; tiêu chuẩn ACR/EULAR 2013 |
+| Viêm da cơ, viêm đa cơ | Yếu cơ gốc chi, ban tím; men cơ tăng, điện cơ, sinh thiết cơ; kèm ung thư **≥ 50%** |
+
+Giai đoạn khởi phát chưa đủ tiêu chuẩn: theo dõi định kỳ công thức máu, nước tiểu, ANA, anti-dsDNA, anti-Sm <small>(tr. 103)</small>.
+
+### Đánh giá mức độ hoạt động: SLEDAI-2K <small>(tr. 103–105)</small>
+
+| Điểm | Dấu hiệu |
+|---|---|
+| **8** | Co giật; loạn thần; hội chứng não thực tổn; tổn thương thị giác (võng mạc); rối loạn thần kinh sọ; đau đầu lupus; tai biến mạch não; viêm mạch |
+| **4** | Viêm khớp (≥ 2 khớp); viêm cơ; trụ niệu; đái máu (> 5 HC/vi trường); protein niệu > 0,5 g/24h; bạch cầu niệu (> 5 BC/vi trường) |
+| **2** | Ban da viêm; loét niêm mạc; rụng tóc; viêm màng phổi; viêm màng ngoài tim; giảm bổ thể; tăng gắn DNA |
+| **1** | Sốt > 38°C; TC < 100 G/L; BC < 3 G/L |
+
+| SLEDAI-2K | 0 | 1–5 | 6–10 | 11–19 | ≥ 20 |
+|---|---|---|---|---|---|
+| Mức hoạt động | Không | Nhẹ | Trung bình | Mạnh | Rất mạnh |
+
+!!! note "Ghi chú"
+    Điểm từng dấu hiệu lấy theo Bảng 4 tr. 103–104. Văn bản dùng 2 cách chia mức độ: theo bảng trên (tr. 105) và **nhẹ ≤ 6, trung bình 7–12, nặng > 12** khi chọn phác đồ (Sơ đồ 1, 2).
+
+## 4. Điều trị
+
+### Nguyên tắc <small>(tr. 105)</small>
+
+- Mục đích **kéo dài thời gian sống**, hạn chế tổn thương cơ quan đích; tiếp cận theo **mức độ hoạt động** và **cơ quan tổn thương**.
+- Thuốc: corticoid, kháng sốt rét tổng hợp, ức chế miễn dịch, thuốc sinh học, IVIg.
+- **Tiêm chủng** phòng zona, HPV, cúm, COVID-19, phế cầu. Phòng loãng xương, bảo vệ thận, phòng bệnh tim mạch, sàng lọc ung thư.
+
+### Hydroxychloroquine <small>(tr. 105)</small>
+
+- Khuyến cáo cho **tất cả bệnh nhân**, trừ khi chống chỉ định.
+- Liều đích **5 mg/kg/ngày (không quá 400 mg/ngày)**, cá nhân hóa theo nguy cơ bùng phát và độc tính võng mạc.
+- Theo dõi công thức máu, nồng độ HCQ, **khám mắt trước điều trị và 6 tháng/lần**.
+
+### Glucocorticoid <small>(tr. 105–106)</small>
+
+- Liều theo mức độ tổn thương, giảm dần về **prednison ≤ 5 mg/ngày**; hết sức thận trọng khi dừng.
+- Đợt cấp: prednison **0,5–1 mg/kg/ngày** rồi giảm dần. Trung bình–nặng: cân nhắc **pulse methylprednisolon TM 125–1000 mg/ngày × 1–3 ngày**.
+- Theo dõi huyết áp, đường máu, canxi, cortisol, ACTH, triệu chứng loét dạ dày, mật độ xương.
+
+[![Sơ đồ 1. Phác đồ sử dụng glucocorticoid theo mức độ bệnh SLE](../assets/lupus/so-do-1-glucocorticoid.png){ .byt-img loading=lazy width=1308 height=756 }](../assets/lupus/so-do-1-glucocorticoid.png){ target=_blank }
+
+<small>Sơ đồ 1 (tr. 106). Phác đồ giảm liều GC uống nhanh hơn mà không tăng tác hại như hoại tử vô mạch chỏm xương đùi.</small>
+
+### Thuốc ức chế miễn dịch, thuốc sinh học <small>(tr. 106–107)</small>
+
+Không đáp ứng HCQ (± GC) hoặc không giảm được GC → thêm MTX, AZA hoặc MMF và/hoặc belimumab, anifrolumab. Tổn thương nội tạng nặng, đe dọa tính mạng → **cyclophosphamide TM**; kháng trị → **rituximab**.
+
+| Thuốc | Liều | Lưu ý |
+|---|---|---|
+| **Cyclophosphamide (CYC)** | Uống 2–3 mg/kg/24h; **liều cao 500–1000 mg/m² TM mỗi tháng × 6**; **liều thấp 500 mg TM mỗi 2 tuần × 6 liều (3 tháng)** | Suy buồng trứng/tinh hoàn sớm, ung thư, viêm/xuất huyết bàng quang, nhiễm trùng (chi tiết Bài 24) |
+| Cyclosporin | 3–5 mg/kg uống | Kiểm soát HA; chức năng thận trước và 1 tháng/lần, MLCT 3 tháng/lần |
+| **Mycophenolate mofetil (MMF)** | Viêm thận lupus: **2–3 g/ngày × 6 tháng**, duy trì **1–2 g/ngày** | Hiệu quả tương đương CYC trong tấn công viêm thận lupus; tiêu chảy, nôn |
+| Azathioprin (AZA) | 2–3 mg/kg/ngày; giảm liều khi MLCT < 50 ml/phút | Độc tính tiêu hóa phổ biến |
+| Tacrolimus | 0,1 mg/kg/ngày uống | Nồng độ đáy đích **5–10 ng/mL** (tấn công), **3–7 ng/mL** (duy trì); độc thận, thần kinh, tăng kali, tăng HA |
+| Methotrexat (MTX) | 10–25 mg/**tuần** uống hoặc tiêm dưới da + acid folic; giảm liều khi MLCT < 60 ml/phút | Suy tủy, viêm miệng, tăng men gan, viêm phổi |
+| Rituximab (RTX) | 375 mg/m² mỗi tuần × 4 tuần, hoặc "1000 mg/m²" × 2 lần cách 2 tuần | Nhiễm trùng nặng, quá mẫn, bệnh huyết thanh |
+| **Belimumab** | Tấn công **10 mg/kg mỗi 2 tuần × 3 lần**, duy trì **10 mg/kg mỗi 4 tuần** (TM hoặc dưới da) | Mọi mức độ, nhất là **viêm thận lupus hoạt động**; đầu tay khi tổn thương da, khớp lan rộng; **không dùng khi tổn thương tâm thần kinh nặng** |
+| Anifrolumab | 100–1000 mg TM mỗi 4 tuần; viêm thận lupus thường **300 mg/4 tuần** | Phối hợp khi tổn thương da nặng; không dùng khi tâm thần kinh nặng |
+| **IVIg** | **1–2 g/kg trong 3–5 ngày** | Hỗ trợ ca nặng không đáp ứng: giảm TC tự miễn, **CAPS**, viêm thận hoạt động, tổn thương não, thần kinh ngoại biên |
+
+!!! warning "Đơn vị liều rituximab (tr. 107)"
+    Văn bản ghi phác đồ thứ hai là "1000 mg/m² một lần, tổng 2 lần cách nhau 2 tuần". Văn bản không ghi rõ hơn; cần đối chiếu trước khi dùng.
+
+### Điều trị theo cơ quan tổn thương <small>(tr. 107–108)</small>
+
+| Tổn thương | Điều trị |
+|---|---|
+| **Da** | Thuốc bôi (GC, ức chế calcineurin), kháng sốt rét (HCQ, chloroquin), ± GC toàn thân; thay thế: anifrolumab, belimumab, MTX, MMF |
+| **Tâm thần kinh** | GC + ức chế miễn dịch cho biểu hiện viêm; kháng tiểu cầu/chống đông khi liên quan huyết khối, aPL. Nặng, cấp (bệnh lý tủy, lú lẫn cấp): ưu tiên **CYC hoặc RTX** |
+| **Giảm tiểu cầu nặng** | Pulse methylprednisolon ± IVIg và/hoặc RTX và/hoặc CYC liều cao; duy trì RTX, AZA, MMF hoặc cyclosporin. Kháng trị: **chủ vận thụ thể TPO**, **cắt lách** |
+| **Phổi kẽ tiến triển nhanh** | **Methylprednisolon 500–1000 mg/ngày × 3 ngày** → prednisolon 0,5–1 mg/kg/ngày giảm dần + CYC hoặc MMF. Xơ hóa tiến triển: thêm **nintedanib 150 mg × 2 lần/ngày**. Nặng/không đáp ứng: RTX hoặc tocilizumab |
+
+[![Sơ đồ 2. Phác đồ điều trị SLE không có tổn thương thận](../assets/lupus/so-do-2-khong-ton-thuong-than.png){ .byt-img loading=lazy width=1237 height=1374 }](../assets/lupus/so-do-2-khong-ton-thuong-than.png){ target=_blank }
+
+<small>Sơ đồ 2 (tr. 109). Mục tiêu: lui bệnh (SLEDAI = 0, HCQ, GC ≤ 5 mg/ngày) hoặc bệnh hoạt động thấp (SLEDAI ≤ 4).</small>
+
+### Viêm thận lupus <small>(tr. 109–111)</small>
+
+- **ACEi/ARB** cho mọi bệnh nhân có **UPCR > 500 mg/g (50 mg/mmol)** hoặc tăng huyết áp; bổ sung calci.
+- Viêm thận tăng sinh hoạt động: **CYC TM liều thấp hoặc MMF + GC** (khởi đầu pulse methylprednisolon). Không đáp ứng đơn trị: CYC hoặc MMF **+ belimumab**, hoặc **MMF + ức chế calcineurin** (cyclosporin, voclosporin, tacrolimus).
+- **Duy trì:** tấn công bằng MMF (± belimumab hoặc CNI) thì tiếp tục các thuốc này; tấn công bằng CYC (± belimumab) thì **thay CYC bằng MMF hoặc AZA**.
+- Nguy cơ cao suy thận (giảm MLCT, liềm tế bào, hoại tử fibrinoid, viêm kẽ nặng): **CYC liều cao 500–1000 mg/m²/tháng × 6** + pulse methylprednisolon.
+
+| Class III/IV ± V | Phác đồ <small>(tr. 110)</small> |
+|---|---|
+| Tấn công | **Methylprednisolon 500–1000 mg/ngày TM × 1–3 ngày** → prednisolon **0,3–0,5 mg/kg/ngày**, giảm về **≤ 5 mg/ngày trong 3–6 tháng** |
+| Ức chế miễn dịch | CYC liều cao **500–1000 mg/m² mỗi tháng × 6**; hoặc CYC liều thấp **500 mg mỗi 2 tuần × 6 liều**; hoặc **MMF 2–3 g/ngày chia 2 lần**. Xem xét thêm belimumab hoặc ức chế calcineurin nếu đáp ứng kém hoặc nặng |
+| Duy trì | **MMF 1–2 g/ngày** hoặc **AZA 1,5–2 mg/kg/ngày**, **≥ 36 tháng** |
+
+[![Sơ đồ 3. Phác đồ điều trị viêm thận lupus](../assets/lupus/so-do-3-viem-than-lupus.png){ .byt-img loading=lazy width=1267 height=1387 }](../assets/lupus/so-do-3-viem-than-lupus.png){ target=_blank }
+
+<small>Sơ đồ 3 (tr. 111). Mục tiêu protein niệu: giảm ≥ 25% sau 3 tháng; giảm ≥ 50% và < 3 g/ngày sau 6 tháng; < 0,5–0,7 g/ngày sau 12–24 tháng (MLCT trong khoảng 10% so với mức cơ bản).</small>
+
+### SLE có hội chứng kháng phospholipid <small>(tr. 111)</small>
+
+- APS huyết khối: **kháng vitamin K lâu dài** sau biến cố huyết khối tĩnh mạch, động mạch hoặc không có yếu tố kích thích đầu tiên.
+- SLE không có APS nhưng **hồ sơ aPL nguy cơ cao**: cân nhắc **aspirin 75–100 mg/ngày**.
+
+### Điều trị bổ trợ <small>(tr. 111–112)</small>
+
+- Mọi bệnh nhân dùng **prednison ≥ 7,5 mg/ngày > 3 tháng** có nguy cơ loãng xương: bổ sung **calci nguyên tố 1000–1200 mg/ngày** (kể cả khẩu phần ăn); có thể calci carbonat hoặc citrat 500–600 mg/lần × 2 lần/ngày.
+- **Vitamin D3 800–1000 IU/ngày**; thiếu (25(OH)D < 20 ng/mL): **2000 IU/ngày × 8 tuần** rồi duy trì. Đo 25(OH)D mỗi 3–6 tháng.
+
+## 5. Quản lý, theo dõi và phòng bệnh <small>(tr. 112–113)</small>
+
+**Theo dõi mỗi 1–3 tháng:**
+
+- Công thức máu, máu lắng, CRP; chức năng gan thận, albumin, điện giải, glucose, lipid; men tim, pro-BNP nếu tổn thương tim.
+- **Nước tiểu:** tổng phân tích, protein 24h hoặc protein/creatinin.
+- Miễn dịch **mỗi 3–6 tháng**: ANA, anti-dsDNA, C3, C4, aPL (aCL, LA, anti-β2GP1) theo chỉ định.
+- Hình ảnh khi nghi tổn thương nội tạng; tác dụng phụ của corticoid và ức chế miễn dịch; **tầm soát ung thư** (tuyến giáp, vú, cổ tử cung, tiêu hóa, phổi).
+
+**Phòng bệnh:**
+
+- **Tránh nắng**, kem chống nắng, áo dài tay, mũ rộng vành.
+- Nghỉ ngơi hợp lý, tập nhẹ nhàng; hạn chế muối, đường khi dùng corticoid liều cao.
+- **Tiêm vắc xin bất hoạt trước khi dùng ức chế miễn dịch** (cúm, phế cầu, viêm gan B…); **tránh vắc xin sống**.
+- Phụ nữ tuổi sinh sản: **tư vấn trước khi mang thai**, theo dõi sát trong thai kỳ. Theo dõi lâu dài tại cơ sở chuyên khoa.
+
+## Nguồn và văn bản gốc
+
+<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span>
+
+**Nguồn:** bài "Lupus ban đỏ hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
+
+[Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
+
+!!! note "Về số trang"
+    Đối chiếu với file PDF QĐ 3592/QĐ-BYT (244 trang). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang in trên tài liệu; trong file PDF, cộng thêm 11. Ba sơ đồ là hình gốc cắt từ tr. 106, 109, 111. Văn bản đánh số mục điều trị không liền mạch (mục 5 rồi 4.3); bài đánh số lại.
