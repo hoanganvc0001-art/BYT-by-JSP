@@ -991,6 +991,19 @@
     "Nhiễm Herpes simplex sinh dục": da-lieu/herpes-sinh-duc.md
     "Bệnh do Chlamydia trachomatis": da-lieu/chlamydia.md
     "Bệnh sùi mào gà": da-lieu/sui-mao-ga.md
+    "Ung thư biểu mô tế bào đáy": da-lieu/ung-thu-te-bao-day.md
+    "Ung thư biểu mô tế bào vảy": da-lieu/ung-thu-te-bao-vay.md
+    "Ung thư tế bào hắc tố": da-lieu/ung-thu-hac-to.md
+    "Bệnh Paget": da-lieu/paget.md
+    "U ống tuyến mồ hôi": da-lieu/u-ong-tuyen-mo-hoi.md
+    "Bớt hắc tố bẩm sinh": da-lieu/bot-hac-to-bam-sinh.md
+    "Bớt sùi thượng bì": da-lieu/bot-sui-thuong-bi.md
+    "U lympho b ở da": da-lieu/u-lympho-b-o-da.md
+    "U lympho t ở da": da-lieu/u-lympho-t-o-da.md
+    "U mạch máu trẻ em": da-lieu/u-mach-mau-tre-em.md
+    "Bớt rượu vang": da-lieu/bot-ruou-vang.md
+    "U mạch sừng hóa": da-lieu/u-mach-sung-hoa.md
+    "Bệnh sarcoidose": da-lieu/sarcoidose.md
   ngay: 06/12/2023
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
   ck: Da liễu
@@ -1051,20 +1064,20 @@
     - "Nhiễm Herpes simplex sinh dục | HSV-2 genital herpes aciclovir"
     - "Bệnh do Chlamydia trachomatis | hột xoài LGV azithromycin doxycyclin"
     - "Bệnh sùi mào gà | HPV genital warts condyloma"
-    - "Ung thư biểu mô tế bào đáy"
-    - "Ung thư biểu mô tế bào vảy"
-    - "Ung thư tế bào hắc tố"
+    - "Ung thư biểu mô tế bào đáy | BCC ung thu da te bao day"
+    - "Ung thư biểu mô tế bào vảy | SCC ung thu da te bao vay gai"
+    - "Ung thư tế bào hắc tố | melanoma u hac to ac tinh"
     - "Ung thư biểu mô tế bào vảy dương vật"
-    - "Bệnh Paget"
-    - "U ống tuyến mồ hôi"
-    - "Bớt hắc tố bẩm sinh"
-    - "Bớt sùi thượng bì"
-    - "U lympho b ở da"
-    - "U lympho t ở da"
-    - "U mạch máu trẻ em"
-    - "Bớt rượu vang"
-    - "U mạch sừng hóa"
-    - "Bệnh sarcoidose"
+    - "Bệnh Paget | Paget vu ngoai vu"
+    - "U ống tuyến mồ hôi | syringoma"
+    - "Bớt hắc tố bẩm sinh | not ruoi bam sinh nevus"
+    - "Bớt sùi thượng bì | epidermal nevus"
+    - "U lympho b ở da | lymphoma B da"
+    - "U lympho t ở da | mycosis fungoides Sezary lymphoma T da"
+    - "U mạch máu trẻ em | hemangioma u mau propranolol"
+    - "Bớt rượu vang | port wine stain Sturge Weber"
+    - "U mạch sừng hóa | angiokeratoma Fabry"
+    - "Bệnh sarcoidose | sarcoidosis sarcoid Lofgren"
     - "Dày sừng lòng bàn tay, bàn chân di truyền"
     - "Ly thượng bì bọng nước bẩm sinh"
     - "Bệnh khô da sắc tố"
