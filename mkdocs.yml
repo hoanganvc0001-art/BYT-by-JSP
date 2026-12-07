@@ -54,10 +54,12 @@ plugins:
       lang: en
 hooks:
   - hooks/gen.py
+  - hooks/xuat_pdf.py
 extra_css:
   - stylesheets/extra.css
 extra_javascript:
   - javascripts/tra-cuu.js
+  - javascripts/xuat-qr.js
   - javascripts/thanh-tim.js
   - javascripts/len-dau.js
   - javascripts/co-chu.js
