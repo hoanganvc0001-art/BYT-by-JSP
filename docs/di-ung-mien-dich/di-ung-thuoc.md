@@ -4,6 +4,9 @@ title: Dị ứng thuốc
 
 # Dị ứng thuốc
 
+!!! warning "Bài gộp từ 2 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Mục 7–8 trích bài "DRESS" và "Hội chứng Stevens–Johnson và hoại tử thượng bì nhiễm độc" của **QĐ 4416/QĐ-BYT (06/12/2023)** về Da liễu. **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 4416, tr. …)" là của QĐ 4416; còn lại là của QĐ 3592.
+
 !!! tomtat "Tóm tắt 30 giây"
     - Dị ứng thuốc chiếm **5–10%** phản ứng có hại do thuốc. **Nhanh** (thường ≤ 1 giờ, hiếm khi đến 6 giờ): mày đay, phù mạch, co thắt phế quản, phản vệ. **Chậm** (ngày đến tuần): ban dát sẩn, DRESS, AGEP, SJS/TEN <small>(tr. 1, 3)</small>.
     - **Thời gian điển hình:** ban dát sẩn 4–14 ngày; AGEP 1–12 ngày; **SJS/TEN 4–28 ngày**; **DRESS 2–8 tuần** sau phơi nhiễm <small>(tr. 4)</small>.
@@ -326,11 +329,91 @@ Chẩn đoán chủ yếu dựa vào lâm sàng: ban da, **hồng ban hình bia 
 
 Giáo dục sử dụng thuốc an toàn; quản lý xuất nhập khẩu, sản xuất, kinh doanh thuốc; cập nhật thông tin tác dụng không mong muốn cho bác sĩ, dược sĩ.
 
+## 7. DRESS theo QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 195–199)</small>
+
+### Lâm sàng, cận lâm sàng
+
+- Khởi đầu chậm **2–8 tuần** sau dùng thuốc (vài giờ–ngày nếu dùng lại); có thể tái phát lâu sau ngừng thuốc. Hầu hết ở người lớn.
+- Thuốc: **allopurinol** (liên quan chặt **HLA-B\*58:01**, nhất là người châu Á), chống động kinh (carbamazepin, phenobarbital, oxcarbazepin, phenytoin), sulfonamid (dapson, cotrimoxazol), minocyclin, vancomycin, piperacillin/tazobactam. **HHV-6, HHV-7, EBV** là yếu tố kích hoạt.
+- Da: ban dạng sởi bắt đầu ở mặt, cổ, chi trên rồi lan tỏa, thường **> 50% diện tích**, đối xứng; dạng sẩn phù, đỏ da bong vảy, **dạng hồng ban đa dạng (tiên lượng kém, hay kèm tổn thương gan nặng)**; **phù giữa mặt** đối xứng, dai dẳng.
+- Niêm mạc nhẹ ở ~50% (thường 1 vị trí, miệng – họng); ≥ 2 niêm mạc 15%.
+- **Sốt > 90%**, thường có trước ban; tổn thương nội tạng **85–96%** (≥ 2 cơ quan 50–60%): hạch 30–60%, máu, **gan 75%**, thận 10–30%, tim, phổi 5–25%.
+- Xét nghiệm: công thức máu (tăng bạch cầu, ái toan, lympho không điển hình), gan thận, nước tiểu, **PCR/huyết thanh HHV-6, HHV-7, CMV, EBV**; tìm thuốc: **chuyển dạng lympho bào** (in vitro) giá trị hơn test áp, test lẩy da, nội bì; loại trừ: ANA, cấy máu, viêm gan A, B, C, *Chlamydia*, *Mycoplasma*.
+
+### Chẩn đoán <small>(QĐ 4416, tr. 196–198)</small>
+
+- **Tiêu chuẩn Nhật Bản (7):** dát sẩn sau dùng thuốc > 3 tuần; kéo dài dù đã ngừng thuốc; sốt > 38 °C; ALT > 100 UI/l (hoặc tổn thương cơ quan khác như thận); bất thường bạch cầu (≥ 1: > 11 G/l, lympho không điển hình > 5%, ái toan > 1,5 G/l); hạch to; tái hoạt HHV-6. **Điển hình: 7/7; không điển hình: 5/7.**
+- **RegiSCAR:** < 2 loại trừ; 2–3 có thể; 4–5 rất có khả năng; **> 5 xác định** (bảng điểm như mục 3 ở trên).
+- **Mức độ:** **không nghiêm trọng** (không tổn thương nội tạng, hoặc gan dưới ngưỡng DILI hay DILI nhẹ, hoặc thận độ 1); **nghiêm trọng** (DILI từ vừa trở lên, thận từ độ 2, tim phổi hoặc cơ quan khác).
+
+| Thận | Creatinin | Nước tiểu |
+|---|---|---|
+| Độ 1 | Tăng 1,5–1,9 lần nền hoặc ≥ 26,5 µmol/l | < 0,5 ml/kg/h × 6–12 h |
+| Độ 2 | Tăng 2–2,9 lần | < 0,5 ml/kg/h ≥ 12 h |
+| Độ 3 | Tăng ≥ 3 lần hoặc ≥ 353,6 µmol/l | < 0,3 ml/kg/h ≥ 24 h hoặc vô niệu ≥ 12 h |
+
+- **DILI:** ALT ≥ 5 lần hoặc ALP ≥ 2 lần giới hạn trên. Nhẹ: bilirubin < 2 lần; trung bình: bilirubin ≥ 2 lần hoặc có viêm gan lâm sàng; nặng: thêm INR ≥ 1,5, cổ chướng, bệnh não gan hoặc tổn thương cơ quan khác; rất nặng: phải ghép gan.
+- Phân biệt: SJS/TEN, AGEP, nhiễm khuẩn, nhiễm virus (CMV, EBV, viêm gan), hội chứng tăng bạch cầu ái toan, u lympho T ở da, Sézary, bệnh mô liên kết.
+
+### Điều trị <small>(QĐ 4416, tr. 198–199)</small>
+
+- **Ngừng ngay thuốc nghi ngờ**, hạn chế dùng nhiều thuốc (**phản ứng chéo hay gặp, nhất là nhóm chống động kinh**).
+- **Không nghiêm trọng:** corticoid bôi mạnh hoặc vừa (clobetasol, betamethason); theo dõi lâm sàng mỗi 24 giờ, xét nghiệm mỗi 48–72 giờ.
+- **Nghiêm trọng:** **prednisolon 0,5–2 mg/kg/ngày** đến khi cải thiện, rồi **giảm dần trong 6–12 tuần**; tái phát khi giảm thì quay lại liều gần nhất, giảm chậm hơn. Chống chỉ định hoặc không đáp ứng: **cyclosporin 4–5 mg/kg/ngày × 5–7 ngày**, giảm 50 mg/tuần, thường khoảng 6 tuần; hoặc IVIG.
+- Tái hoạt virus gây biến chứng nặng (viêm não, viêm trợt đại tràng nặng): **ganciclovir, valganciclovir ≥ 1 tuần**, đo tải lượng hằng tuần đến khi âm tính 2 lần liên tiếp.
+- Hỗ trợ: hạ sốt, nước điện giải, giảm ngứa, chống nhiễm khuẩn, chăm sóc da, niêm mạc.
+- **Phòng bệnh:** tránh thuốc không cần thiết; tránh thuốc theo HLA: allopurinol với HLA-B\*58:01, carbamazepin với HLA-A\*31:01, phenytoin và lamotrigin với HLA-A\*24:02.
+
+!!! note "Ghi chú về văn bản gốc và khác biệt"
+    - QĐ 4416 ghi IVIG "2g/kg/ngày trong 5 ngày" <small>(QĐ 4416, tr. 199)</small>; QĐ 3592 ghi **IVIg 2 g/kg trong 3–5 ngày** (tổng liều). Theo QĐ 3592.
+    - Corticoid DRESS nặng: QĐ 4416 **0,5–2 mg/kg/ngày, giảm trong 6–12 tuần**; QĐ 3592 **0,8–1 mg/kg/ngày × 2–3 tuần, giảm trong 4–6 tuần**.
+    - Văn bản ghi "carbamazepin với HLA 31:01" (thiếu tên locus) <small>(QĐ 4416, tr. 199)</small>.
+
+## 8. SJS/TEN theo QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 204–208)</small>
+
+### Phân loại, nguyên nhân
+
+| Thể | Diện tích bong da |
+|---|---|
+| SJS | **< 10%** |
+| Ranh giới SJS–TEN | **10–30%** |
+| TEN | **> 30%** |
+
+- Nam/nữ 2:1, hay gặp 25–47 tuổi, có khi từ 3 tháng tuổi; tuổi càng cao nguy cơ càng lớn.
+- Thuốc: **allopurinol**; carbamazepin, phenytoin, phenobarbital; NSAID; **sulfamid (nhất là sulfamid chậm)**; beta-lactam, cyclin, quinolon; kháng virus, haloperidol, thuốc kháng lao; **thuốc Đông y**. Nhiễm *Mycoplasma pneumoniae*; vắc xin, huyết thanh; thải ghép; liệu pháp ánh sáng. HLA-B\*15:02, B\*58:01 tăng nguy cơ TEN.
+
+### Lâm sàng, cận lâm sàng <small>(QĐ 4416, tr. 205–206)</small>
+
+- Dát đỏ sẫm → mụn nước, bọng nước nông, nhăn, trợt hoại tử, **bia bắn không điển hình**, **không ngứa**; bong từng mảng lớn để lại nền đỏ tím; **Nikolsky (+)**; bắt đầu ở mặt, ngực, lan nhanh cả lòng bàn tay chân.
+- Niêm mạc **> 90%**; SJS có tổn thương **≥ 2 hốc tự nhiên**: miệng, sinh dục (hay nhất); họng, thanh quản (chít hẹp), tiêu hóa (xuất huyết); **mắt** (viêm dính kết mạc, loét giác mạc, mù lòa); mũi.
+- Toàn thân: sốt, mệt, đau khớp, nôn, tiêu chảy; nặng: sốt 39–40 °C, tổn thương nội tạng, rối loạn nước điện giải, li bì, hôn mê. Tiến triển 2–4 tuần; **tử vong ~5%**.
+- Xét nghiệm: công thức máu, CRP, điện giải, gan, thận, đường máu, ure; sinh thiết da; cấy máu, cấy tổn thương; **khí máu (bicarbonat)**; định type HLA khi cần.
+- Chẩn đoán: tiền sử thuốc nghi ngờ + lâm sàng điển hình + Nikolsky (+). Phân biệt: SSSS, hồng ban đa dạng, pemphigus thông thường, DRESS, đỏ da toàn thân.
+
+**SCORTEN** (mỗi tiêu chí 1 điểm) <small>(QĐ 4416, tr. 206–207)</small>: tuổi > 40; nhịp tim > 120/phút; bệnh ác tính; bong tách thượng bì > 10%; BUN > 28 mg/dl (ure > 10 mmol/l); glucose > 252 mg/dl (14 mmol/l); bicarbonat < 20 mEq/l.
+
+| SCORTEN | 0–1 | 2 | 3 | 4 | ≥ 5 |
+|---|---|---|---|---|---|
+| Tử vong (Bastuji) | 3,2% | ≥ 12,1% | ≥ 35,3% | ≥ 58,3% | 90% |
+
+### Điều trị <small>(QĐ 4416, tr. 207–208)</small>
+
+- **Nội trú, phòng vô khuẩn** có phương tiện hồi sức; **dừng ngay thuốc nghi ngờ**; hạn chế tối đa thuốc.
+- Hỗ trợ: ăn lỏng, giàu đạm (sữa, cháo), qua sonde nếu cần; truyền đạm, plasma tươi; nước điện giải; kháng sinh khi nghi nhiễm khuẩn.
+- Tại chỗ: rửa NaCl 0,9%, thuốc tím loãng, gạc ẩm, gạc tẩm kháng sinh hoặc vaselin; niêm mạc: NaCl 0,9%; **mắt: đánh giá sớm**, mỡ kháng sinh, dầu vitamin A, **bóc tách mi** tránh dính mi, mù lòa.
+- Toàn thân (chưa thống nhất), giai đoạn cấp dùng một trong: **cyclosporin 3–5 mg/kg/ngày trong 24–48 giờ đầu × 10–14 ngày**; **prednisolon 1–2 mg/kg** (có khi 4 mg/kg) hoặc **100–250 mg TM × 3–4 ngày đầu**, giảm nhanh khi cải thiện; **IVIG 2–4 g/kg trong 2–5 ngày**; khác: infliximab, etanercept, lọc huyết tương.
+- Phòng bệnh: thẻ dị ứng thuốc, không dùng lại thuốc nghi ngờ; tránh thuốc ở người có HLA đặc hiệu.
+
+!!! note "Khác biệt QĐ 4416 so với QĐ 3592"
+    IVIG: QĐ 4416 **2–4 g/kg**; QĐ 3592 **0,5–4 g/kg**. Corticoid: QĐ 4416 prednisolon 1–2 (đến 4) mg/kg hoặc 100–250 mg TM; QĐ 3592 0,5–2 mg/kg/ngày hoặc pulse methylprednisolon 125–500 mg × 2–4 ngày. Theo QĐ 3592 khi khác nhau. Xem mục 4 ở trên.
+
 ## Nguồn và văn bản gốc
 
 <span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span>
 
 **Nguồn:** bài "Dị ứng thuốc" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 06/12/2026.
+
+**Mục 7–8:** bài "Phản ứng thuốc có tăng bạch cầu ái toan và triệu chứng toàn thân" và "Hội chứng Stevens – Johnson và hoại tử thượng bì nhiễm độc" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số 474 trang; "(QĐ 4416, tr. …)" = trang PDF, trùng số in).
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 

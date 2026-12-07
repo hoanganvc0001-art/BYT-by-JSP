@@ -4,6 +4,9 @@ title: Mày đay – phù Quincke
 
 # Mày đay – phù Quincke
 
+!!! warning "Bài gộp từ 2 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Bệnh mày đay" của **QĐ 4416/QĐ-BYT (06/12/2023)** về Da liễu: nghiệm pháp kích thích, mày đay cảm ứng, phác đồ da liễu (mục "QĐ 4416" trong phần chẩn đoán và điều trị). **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 4416, tr. …)" là của QĐ 4416; còn lại là của QĐ 3592.
+
 !!! tomtat "Tóm tắt 30 giây"
     - **Mày đay:** sẩn phù ngứa, viền đỏ, mỗi nốt **tự mất trong 24 giờ** (thường vài giờ, ít khi > 8 giờ). **Phù Quincke (phù mạch):** sưng nề hạ bì, dưới da, niêm mạc, tồn tại **đến 72 giờ** <small>(tr. 45–46)</small>.
     - Khoảng **50%** mày đay kèm phù Quincke <small>(tr. 46)</small>.
@@ -117,6 +120,23 @@ Xét nghiệm làm **sau khi hỏi bệnh và khám kỹ**, cá thể hóa từn
 
 Dấu hiệu thực thể của hai nhóm mạn tính **không khác nhau**.
 
+### Nghiệm pháp và mày đay cảm ứng theo QĐ 4416/2023 <small>(QĐ 4416, tr. 213–215)</small>
+
+| Loại | Nghiệm pháp, đặc điểm |
+|---|---|
+| Do lạnh | **Test cục đá** (nước lạnh, đá); có thể kèm đau đầu, hạ huyết áp, ngất, khó thở khi tiếp xúc lạnh toàn thân |
+| Do áp lực | Que **0,2–1,5 kg/cm²** đặt ở đùi hoặc lưng 10–20 phút, hoặc túi cát **6,8 kg** đeo vai 15 phút tư thế ngồi; sẩn phù sau **3–12 giờ** |
+| Do nhiệt | Bồn tắm nóng; hay liên quan nghề (lò than, lò gạch) |
+| Do ánh sáng | Chiếu tia cực tím và ánh sáng nhìn thấy các bước sóng |
+| **Chứng vẽ nổi** | Vạch lên da, sẩn phù trong 5–15 phút, mất sau 30 phút; 2–4% dân số |
+| Phù mạch rung động | Kích thích rung 1–5 phút; nghề làm đường, lái xe, thợ khoan |
+| Do nước | Áo ướt ở cẳng tay 15–20 phút; sẩn nhỏ đều; liên quan khô da người già, đa hồng cầu, Hodgkin, tăng bạch cầu ái toan |
+| **Cholinergic** | Tập thể dục hoặc tắm nóng 15–20 phút; sẩn **1–2 mm**; người trẻ 10–20 tuổi |
+| Tiếp xúc | Test lẩy da, test áp; hay do **latex** |
+
+- Xét nghiệm cơ bản (QĐ 4416): công thức máu, sinh hóa, máu lắng; IgE, test dị nguyên; nội soi dạ dày, test *H. pylori* khi có viêm loét; tìm ký sinh trùng; hormon tuyến giáp; tự kháng thể.
+- Phân biệt (QĐ 4416): bệnh tế bào mast, viêm da cơ địa, pemphigoid giai đoạn sẩn ngứa, sẩn ngứa ở phụ nữ có thai, phát ban do thuốc, hồng ban đa dạng, lupus, **mày đay viêm mạch**.
+
 ### Tiếp cận chẩn đoán sẩn phù và phù mạch <small>(tr. 48)</small>
 
 [![Sơ đồ 1. Lưu đồ tiếp cận chẩn đoán các bệnh lý có triệu chứng sẩn phù và phù mạch](../assets/may-day/so-do-1-tiep-can.png){ .byt-img loading=lazy width=1221 height=694 }](../assets/may-day/so-do-1-tiep-can.png){ target=_blank }
@@ -187,6 +207,29 @@ Bước 1–2: cân nhắc tham khảo ý kiến chuyên khoa. Bước 3–4: n�
 | **Có thai, cho con bú** | Kháng H1: **loratadine, cetirizine, desloratadine** (thận trọng khi tăng liều). **Omalizumab: an toàn.** Ciclosporin: không gây quái thai nhưng độc phôi ở động vật, liên quan sinh non, nhẹ cân |
 | **Trẻ em** | Kháng H1 thế hệ 2 đã chứng minh an toàn: bilastine, cetirizine, desloratadine, fexofenadine, levocetirizine, loratadine, rupatadine; chỉnh theo tuổi, cân nặng |
 
+### Phác đồ QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 215–217)</small>
+
+**Mày đay cấp**
+
+- **Nhập viện** khi phù mạch ở lưỡi hoặc đau bụng.
+- **Nặng** (**≥ 50 sẩn phù/24 giờ** và/hoặc phù mạch): kháng histamin **2–4 liều chuẩn × 10 ngày** + methylprednisolon người lớn **16–32 mg/ngày**, trẻ ≤ 12 tuổi **0,5–1 mg/kg/ngày** × **5 ngày**.
+- Thông thường: kháng histamin liều chuẩn trong 10 ngày.
+
+**Mày đay mạn**
+
+[![Phác đồ điều trị mày đay mạn tính (QĐ 4416)](../assets/da-lieu/may-day-man-so-do.png){ .byt-img loading=lazy width=900 height=804 }](../assets/da-lieu/may-day-man-so-do.png){ target=_blank }
+<small>Hình 1. Phác đồ điều trị mày đay mạn tính, hình gốc (QĐ 4416, tr. 217)</small>
+
+- **Thứ nhất:** kháng H1 thế hệ 2 liều chuẩn, dùng **hằng ngày**; sau 2–4 tuần không đáp ứng, tăng đến **4 lần**; kiểm soát được thì duy trì vài tuần đến 1 tháng (mạn tính lâu hơn). **Phối hợp 2 kháng H1 không có lợi hơn** 1 loại.
+- **Thứ hai:** **omalizumab 150–300 mg tiêm dưới da mỗi 4 tuần** khi không đáp ứng kháng H1 gấp 4 lần sau 2–4 tuần.
+- **Thứ ba:** **cyclosporin 3–5 mg/kg/ngày** khi không đáp ứng kháng H1 và omalizumab (trong 6 tháng).
+- Khác: montelukast ít tác dụng (đồng thuận 2017); corticoid ngắn ngày **0,3–0,5 mg/kg × 10–14 ngày** khi nặng, không dùng kéo dài.
+- Có thai, cho con bú: **cetirizin là lựa chọn hàng đầu**. Hỗ trợ: dưỡng ẩm, bột talc; hạ sốt, kháng sinh khi mày đay nhiễm khuẩn.
+
+!!! note "Khác biệt và ghi chú"
+    - Sơ đồ QĐ 4416 ghi omalizumab **300 mg/tháng (có thể tăng tối đa 600 mg mỗi 2 tuần)** và cyclosporin **3,5–5 mg/kg/ngày**, trong khi phần chữ ghi **150–300 mg mỗi 4 tuần** và **3–5 mg/kg/ngày** <small>(QĐ 4416, tr. 216–217)</small>.
+    - Cyclosporin: QĐ 3592 **2–4 mg/kg/24 giờ**. Theo QĐ 3592 (mới hơn) khi khác nhau.
+
 ## 6. Theo dõi và tiên lượng
 
 ### Theo dõi <small>(tr. 51)</small>
@@ -210,6 +253,8 @@ Lâm sàng; tác dụng phụ thuốc; **bạch cầu ái toan**; IgE đặc hi�
 <span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span>
 
 **Nguồn:** bài "Mày đay – phù Quincke" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 06/12/2026.
+
+**Nguồn bổ sung:** bài "Bệnh mày đay" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số 474 trang; "(QĐ 4416, tr. …)" = trang PDF, trùng số in; bài ở tr. 212–217).
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 
