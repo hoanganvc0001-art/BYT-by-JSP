@@ -91,6 +91,11 @@
   benh: ["Bệnh do vi rút Nipah | Nipah"]
 - so: 5642/QĐ-BYT
   chi_tiet_map:
+    "Viêm não do vi rút Herpes simplex": truyen-nhiem/viem-nao-herpes.md
+    "Sốt rét kháng thuốc": truyen-nhiem/sot-ret-khang-thuoc.md
+    "Viêm màng não tăng bạch cầu ái toan": truyen-nhiem/viem-mang-nao-ai-toan.md
+    "Nhiễm trùng da và mô mềm": truyen-nhiem/nhiem-trung-da-mo-mem.md
+    "Dịch hạch": truyen-nhiem/dich-hach.md
     "Viêm màng não nhiễm khuẩn": truyen-nhiem/viem-mang-nao-nhiem-khuan.md
     "Uốn ván": truyen-nhiem/uon-van.md
     "Sốt mò": truyen-nhiem/sot-mo.md
