@@ -69,6 +69,12 @@
 .md-typeset small{font-size:.72em;color:var(--md-default-fg-color--light);font-weight:400;white-space:nowrap}
 .md-typeset h2 small,.md-typeset h3 small{font-size:.6em}
 .md-typeset small.byt-cap{white-space:normal}
+.md-typeset small.pd-dai{white-space:normal}
+/* Chống tràn ngang trên điện thoại (iPhone thu nhỏ cả trang nếu có phần tử rộng hơn màn hình) */
+.md-typeset{overflow-wrap:break-word}
+.md-typeset img{max-width:100%;height:auto}
+.md-typeset pre,.md-typeset code{white-space:pre-wrap;overflow-wrap:anywhere}
+.md-container{overflow-x:clip}
 
 /* Mục lục đầu bài */
 .md-typeset .pd-toc{background:#E6F1FB;border:1px solid #85B7EB;border-radius:10px;padding:.6rem .9rem .5rem;margin:.6rem 0 1.2rem}
