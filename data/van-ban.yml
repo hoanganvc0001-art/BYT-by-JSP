@@ -577,6 +577,7 @@
     - "Ghép tế bào gốc tự thân | ghép tủy"
     - "Ghép tế bào gốc đồng loài | ghép tủy"
   chi_tiet_map:
+    "Ghép tế bào gốc đồng loài": huyet-hoc/ghep-te-bao-goc-dong-loai.md
     "Ghép tế bào gốc tự thân": huyet-hoc/ghep-te-bao-goc-tu-than.md
     "Xử trí tai biến truyền máu": huyet-hoc/xu-tri-tai-bien-truyen-mau.md
     "Gạn tách thành phần máu trong điều trị": huyet-hoc/gan-tach-thanh-phan-mau.md
