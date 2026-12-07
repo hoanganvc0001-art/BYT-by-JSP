@@ -2178,12 +2178,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/benh-waldenstrom/",
 "ten": "Bệnh Waldenström",
 "kw": [
 "macroglobulinemia"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2192,13 +2192,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/da-u-tuy-xuong/",
 "ten": "Đa u tủy xương",
 "kw": [
 "multiple myeloma",
 "đa u tủy"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2207,12 +2207,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/u-plasmo-don-doc/",
 "ten": "U plasma đơn độc",
 "kw": [
 "plasmacytoma"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2221,12 +2221,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/chi-dinh-su-dung-mau/",
 "ten": "Chỉ định sử dụng máu và chế phẩm máu",
 "kw": [
 "truyền máu"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2235,12 +2235,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/gan-tach-thanh-phan-mau/",
 "ten": "Gạn tách thành phần máu trong điều trị",
 "kw": [
 "apheresis"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2249,12 +2249,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/xu-tri-tai-bien-truyen-mau/",
 "ten": "Xử trí tai biến truyền máu",
 "kw": [
 "phản ứng truyền máu"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -2263,12 +2263,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/ghep-te-bao-goc-tu-than/",
 "ten": "Ghép tế bào gốc tự thân",
 "kw": [
 "ghép tủy"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
