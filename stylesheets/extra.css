@@ -468,3 +468,25 @@ body:has(.pd-home) .md-content__inner::before { display:none; }
 [data-md-color-scheme="slate"] .pd-mine-i + .pd-mine-i { border-top-color:#1C3654; }
 [data-md-color-scheme="slate"] .pd-off-card b { color:#E3EEF9; }
 [data-md-color-scheme="slate"] .pd-mine-h, [data-md-color-scheme="slate"] .pd-off-card span:not(.pd-off-dot), [data-md-color-scheme="slate"] .pd-mine-ck { color:#8FB2D6; }
+
+/* Nút Mã QR + hộp thẻ QR (xuat_pdf.py, xuat-qr.js) */
+.pd-xuat{margin:.2rem 0 .6rem}
+.md-typeset .pd-h1row{display:flex;align-items:flex-start;justify-content:space-between;gap:.6rem}
+.md-typeset .pd-h1row h1{margin-bottom:.6em}
+.pd-xuat{flex:none;margin-top:.35rem}
+.pd-qr-mo{display:inline-flex;align-items:center;gap:.3rem;border:1px solid #CFE2F5;background:#fff;color:#185FA5;border-radius:999px;padding:.2rem .7rem;font-size:.68rem;font-weight:600;cursor:pointer;min-height:30px}
+.pd-qr-mo svg{width:15px;height:15px;fill:currentColor}
+[data-md-color-scheme="slate"] .pd-qr-mo{background:#13263D;border-color:#24456A;color:#A9C9EA}
+.pd-qr-hop{border:none;border-radius:14px;padding:1rem;max-width:95vw}
+.pd-qr-hop::backdrop{background:rgba(4,44,83,.55)}
+.pd-qr-noi{display:flex;flex-direction:column;align-items:center;gap:.6rem}
+.pd-qr-noi svg.pd-qr-the{width:min(320px,80vw);height:auto}
+.pd-qr-nut{display:flex;flex-wrap:wrap;gap:.4rem;justify-content:center}
+.md-typeset .pd-qr-b{display:inline-block;border:1px solid #85B7EB;background:#fff;color:#185FA5;border-radius:8px;padding:.45em 1.1em;font-size:.72rem;font-weight:600;cursor:pointer;text-decoration:none}
+.md-typeset .pd-qr-b.chinh{background:#042C53;border-color:#042C53;color:#fff}
+.pd-qr-ghi{font-size:.65rem;color:#185FA5;margin:0}
+@media print{.pd-xuat{display:none}}
+/* Ghi nhận biên soạn (chân trang web, cuối bài) */
+.pd-banquyen{font-size:.68rem;color:#8a97a6;margin-top:.15rem;line-height:1.5}
+.pd-banquyen a{color:inherit;text-decoration:underline}
+.md-typeset .pd-bien-soan{font-size:.76rem;color:#6b7a8c;margin-top:1rem;padding-top:.5rem;border-top:1px dashed #CFE2F5}

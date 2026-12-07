@@ -4123,10 +4123,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "truyen-nhiem/nhiem-trung-da-mo-mem/",
 "ten": "Bệnh chốc",
-"kw": [],
-"noi_dung": false
+"kw": [
+"impetigo",
+"choc",
+"chốc lở",
+"vảy tiết mật ong"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4135,10 +4140,17 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "truyen-nhiem/nhiem-trung-da-mo-mem/",
 "ten": "Nhọt, áp xe da",
-"kw": [],
-"noi_dung": false
+"kw": [
+"nhot",
+"furuncle",
+"ap xe da",
+"abscess",
+"hậu bối",
+"đinh râu"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4147,10 +4159,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "truyen-nhiem/nhiem-trung-da-mo-mem/",
 "ten": "Viêm nang lông",
-"kw": [],
-"noi_dung": false
+"kw": [
+"folliculitis",
+"viem nang long"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4159,10 +4174,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/hoi-chung-bong-vay-da-do-tu-cau/",
 "ten": "Hội chứng bong vảy da do tụ cầu",
-"kw": [],
-"noi_dung": false
+"kw": [
+"SSSS",
+"Ritter",
+"bong vay da",
+"staphylococcal scalded skin"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4171,10 +4191,17 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/lao-da/",
 "ten": "Bệnh lao da",
-"kw": [],
-"noi_dung": false
+"kw": [
+"lao da",
+"cutaneous tuberculosis",
+"lupus lao",
+"lao tầng",
+"scrofuloderma",
+"ban lao"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4183,10 +4210,18 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/phong/",
 "ten": "Bệnh phong",
-"kw": [],
-"noi_dung": false
+"kw": [
+"phong",
+"hủi",
+"cùi",
+"leprosy",
+"Hansen",
+"MDT",
+"đa hóa trị liệu"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4195,10 +4230,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/phong/",
 "ten": "Phản ứng phong",
-"kw": [],
-"noi_dung": false
+"kw": [
+"phan ung phong",
+"lepra reaction"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4207,10 +4245,14 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/phong/",
 "ten": "Phản ứng phong loại 1",
-"kw": [],
-"noi_dung": false
+"kw": [
+"phản ứng đảo ngược",
+"reversal reaction",
+"RR"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4219,10 +4261,15 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/phong/",
 "ten": "Phản ứng phong loại 2",
-"kw": [],
-"noi_dung": false
+"kw": [
+"ENL",
+"hồng ban nút do phong",
+"erythema nodosum leprosum",
+"ENLIST"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
