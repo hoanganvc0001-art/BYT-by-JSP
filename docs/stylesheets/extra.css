@@ -275,3 +275,9 @@ body:not(.pd-ts-home) .md-header label[for="__search"] { display:none; }
   .md-header__title { font-size:1.15rem; }
   .md-header__button.md-icon svg { width:1.4rem; height:1.4rem; }
 }
+/* Kết quả tìm kiếm gọn hơn (yêu cầu 07/12/2026): chữ 15,5px, độ đậm vừa, dòng thấp hơn */
+.pd-ts-item { padding:.5rem .9rem; }
+.pd-ts-name { font-size:15.5px; font-weight:500; line-height:1.35; }
+.pd-home #pd-results { gap:.4rem; }
+.pd-home .pd-card { padding:.55rem .9rem; border-radius:10px; }
+.pd-home .pd-card .pd-name { font-size:15.5px; font-weight:500; line-height:1.35; }
