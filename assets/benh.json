@@ -4772,10 +4772,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/viem-da-dau/",
 "ten": "Viêm da dầu",
-"kw": [],
-"noi_dung": false
+"kw": [
+"seborrheic dermatitis gau"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4784,10 +4786,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/vay-phan-hong/",
 "ten": "Vảy phấn hồng",
-"kw": [],
-"noi_dung": false
+"kw": [
+"pityriasis rosea"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4796,10 +4800,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/vay-phan-do-nang-long/",
 "ten": "Vảy phấn đỏ nang lông",
-"kw": [],
-"noi_dung": false
+"kw": [
+"PRP pityriasis rubra pilaris"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4808,10 +4814,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/vay-nen/",
 "ten": "Vảy nến thể thông thường",
-"kw": [],
-"noi_dung": false
+"kw": [
+"psoriasis PASI"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4820,10 +4828,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/vay-nen-the-mu/",
 "ten": "Vảy nến thể mủ",
-"kw": [],
-"noi_dung": false
+"kw": [
+"GPP spesolimab"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4832,10 +4842,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/vay-phan-dang-lichen/",
 "ten": "Vảy phấn dạng lichen",
-"kw": [],
-"noi_dung": false
+"kw": [
+"PLEVA PLC Mucha Habermann"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4844,10 +4856,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/do-da-toan-than/",
 "ten": "Đỏ da toàn thân",
-"kw": [],
-"noi_dung": false
+"kw": [
+"erythroderma"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4856,10 +4870,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/lichen-phang/",
 "ten": "Bệnh lichen phẳng",
-"kw": [],
-"noi_dung": false
+"kw": [
+"lichen planus"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4868,10 +4884,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/giang-mai/",
 "ten": "Bệnh giang mai",
-"kw": [],
-"noi_dung": false
+"kw": [
+"syphilis Treponema RPR TPHA benzathin"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4880,10 +4898,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/trung-roi-am-dao/",
 "ten": "Viêm âm đạo do trùng roi",
-"kw": [],
-"noi_dung": false
+"kw": [
+"Trichomonas trichomoniasis metronidazol"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4892,10 +4912,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/lau/",
 "ten": "Bệnh lậu",
-"kw": [],
-"noi_dung": false
+"kw": [
+"gonorrhea Neisseria ceftriaxon"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4904,10 +4926,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/herpes-sinh-duc/",
 "ten": "Nhiễm Herpes simplex sinh dục",
-"kw": [],
-"noi_dung": false
+"kw": [
+"HSV-2 genital herpes aciclovir"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4916,10 +4940,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/chlamydia/",
 "ten": "Bệnh do Chlamydia trachomatis",
-"kw": [],
-"noi_dung": false
+"kw": [
+"hột xoài LGV azithromycin doxycyclin"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
@@ -4928,10 +4954,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh da liễu",
-"url": "van-ban/4416-qd-byt-2023/",
+"url": "da-lieu/sui-mao-ga/",
 "ten": "Bệnh sùi mào gà",
-"kw": [],
-"noi_dung": false
+"kw": [
+"HPV genital warts condyloma"
+],
+"noi_dung": true
 },
 {
 "so": "4416/QĐ-BYT",
