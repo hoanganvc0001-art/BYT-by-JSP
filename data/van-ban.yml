@@ -577,6 +577,13 @@
     - "Ghép tế bào gốc tự thân | ghép tủy"
     - "Ghép tế bào gốc đồng loài | ghép tủy"
   chi_tiet_map:
+    "Tăng tiểu cầu tiên phát": huyet-hoc/tang-tieu-cau-tien-phat.md
+    "Đa hồng cầu nguyên phát": huyet-hoc/da-hong-cau-nguyen-phat.md
+    "Lơ xê mi tủy-mono mạn": huyet-hoc/lo-xe-mi-tuy-mono-man.md
+    "Lơ xê mi tủy mạn": huyet-hoc/lo-xe-mi-tuy-man.md
+    "Lơ xê mi tủy cấp ở trẻ em": huyet-hoc/lo-xe-mi-tuy-cap-tre-em.md
+    "Lơ xê mi lympho cấp ở trẻ em": huyet-hoc/lo-xe-mi-lympho-cap-tre-em.md
+    "Lơ xê mi cấp": huyet-hoc/lo-xe-mi-cap.md
     "Nhiễm nấm xâm nhập ở bệnh nhân huyết học": truyen-nhiem/nhiem-nam-xam-lan.md
     "Hồi sức huyết học": huyet-hoc/hoi-suc-huyet-hoc.md
     "Sốt giảm bạch cầu hạt": huyet-hoc/sot-giam-bach-cau-hat.md
