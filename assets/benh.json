@@ -2277,12 +2277,115 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/ghep-te-bao-goc-dong-loai/",
 "ten": "Ghép tế bào gốc đồng loài",
 "kw": [
 "ghép tủy"
 ],
-"noi_dung": false
+"noi_dung": true
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "huyet-hoc/chi-dinh-xet-nghiem-te-bao-mo-benh-hoc/",
+"ten": "Chỉ định xét nghiệm tế bào – mô bệnh học cơ quan tạo máu",
+"kw": [
+"tủy đồ",
+"sinh thiết tủy",
+"hạch đồ",
+"huyết đồ"
+],
+"noi_dung": true
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "huyet-hoc/chi-dinh-xet-nghiem-dong-cam-mau/",
+"ten": "Chỉ định xét nghiệm đông cầm máu",
+"kw": [
+"PT",
+"APTT",
+"mix test",
+"D-dimer",
+"TEG",
+"ROTEM",
+"anti Xa"
+],
+"noi_dung": true
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "huyet-hoc/chi-dinh-xet-nghiem-mien-dich-huyet-hoc/",
+"ten": "Chỉ định xét nghiệm miễn dịch huyết học",
+"kw": [
+"HLA",
+"flow cytometry",
+"điện di miễn dịch",
+"MRD"
+],
+"noi_dung": true
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "huyet-hoc/chi-dinh-xet-nghiem-dot-bien-gen-benh-mau-di-truyen/",
+"ten": "Chỉ định xét nghiệm đột biến gen bệnh máu di truyền",
+"kw": [
+"gen thalassemia",
+"gen hemophilia"
+],
+"noi_dung": true
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "huyet-hoc/chi-dinh-xet-nghiem-di-truyen-benh-mau-ac-tinh/",
+"ten": "Chỉ định xét nghiệm di truyền tế bào và sinh học phân tử bệnh máu ác tính",
+"kw": [
+"FISH",
+"BCR-ABL",
+"NST",
+"NGS"
+],
+"noi_dung": true
+},
+{
+"so": "1832/QĐ-BYT",
+"ngay": "01/07/2022",
+"ck": "Huyết học",
+"xm": true,
+"moi": false,
+"van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
+"url": "huyet-hoc/chi-dinh-xet-nghiem-huyet-thanh-hoc-nhom-mau/",
+"ten": "Chỉ định xét nghiệm huyết thanh học nhóm máu",
+"kw": [
+"nhóm máu",
+"Coombs",
+"hòa hợp",
+"kháng thể bất thường"
+],
+"noi_dung": true
 },
 {
 "so": "4984/QĐ-BYT",
