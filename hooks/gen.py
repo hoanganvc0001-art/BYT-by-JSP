@@ -108,6 +108,14 @@ def on_pre_build(config, **kw):
     moi = [{"so": v["so"], "ngay": str(v["ngay"]), "ten": v["ten"], "ck": v["ck"],
             "url": f"van-ban/{v['_slug']}/"} for v in sorted([x for x in data if x["xm"]], key=key, reverse=True)[:8]]
     write(DOCS / "assets" / "moi.json", json.dumps(moi, ensure_ascii=False, indent=0))
+    # Gộp các kết quả cùng trỏ về một bài thành 1 dòng (data/nhom.yml)
+    for g in yaml.safe_load((ROOT / "data" / "nhom.yml").read_text(encoding="utf-8")) or []:
+        same = [x for x in index if not x.get("cu") and x.get("url") == g["url"]]
+        if len(same) > 1:
+            keep = next((x for x in same if x["ten"] == g["ten"]), same[0])
+            keep["kw"] = list(dict.fromkeys(k for x in same for k in [x["ten"]] + x.get("kw", []) if k != g["ten"]))
+            keep["ten"], keep["noi_dung"] = g["ten"], any(x.get("noi_dung") for x in same)
+            index[:] = [x for x in index if x is keep or x not in same]
     write(DOCS / "assets" / "benh.json", json.dumps(index, ensure_ascii=False, indent=0))
 
     # Trang chuyên khoa
@@ -156,7 +164,7 @@ self.addEventListener("fetch", e => {{
   const url = new URL(e.request.url);
   const save = r => {{ if (r.ok) {{ const copy = r.clone(); caches.open(CACHE).then(c => c.put(e.request, copy)); }} return r; }};
   // Trang, CSS, JS, dữ liệu tìm kiếm: lấy bản mới trên mạng trước (tối đa 4 giây), mất mạng mới dùng bản đã lưu.
-  if (e.request.mode === "navigate" || /\.(css|js|json|webmanifest)$/.test(url.pathname)) {{
+  if (e.request.mode === "navigate" || /\\.(css|js|json|webmanifest)$/.test(url.pathname)) {{
     const net = fetch(e.request, {{ cache: "no-cache" }}).then(save);
     const timeout = new Promise(res => setTimeout(res, 4000));
     e.respondWith(Promise.race([net.catch(() => null), timeout.then(() => null)]).then(r => r ||
