@@ -86,7 +86,7 @@
       out += esc(sec.txt.slice(i, en));
       return (st > 0 ? "…" : "") + out + (en < sec.txt.length ? "…" : "");
     }
-    function fullText(toks) {
+    function fullText(toks, shown) {
       if (!secs) { loadSecs(); return "<p class='pd-none'>Đang tìm trong nội dung bài…</p>"; }
       const scored = [];
       for (const sec of secs) {
@@ -103,15 +103,15 @@
       scored.sort((p, q) => q[0] - p[0]);
       const groups = new Map();
       for (const [, sec] of scored) {
+        if (shown && shown.has(sec.a.url)) continue;
         if (!groups.has(sec.a.url) && groups.size >= 15) continue;
         const g = groups.get(sec.a.url) || []; if (g.length < 3) g.push(sec); groups.set(sec.a.url, g);
       }
       if (!groups.size) return "";
-      let html = `<div class="pd-ft-head">Có trong nội dung bài (${groups.size} bài)</div>`;
+      let html = `<div class="pd-ft-head">Bài có nhắc đến "${esc(box.value.trim())}"</div>`;
       for (const [, g] of groups) {
         const a = g[0].a;
-        html += `<div class="pd-ft"><a class="pd-ft-title" href="${a.url}">${a.ten}</a><div class="pd-meta">${a.ck} · ${a.so}</div>` +
-          g.map(sec => `<a class="pd-ft-sec" href="${sec.url}"><b>${esc(sec.ttl)}</b><span>${snippet(sec, toks)}</span></a>`).join("") + "</div>";
+        html += `<a class="pd-card pd-has pd-ft-card" href="${g[0].url}"><div class="pd-name">${a.ten}</div><div class="pd-meta">${a.ck} · ${a.so}</div></a>`;
       }
       return html;
     }
@@ -121,7 +121,8 @@
       const res = data.filter(x => toks.every(t => variants(t).some(v => x._h.includes(v))));
       res.sort((a, b) => (a.cu - b.cu) || (b.noi_dung - a.noi_dung) || (b.moi - a.moi) || (b.xm - a.xm) || a.ten.localeCompare(b.ten, "vi"));
       count.textContent = res.length ? `${res.length} bệnh, văn bản khớp tên` : "";
-      const ft = toks.join("").length >= 3 ? fullText(toks) : "";
+      const shown = new Set(res.map(x => x.url));
+      const ft = toks.join("").length >= 3 ? fullText(toks, shown) : "";
       out.innerHTML = (res.slice(0, 100).map(card).join("") + ft)
         || "<p class='pd-none'>Không tìm thấy. Thử gõ không dấu, viết tắt hoặc triệu chứng (VD: sxh, dka, sốt phát ban).</p>";
     }
@@ -130,5 +131,18 @@
       if (e.key === "/" && document.activeElement !== box) { e.preventDefault(); box.focus(); }
     });
   }
+  // Nút kính lúp trên thanh đầu trang: mở ô tìm tên bài ở trang chủ (không dùng ô tìm toàn văn).
+  document.addEventListener("click", e => {
+    const btn = e.target.closest('label[for="__search"]');
+    if (!btn) return;
+    e.preventDefault(); e.stopPropagation();
+    const q = document.getElementById("pd-q");
+    if (q) { q.focus(); q.scrollIntoView({ block: "center" }); return; }
+    const home = document.querySelector("a.md-logo");
+    location.href = (home ? home.href : "/") + "#tim";
+  }, true);
+  document.addEventListener("DOMContentLoaded", () => {
+    if (location.hash === "#tim") { const q = document.getElementById("pd-q"); if (q) q.focus(); }
+  });
   if (window.document$) document$.subscribe(init); else document.addEventListener("DOMContentLoaded", init);
 })();

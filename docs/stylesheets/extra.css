@@ -221,3 +221,12 @@ body:has(.pd-home)[data-md-color-scheme="slate"] .md-main { background:#0B1726; 
 [data-md-color-scheme="slate"] .pd-ft-sec b { color:#8DC0F2; }
 [data-md-color-scheme="slate"] .pd-ft-sec mark { background:#6B5A12; color:#FFF6CC; }
 [data-md-color-scheme="slate"] .md-typeset:has(.pd-cmp-mark) table:not([class]) td:first-child { color:#DCEBFA; }
+
+/* Kết quả tìm kiếm: chỉ tên bài, chữ lớn dễ đọc (yêu cầu 07/12/2026) */
+.md-search { display:none !important; }
+.pd-home .pd-card { padding:.85rem 1rem; }
+.pd-home .pd-card .pd-name { font-size:1.08rem; line-height:1.35; font-weight:700; }
+.pd-home .pd-card .pd-meta { font-size:.7rem; margin-top:.2rem; }
+.pd-home .pd-card .pd-note { font-size:.68rem; }
+.pd-ft-head { font-size:.72rem; color:#185FA5; margin:1rem 0 .45rem; font-weight:600; }
+.pd-home #pd-results .pd-ft-head { grid-column:1 / -1; }
