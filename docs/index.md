@@ -20,6 +20,9 @@ hide:
 
 <div id="pd-results"></div>
 
+<div id="pd-mine"></div>
+<div id="pd-off"></div>
+
 <div class="pd-foot">
 Trang tra cứu, không thay thế văn bản gốc và đánh giá lâm sàng.<br>
 Cài như app: iPhone (Safari) bấm Chia sẻ → Thêm vào MH chính; Android (Chrome) menu ⋮ → Cài đặt ứng dụng.

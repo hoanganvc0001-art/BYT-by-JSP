@@ -61,6 +61,7 @@ extra_javascript:
   - javascripts/thanh-tim.js
   - javascripts/len-dau.js
   - javascripts/co-chu.js
+  - javascripts/ca-nhan.js
 not_in_nav: |
   /*/*.md
   dong-gop.md

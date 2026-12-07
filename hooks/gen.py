@@ -181,6 +181,9 @@ self.addEventListener("fetch", e => {{
 }});
 """
     (site / "sw.js").write_text(sw, encoding="utf-8")
+    import datetime as _dt
+    ngay = (_dt.datetime.utcnow() + _dt.timedelta(hours=7)).strftime("%d/%m/%Y")
+    (site / "assets" / "offline.json").write_text(json.dumps({"v": version, "ngay": ngay, "urls": urls}, ensure_ascii=False), encoding="utf-8")
 
 
 def on_page_content(html, page, config, files, **kw):
