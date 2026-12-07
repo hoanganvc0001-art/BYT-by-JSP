@@ -225,4 +225,5 @@ CK_NHAN = {
     "ho-hap": ("hh", "Hô hấp"),
     "tim-mach": ("hh", "Tim mạch"),
     "huyet-hoc": ("hh", "Huyết học"),
+    "ky-sinh-trung": ("tn", "Ký sinh trùng"),
 }

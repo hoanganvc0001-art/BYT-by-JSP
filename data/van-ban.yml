@@ -265,8 +265,9 @@
   ngay: 16/05/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá gan lớn
   ck: Ký sinh trùng
-  xm: false
-  benh: ["Sán lá gan lớn | Fasciola"]
+  xm: true
+  chi_tiet: ky-sinh-trung/san-la-gan-lon.md
+  benh: ["Sán lá gan lớn | Fasciola, fascioliasis, triclabendazole, áp xe gan do sán"]
 - so: 1202/QĐ-BYT
   ngay: 16/05/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán dây
@@ -277,20 +278,26 @@
   ngay: 30/05/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng sán dây lợn
   ck: Ký sinh trùng
-  xm: false
-  benh: ["Ấu trùng sán dây lợn | cysticercosis, sán lợn"]
+  thay: ["2270/QĐ-BYT (01/06/2020)"]
+  xm: true
+  chi_tiet: ky-sinh-trung/au-trung-san-day-lon.md
+  benh: ["Ấu trùng sán dây lợn | cysticercosis, sán lợn, sán não, Taenia solium, kén sán"]
 - so: 1384/QĐ-BYT
   ngay: 30/05/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh giun lươn
   ck: Ký sinh trùng
-  xm: false
-  benh: ["Giun lươn | Strongyloides"]
+  thay: ["2139/QĐ-BYT (22/05/2020)"]
+  xm: true
+  chi_tiet: ky-sinh-trung/giun-luon.md
+  benh: ["Giun lươn | Strongyloides, strongyloidiasis, ivermectin"]
 - so: 1385/QĐ-BYT
   ngay: 30/05/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đũa chó/mèo
   ck: Ký sinh trùng
-  xm: false
-  benh: ["Ấu trùng giun đũa chó mèo | Toxocara"]
+  thay: ["2140/QĐ-BYT (22/05/2020)"]
+  xm: true
+  chi_tiet: ky-sinh-trung/au-trung-giun-dua-cho-meo.md
+  benh: ["Ấu trùng giun đũa chó mèo | Toxocara, giun đũa chó, giun đũa mèo, toxocariasis"]
 - so: 1572/QĐ-BYT
   ngay: 17/06/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá ruột nhỏ
@@ -301,14 +308,18 @@
   ngay: 17/06/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh sán lá phổi
   ck: Ký sinh trùng
-  xm: false
-  benh: ["Sán lá phổi | Paragonimus"]
+  thay: ["1450/2004/QĐ-BYT (26/04/2004)"]
+  xm: true
+  chi_tiet: ky-sinh-trung/san-la-phoi.md
+  benh: ["Sán lá phổi | Paragonimus, ho ra máu, cua đá"]
 - so: 1574/QĐ-BYT
   ngay: 17/06/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh ấu trùng giun đầu gai
   ck: Ký sinh trùng
-  xm: false
-  benh: ["Ấu trùng giun đầu gai | Gnathostoma"]
+  thay: ["2157/QĐ-BYT (25/05/2020)"]
+  xm: true
+  chi_tiet: ky-sinh-trung/au-trung-giun-dau-gai.md
+  benh: ["Ấu trùng giun đầu gai | Gnathostoma, giun đầu gai, gnathostomiasis"]
 - so: 1803/QĐ-BYT
   ngay: 30/06/2022
   ten: Hướng dẫn chẩn đoán, điều trị và phòng bệnh viêm da do ấu trùng giun móc chó/mèo ở người
