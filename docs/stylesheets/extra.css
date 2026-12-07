@@ -411,3 +411,23 @@ body:not(.pd-ts-home) .md-header label[for="__search"] { display:none; }
 [data-md-color-scheme="slate"] .pd-ts-box { background:#13263D; border:0; }
 [data-md-color-scheme="slate"] .pd-ts-on .pd-ts-box { box-shadow:0 0 0 3px rgba(20,160,143,.55); }
 .pd-ts-cancel, [data-md-color-scheme="slate"] .pd-ts-cancel { color:#9FD8CE; }
+
+/* ===== Trang chủ mẫu 4: dải navy + nút gợi ý nhanh (07/12/2026) ===== */
+body:has(.pd-home) .md-main__inner { margin-top:0; }
+body:has(.pd-home) .md-content__inner { padding-top:0; margin-top:0; }
+body:has(.pd-home) .md-content__inner::before { display:none; }
+.pd-home { max-width:30rem; }
+.pd-hero { background:#042C53; box-shadow:0 0 0 100vmax #042C53; clip-path:inset(0 -100vmax); padding:1.4rem .4rem 3.4rem; text-align:center; }
+.pd-hero .pd-logo { width:64px; height:64px; box-shadow:0 0 0 2px rgba(159,216,206,.5); }
+.md-typeset .pd-hero h1 { color:#fff; font-size:1.45rem; letter-spacing:-.02em; }
+.md-typeset .pd-hero .pd-sub { color:#BFE3DC; font-size:.74rem; }
+.pd-home .pd-searchbar { background:transparent !important; position:relative !important; top:auto !important; margin-top:-2.3rem; z-index:2; }
+.pd-home #pd-q { border:1px solid #D3E2F1; border-radius:16px; height:56px; box-shadow:0 1px 2px rgba(4,44,83,.06), 0 10px 28px rgba(4,44,83,.10); }
+.pd-chips { display:flex; flex-wrap:wrap; gap:.45rem; justify-content:center; margin:.9rem 0 .3rem; }
+.pd-chips button { background:#fff; border:1px solid #CFE2F5; color:#185FA5; border-radius:999px; padding:.4rem .9rem; font-size:.74rem; font-weight:500; cursor:pointer; min-height:36px; }
+.pd-chips button:active { background:#E3F5F1; border-color:#7CCFC0; color:#0B4F49; }
+.pd-home .pd-hint { display:none; }
+.pd-home:has(#pd-results:not(:empty)) .pd-chips { display:none; }
+[data-md-color-scheme="slate"] .pd-hero { background:#0A2440; box-shadow:0 0 0 100vmax #0A2440; }
+[data-md-color-scheme="slate"] .pd-home #pd-q { border-color:#24456A; }
+[data-md-color-scheme="slate"] .pd-chips button { background:#13263D; border-color:#24456A; color:#A9C9EA; }

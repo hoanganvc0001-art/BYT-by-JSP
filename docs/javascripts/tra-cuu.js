@@ -123,6 +123,9 @@
         || "<p class='pd-none'>Không tìm thấy. Thử gõ không dấu, viết tắt hoặc triệu chứng (VD: sxh, dka, sốt phát ban).</p>";
     }
     box.addEventListener("input", render);
+    document.querySelectorAll(".pd-chips [data-q]").forEach(b => b.addEventListener("click", () => {
+      box.value = b.dataset.q; render(); box.focus();
+    }));
     document.addEventListener("keydown", e => {
       if (e.key === "/" && document.activeElement !== box) { e.preventDefault(); box.focus(); }
     });

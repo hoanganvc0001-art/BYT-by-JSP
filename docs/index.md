@@ -15,6 +15,7 @@ hide:
 <div class="pd-searchbar">
 <input id="pd-q" type="search" placeholder="Tìm tên bệnh, viết tắt…" autocomplete="off" enterkeyhint="search">
 </div>
+<div class="pd-chips" aria-label="Tìm nhanh"><button data-q="sxh">SXH</button><button data-q="sởi">Sởi</button><button data-q="dka">DKA</button><button data-q="sốt rét">Sốt rét</button><button data-q="hiv">HIV</button><button data-q="hen">Hen</button></div>
 <p class="pd-hint" id="pd-count">Gõ không dấu cũng được, ví dụ: sxh, dka, sốt rét</p>
 
 <div id="pd-results"></div>
