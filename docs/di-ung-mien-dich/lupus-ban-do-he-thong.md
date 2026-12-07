@@ -4,6 +4,9 @@ title: Lupus ban đỏ hệ thống
 
 # Lupus ban đỏ hệ thống
 
+!!! warning "Bài gộp từ 2 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Bệnh lupus ban đỏ hệ thống" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp: phần còn giá trị (phân loại thể, sinh thiết, tiến triển, thuốc gây lupus) và phác đồ cũ để đối chiếu. **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)" là của QĐ 361; còn lại là của QĐ 3592.
+
 !!! tomtat "Tóm tắt 30 giây"
     - Bệnh tự miễn, **nữ/nam 9:1**, hay gặp **15–44 tuổi**; tổn thương thận khoảng **30%**, là biến chứng nguy hiểm nhất <small>(tr. 97)</small>.
     - Chẩn đoán dùng 1 trong 3 bộ tiêu chuẩn phân loại: **ACR 1997 (≥ 4/11)**, **SLICC 2012**, **EULAR/ACR 2019** (ANA ≥ 1:80 + **≥ 10 điểm**) <small>(tr. 98–102)</small>.
@@ -43,6 +46,29 @@ title: Lupus ban đỏ hệ thống
 - **Vi sinh:** loại trừ nhiễm trùng, nhất là HIV, viêm gan B, C, E, A, CMV, EBV, HSV.
 - **Nước tiểu:** tổng phân tích, trụ niệu, protein niệu 24 giờ, protein/creatinin niệu.
 - **Hình ảnh và khác:** siêu âm tim, điện tim, X-quang ngực, chức năng hô hấp, CT phổi, siêu âm bụng, MRI sọ não, điện não, soi đáy mắt, sinh thiết da, **sinh thiết thận**. **HRCT** sàng lọc sớm bệnh phổi kẽ khi nghi bệnh mô liên kết hỗn hợp hoặc có Scl-70, SS-A, RNP, Jo-1 (+).
+
+### Bổ sung theo QĐ 361/2014 (Cơ xương khớp)
+
+- Chủ yếu gặp **thể bán cấp**; nữ/nam 9:1, chủ yếu **20–30 tuổi** <small>(QĐ 361, tr. 18)</small>.
+- **Khởi phát** từ từ: sốt dai dẳng không rõ nguyên nhân, đau hoặc viêm khớp giống viêm khớp dạng thấp. Yếu tố thuận lợi: nhiễm trùng, chấn thương, stress, thuốc <small>(QĐ 361, tr. 18)</small>.
+- Viêm khớp **hiếm khi biến dạng**; một số hiếm có **hoại tử vô mạch đầu trên xương đùi** <small>(QĐ 361, tr. 18)</small>.
+- Ít gặp: viêm cơ tim, viêm nội tâm mạc, Raynaud, viêm tắc động mạch, tĩnh mạch; gan (cổ trướng, rối loạn chức năng gan, hiếm); mắt (giảm tiết nước mắt kiểu Sjögren, viêm giác mạc, kết mạc, võng mạc) <small>(QĐ 361, tr. 19)</small>.
+- Xét nghiệm không đặc hiệu: máu lắng tăng, γ globulin tăng, phức hợp miễn dịch, **phản ứng BW (+) giả** <small>(QĐ 361, tr. 19)</small>.
+- **Sinh thiết** <small>(QĐ 361, tr. 19)</small>: da có lắng đọng IgM, IgG và bổ thể thành một lớp ở ranh giới thượng bì – trung bì (+70%); thận viêm cầu thận, dày màng đáy do lắng đọng IgG, IgM, bổ thể; màng hoạt dịch gần giống viêm khớp dạng thấp.
+
+**Phân loại thể** <small>(QĐ 361, tr. 20–21)</small>
+
+| Thể | Đặc điểm | Tiến triển |
+|---|---|---|
+| Cấp | Tổn thương nhiều nội tạng, nặng | Nhanh, tử vong sau vài tháng |
+| Bán cấp | Trung gian | Từng đợt, nặng dần; nặng thêm khi có thai, nhiễm khuẩn, chấn thương, phẫu thuật, stress, lạm dụng thuốc. Sống trung bình 5–10 năm |
+| Mạn | Ít tổn thương nội tạng, da nhẹ | Chậm, tiên lượng tốt |
+| Hỗn hợp (hội chứng Sharp) | Lupus + xơ cứng bì: viêm nhiều khớp, Raynaud, ngón tay hình khúc dồi, hẹp thực quản | Ít tổn thương nội tạng, tiên lượng tốt hơn |
+
+<small>Tiến triển: QĐ 361, tr. 22. Xem thêm bài [Bệnh mô liên kết hỗn hợp](benh-mo-lien-ket-hon-hop.md).</small>
+
+!!! note "Ghi chú đối chiếu"
+    Tỷ lệ sống "trung bình 5–10 năm" của thể bán cấp là số liệu trong văn bản 2014 <small>(QĐ 361, tr. 22)</small>; QĐ 3592 không nêu con số này.
 
 ## 3. Chẩn đoán
 
@@ -89,6 +115,9 @@ SLE **không có tiêu chuẩn vàng**; dùng các bộ tiêu chuẩn phân lo�
 | Tổn thương khớp | 6 | | |
 | Protein niệu > 0,5 g/24h | 4 | | |
 | Sinh thiết thận class II hoặc V / **class III hoặc IV** | 8 / **10** | | |
+
+!!! note "Khác biệt về tiêu chuẩn chẩn đoán"
+    QĐ 361 (2014) dùng **ACR 1982/1997 (≥ 4/11)** và giới thiệu **SLICC 2012** <small>(QĐ 361, tr. 19–20)</small>; QĐ 3592 thêm **EULAR/ACR 2019** (ANA ≥ 1:80 làm tiêu chuẩn đầu vào). QĐ 361 phân biệt thêm với **thấp khớp cấp** <small>(QĐ 361, tr. 21)</small>.
 
 ### Chẩn đoán phân biệt <small>(tr. 102–103)</small>
 
@@ -200,6 +229,25 @@ Không đáp ứng HCQ (± GC) hoặc không giảm được GC → thêm MTX, A
 - Mọi bệnh nhân dùng **prednison ≥ 7,5 mg/ngày > 3 tháng** có nguy cơ loãng xương: bổ sung **calci nguyên tố 1000–1200 mg/ngày** (kể cả khẩu phần ăn); có thể calci carbonat hoặc citrat 500–600 mg/lần × 2 lần/ngày.
 - **Vitamin D3 800–1000 IU/ngày**; thiếu (25(OH)D < 20 ng/mL): **2000 IU/ngày × 8 tuần** rồi duy trì. Đo 25(OH)D mỗi 3–6 tháng.
 
+### Phác đồ của QĐ 361/2014 (để đối chiếu) <small>(QĐ 361, tr. 21–22)</small>
+
+- **Nguyên tắc:** đánh giá mức độ nặng; điều trị gồm giai đoạn **tấn công, củng cố, duy trì**; cân nhắc lợi ích và tác dụng phụ từng thuốc.
+- **NSAID:** lupus có đau khớp, sốt, viêm nhẹ các màng, không tổn thương cơ quan lớn; **tránh khi viêm thận đang hoạt động**.
+- **Hydroxychloroquine 200 mg/ngày:** đáp ứng tốt với ban, nhạy cảm ánh sáng, viêm khớp; khám mắt **1 lần/năm**.
+- **Glucocorticoid toàn thân** khi đe dọa tính mạng (thần kinh, giảm tiểu cầu, tan máu) hoặc không đáp ứng điều trị bảo tồn: **1–2 mg/kg/ngày** uống, kiểm soát tốt thì giảm prednisolon **10% mỗi 7–10 ngày**. **Methylprednisolon 500 mg TM mỗi 12 giờ × 3–5 ngày** khi thận tiến triển nhanh, thần kinh nặng, giảm tiểu cầu nặng.
+- **Ức chế miễn dịch** khi thể nặng, không đáp ứng hoặc tác dụng phụ nặng của corticoid: **cyclophosphamide 0,5–1 g/m² TM mỗi 3–4 tuần × 6–7 tháng** hoặc uống 1,0–5,0 mg/kg/ngày (kèm **mesna**); dapsone 100 mg/ngày (ít dùng); **azathioprine 2–2,5 mg/kg/ngày**; **mycophenolate mofetil 500–1500 mg**; methotrexate 7,5–20 mg/tuần; khác: leflunomide, liệu pháp hormon, thalidomide, IVIg liều cao.
+- **Rituximab:** mỗi năm 1 lần, gồm 2 đợt truyền cách nhau 2 tuần, **500–1000 mg/lần**; sàng lọc lao, viêm gan, nhiễm khuẩn nặng trước điều trị sinh học.
+- **Không dùng thuốc** (chủ yếu thể nhẹ): nghỉ ngơi, tránh nắng, dự phòng nhiễm khuẩn, giáo dục bệnh nhân. Suy thận nặng: lọc máu hoặc ghép thận.
+
+!!! danger "Khác biệt quan trọng giữa QĐ 3592 và QĐ 361"
+    - **Hydroxychloroquine:** QĐ 3592 cho **mọi bệnh nhân**, **5 mg/kg/ngày (≤ 400 mg)**, khám mắt **6 tháng/lần**; QĐ 361 dùng **200 mg/ngày** cho thể có ban, nhạy sáng, viêm khớp, khám mắt **1 lần/năm**.
+    - **Glucocorticoid đợt cấp:** QĐ 3592 prednison **0,5–1 mg/kg/ngày**, đích **≤ 5 mg/ngày**; QĐ 361 **1–2 mg/kg/ngày**, giảm 10% mỗi 7–10 ngày.
+    - **Pulse methylprednisolon:** QĐ 3592 **125–1000 mg/ngày × 1–3 ngày** (viêm thận 500–1000 mg × 1–3 ngày); QĐ 361 **500 mg mỗi 12 giờ × 3–5 ngày**.
+    - **Cyclophosphamide TM:** QĐ 3592 liều cao 500–1000 mg/m² **mỗi tháng × 6** hoặc liều thấp 500 mg mỗi 2 tuần × 6; uống 2–3 mg/kg; QĐ 361 0,5–1 g/m² **mỗi 3–4 tuần × 6–7 tháng**, uống **1–5 mg/kg**.
+    - **MMF:** QĐ 3592 viêm thận **2–3 g/ngày**, duy trì 1–2 g/ngày; QĐ 361 **500–1500 mg**.
+    - **Rituximab:** QĐ 3592 375 mg/m²/tuần × 4 hoặc 2 liều cách 2 tuần; QĐ 361 500–1000 mg/lần × 2, mỗi năm 1 đợt.
+    - Chỉ QĐ 3592 có **belimumab, anifrolumab, tacrolimus, voclosporin**, phân loại viêm thận và SLEDAI-2K. Chỉ QĐ 361 nêu **NSAID, dapsone, thalidomide, mesna**.
+
 ## 5. Quản lý, theo dõi và phòng bệnh <small>(tr. 112–113)</small>
 
 **Theo dõi mỗi 1–3 tháng:**
@@ -216,11 +264,19 @@ Không đáp ứng HCQ (± GC) hoặc không giảm được GC → thêm MTX, A
 - **Tiêm vắc xin bất hoạt trước khi dùng ức chế miễn dịch** (cúm, phế cầu, viêm gan B…); **tránh vắc xin sống**.
 - Phụ nữ tuổi sinh sản: **tư vấn trước khi mang thai**, theo dõi sát trong thai kỳ. Theo dõi lâu dài tại cơ sở chuyên khoa.
 
+**Bổ sung theo QĐ 361/2014** <small>(QĐ 361, tr. 22–23)</small>
+
+- **Biến chứng:** nhiễm trùng cơ hội, suy thận mạn, tổn thương não – mạch máu.
+- **Thận trọng các thuốc dễ gây mẫn cảm** (hội chứng giả lupus): procainamide, hydralazine, minocycline, diltiazem, penicillamine, INH, quinidine, methyldopa.
+- Đề phòng các đợt nhiễm khuẩn.
+
 ## Nguồn và văn bản gốc
 
-<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span>
+<span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span> <span class="pd-badge">Cơ xương khớp</span>
 
 **Nguồn:** bài "Lupus ban đỏ hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
+
+**Nguồn bổ sung:** bài "Bệnh lupus ban đỏ hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014** (gộp ngày 07/12/2026). Số trang "(QĐ 361, tr. …)" là số trang trong file PDF 218 trang, trùng số trang in.
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 
