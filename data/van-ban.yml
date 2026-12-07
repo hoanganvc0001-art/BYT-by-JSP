@@ -709,9 +709,60 @@
   ngay: 31/08/2015
   ten: Hướng dẫn chẩn đoán và xử trí ngộ độc
   ck: Hồi sức cấp cứu, chống độc
-  xm: false
-  muc_luc: false
-  benh: []
+  xm: true
+  nguon: https://vnras.com/huong-dan-chan-doan-va-xu-tri-ngo-doc-theo-bo-y-te-quyet-dinh-so-3610-qd-byt-ngay-31-08-2015/
+  ghi_chu: Đã đối chiếu với file PDF (228 trang, gồm 35 bài) người dùng cung cấp; trang in + 7 = trang PDF. Đối chiếu 07/12/2026.
+  chi_tiet_map:
+    "Chẩn đoán và xử trí chung ngộ độc cấp": chong-doc/xu-tri-chung.md
+    "Ngộ độc barbiturat": chong-doc/barbiturat.md
+    "Ngộ độc benzodiazepin": chong-doc/benzodiazepin.md
+    "Ngộ độc rotundin": chong-doc/rotundin.md
+    "Ngộ độc paracetamol": chong-doc/paracetamol.md
+    "Ngộ độc phospho hữu cơ": chong-doc/phospho-huu-co.md
+    "Ngộ độc nereistoxin": chong-doc/nereistoxin.md
+    "Ngộ độc paraquat": chong-doc/paraquat.md
+    "Ngộ độc phosphua kẽm, phosphua nhôm": chong-doc/phosphua-kem-nhom.md
+    "Ngộ độc natri fluoroacetat, fluoroacetamid": chong-doc/fluoroacetat.md
+    "Ngộ độc carbamat": chong-doc/carbamat.md
+    "Ngộ độc clo hữu cơ": chong-doc/clo-huu-co.md
+    "Ngộ độc strychnin": chong-doc/strychnin.md
+    "Ngộ độc các chất kháng vitamin K": chong-doc/khang-vitamin-k.md
+  benh:
+    - "Chẩn đoán và xử trí chung ngộ độc cấp | ngo doc cap, xu tri chung, than hoat, rua da day, hoi chung ngo doc, thuoc giai doc"
+    - "Ngộ độc barbiturat | gardenal, phenobarbital, thuoc ngu, kiem hoa nuoc tieu"
+    - "Ngộ độc benzodiazepin | seduxen, diazepam, flumazenil, anexate, thuoc an than"
+    - "Ngộ độc rotundin | rotunda, tetrahydropalmatin, binh voi"
+    - "Ngộ độc paracetamol | acetaminophen, NAC, N-acetylcystein, Rumack-Matthew, panadol, efferalgan"
+    - "Ngộ độc phospho hữu cơ | thuoc tru sau, PHC, atropin, PAM, pralidoxim, cholinesterase, organophosphate"
+    - "Ngộ độc nereistoxin | thuoc tru sau bot xanh, shachongshuang, netoxin, vinetox"
+    - "Ngộ độc paraquat | thuoc diet co, gramoxone, dithionit, loc hap phu"
+    - "Ngộ độc phosphua kẽm, phosphua nhôm | thuoc chuot, zinc phosphide, aluminium phosphide, phosphin, fokeba"
+    - "Ngộ độc natri fluoroacetat, fluoroacetamid | thuoc chuot trung quoc, 1080, 1081, co giat, ha calci"
+    - "Ngộ độc carbamat | thuoc tru sau, atropin, cholinesterase"
+    - "Ngộ độc clo hữu cơ | DDT, 666, thuoc tru sau, co giat"
+    - "Ngộ độc strychnin | ma tien, ruou ngam ma tien, co cung co"
+    - "Ngộ độc các chất kháng vitamin K | warfarin, thuoc chuot chong dong, sieu warfarin, brodifacoum, vitamin K1, INR"
+    - "Rắn hổ mang cắn | Naja, ho mang, huyet thanh khang noc, HTKN, ran can"
+    - "Rắn hổ mèo cắn | ran can, huyet thanh khang noc"
+    - "Rắn cạp nia cắn | Bungarus, cap nia, liet, ran can"
+    - "Rắn lục cắn | ran luc xanh, roi loan dong mau, ran can, huyet thanh khang noc"
+    - "Rắn chàm quạp cắn | Calloselasma, cham quap, ran can"
+    - "Ong đốt | ong vo ve, ong bap cay, soc phan ve, tieu co van"
+    - "Ngộ độc mật cá trắm, cá trôi | mat ca tram, suy than cap"
+    - "Ngộ độc nấm độc | nam doc, amanita, muscarin"
+    - "Ngộ độc tetrodotoxin | ca noc, TTX, liet"
+    - "Ngộ độc lá ngón | Gelsemium, la ngon"
+    - "Dị ứng dứa | dua, phan ve dua, bromelain"
+    - "Ngộ độc nọc cóc | coc, bufadienolid, digoxin"
+    - "Ngộ độc aconitin | phu tu, au tau, ruou ngam"
+    - "Ngộ độc rượu ethanol | ruou, say ruou, ethanol"
+    - "Ngộ độc rượu methanol | methanol, ruou gia, fomepizol, toan chuyen hoa"
+    - "Ngộ độc cấp amphetamin | ma tuy da, MDMA, thuoc lac, ecstasy, ma tuy tong hop"
+    - "Ngộ độc ma túy nhóm opi | heroin, morphin, naloxon, thuoc phien"
+    - "Ngộ độc chì | chi, lead, EDTA, DMSA"
+    - "Ngộ độc khí carbon monoxid (CO) | CO, khi than, oxy cao ap, HbCO"
+    - "Ngộ độc cyanua | cyanid, san day, hydroxocobalamin"
+    - "Ngộ độc các chất gây methemoglobin | MetHb, xanh methylen, nitrit"
 - so: 5152/QĐ-BYT
   ngay: 12/12/2014
   ten: Hướng dẫn chẩn đoán và điều trị rắn lục xanh đuôi đỏ cắn
