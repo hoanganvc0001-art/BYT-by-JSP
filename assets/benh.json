@@ -1684,12 +1684,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/thieu-mau/",
 "ten": "Thiếu máu: phân loại, chẩn đoán, điều trị",
 "kw": [
 "anemia"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1698,13 +1698,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/thieu-mau-thieu-sat/",
 "ten": "Thiếu máu thiếu sắt",
 "kw": [
 "IDA",
 "thiếu sắt"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1713,13 +1713,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/thalassemia/",
 "ten": "Bệnh huyết sắc tố (thalassemia)",
 "kw": [
 "thalassemia",
 "tan máu bẩm sinh"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1728,12 +1728,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/suy-tuy-xuong/",
 "ten": "Suy tủy xương",
 "kw": [
 "aplastic anemia"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
@@ -1742,12 +1742,12 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị một số bệnh lý huyết học",
-"url": "van-ban/1832-qd-byt-2022/",
+"url": "huyet-hoc/dai-huyet-sac-to-kich-phat-ban-dem/",
 "ten": "Đái huyết sắc tố kịch phát ban đêm",
 "kw": [
 "PNH"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "1832/QĐ-BYT",
