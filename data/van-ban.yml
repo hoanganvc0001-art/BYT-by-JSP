@@ -964,6 +964,12 @@
     "Bệnh zona": da-lieu/zona.md
     "Bệnh do Herpes simplex": da-lieu/herpes-simplex.md
     "Bệnh thủy đậu": truyen-nhiem/thuy-dau.md
+    "Bệnh lupus ban đỏ hệ thống": di-ung-mien-dich/lupus-ban-do-he-thong.md
+    "Hội chứng trùng lắp": da-lieu/hoi-chung-trung-lap.md
+    "Bệnh pemphigus": da-lieu/pemphigus.md
+    "Pemphigoid bọng nước": da-lieu/pemphigoid-bong-nuoc.md
+    "Viêm da dạng herpes": da-lieu/viem-da-dang-herpes.md
+    "Bệnh IgA thành dải": da-lieu/iga-thanh-dai.md
   ngay: 06/12/2023
   ten: Hướng dẫn chẩn đoán và điều trị các bệnh da liễu
   ck: Da liễu
@@ -993,14 +999,14 @@
     - "Bệnh thủy đậu | thủy đậu, thuy dau, varicella, VZV"
     - "Bệnh hạt cơm"
     - "U mềm lây"
-    - "Bệnh lupus ban đỏ hệ thống"
+    - "Bệnh lupus ban đỏ hệ thống | lupus, SLE, ban cánh bướm, lupus dạng đĩa"
     - "Viêm da cơ"
     - "Bệnh xơ cứng bì hệ thống"
-    - "Hội chứng trùng lắp"
-    - "Bệnh pemphigus"
-    - "Pemphigoid bọng nước"
-    - "Viêm da dạng herpes"
-    - "Bệnh IgA thành dải"
+    - "Hội chứng trùng lắp | overlap syndrome, hoi chung trung lap, Rhupus, trùng lặp"
+    - "Bệnh pemphigus | pemphigus, bọng nước, desmoglein, Nikolsky, pemphigus vảy lá, á u"
+    - "Pemphigoid bọng nước | pemphigoid, bullous pemphigoid, BP180, BP230, clobetasol"
+    - "Viêm da dạng herpes | Duhring-Brocq, Duhring, dermatitis herpetiformis, gluten, celiac"
+    - "Bệnh IgA thành dải | linear IgA, LAD, CBDC, IgA thanh dai, vancomycin bọng nước"
     - "Viêm da tiếp xúc"
     - "Viêm da cơ địa"
     - "Viêm da tiếp xúc do ánh sáng"

@@ -5,8 +5,8 @@ title: Xơ cứng bì hệ thống
 # Xơ cứng bì hệ thống
 
 
-!!! warning "Bài gộp từ 2 văn bản"
-    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Bệnh xơ cứng bì toàn thể" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp: phần còn giá trị và phác đồ cũ để đối chiếu. **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)" là của QĐ 361; còn lại là của QĐ 3592.
+!!! warning "Bài gộp từ 3 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Bệnh xơ cứng bì toàn thể" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp (phần còn giá trị và phác đồ cũ để đối chiếu) và bài "Bệnh xơ cứng bì hệ thống" của **QĐ 4416/QĐ-BYT (06/12/2023)** về Da liễu (thể bệnh, kháng thể, bảng điều trị theo cơ quan). **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)", "(QĐ 4416, tr. …)" là của văn bản đó; còn lại là của QĐ 3592.
 
 !!! tomtat "Tóm tắt 30 giây"
     - Bệnh tự miễn mạn: **dày cứng da** do tích lũy collagen, tổn thương tiêu hóa, tim, phổi, thận, mạch máu; chủ yếu **nữ 30–50 tuổi** <small>(tr. 114)</small>.
@@ -83,6 +83,16 @@ title: Xơ cứng bì hệ thống
 - Máu lắng tăng; thiếu máu (viêm mạn, thiếu sắt, thiếu B12/folat); urê, creatinin, CK, CRP có thể tăng; nước tiểu protein, hồng cầu.
 - **Chức năng hô hấp:** hạn chế, **giảm DLCO**; **HRCT** phổi kẽ, xơ hai đáy; siêu âm tim (PAH, giãn thất phải); điện tim; nội soi dạ dày.
 - **Soi mao mạch nếp gấp móng:** giãn, mao mạch khổng lồ, xuất huyết, chia nhánh, giảm số lượng. Sinh thiết da.
+
+### Bổ sung theo QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 139–142)</small>
+
+- Nữ/nam **3/1 đến 5/1**, khởi phát 30–50 tuổi.
+- Da: bắt đầu phù nề ngón tay → dày, cứng da lan lên cẳng tay, cánh tay, mặt, cổ, ngực, bụng; mất nếp nhăn mặt, khó há miệng, xơ hãm lưỡi; **mất sắc tố, loang lổ sắc tố** (mu tay, cổ, ngực, lưng); lắng đọng canxi gây ngứa, loét.
+- Raynaud 3 giai đoạn: **nhợt nhạt → xanh tái → đỏ tím**; kéo dài gây loét, hoại tử, sẹo lõm đầu ngón.
+- **Kháng thể và thể bệnh:** anti-centromere (CENP-A, B, C) hay gặp ở **thể da giới hạn**, tổn thương mạch, calci hóa, tiêu hóa; **anti-Scl-70** ở **thể lan tỏa tiến triển nhanh**, liên quan **phổi kẽ**, bệnh cơ tim, biến chứng mạch ngoại vi; anti-RNA polymerase III ở thể lan tỏa dày da nhanh, viêm cơ khớp. Khác: anti-U3 RNP, Th/To, U11/U12 RNP, PM-Scl, Ku.
+- Soi mao mạch đầu chi: giãn mao mạch nền móng, mao mạch khổng lồ, xuất huyết, chia nhánh, giảm số lượng. Tăng áp động mạch phổi: > 25 mmHg khi thông tim.
+- **Thể lâm sàng:** da giới hạn (mặt và chi từ khuỷu, gối trở xuống); da lan tỏa (gốc chi, thân mình); **CREST** (calci hóa, Raynaud, thực quản, xơ cứng ngón, giãn mạch); **XCB không xơ cứng da** (xơ phổi, thận, tim, tiêu hóa, có Raynaud và kháng thể); hội chứng trùng lắp với lupus, viêm da cơ, VKDT, Sjögren.
+- Phân biệt thêm: xơ cứng bì khu trú thể lan tỏa, scleromyxedema, xơ cứng da do đái tháo đường hoặc bệnh máu, phù niêm, hội chứng carcinoid, bệnh ghép chống chủ, bệnh da di truyền có xơ cứng da (Werner, lão hóa sớm đầu cực, loạn sản xơ cốt hóa tiến triển) <small>(QĐ 4416, tr. 142)</small>.
 
 ## 3. Chẩn đoán
 
@@ -191,6 +201,48 @@ title: Xơ cứng bì hệ thống
     - Chỉ QĐ 3592 có **nintedanib, tocilizumab, rituximab, iloprost, selexipag**, điều trị theo cơ quan và tầm soát ung thư. Chỉ QĐ 361 nêu **buflomedil, ginkgo biloba, relaxin, colchicin**.
     - QĐ 361 ghi azathioprin "1,5–3 mg/ngày" và cyclosporin "50–100 mg/ngày" (chép đúng bản in); QĐ 3592 ghi azathioprin **1 → 2–3 mg/kg/ngày**, cyclosporin **2–5 mg/kg/ngày**. (Thông tin không rõ ràng) - Kết quả do AI suy luận: liều azathioprin của QĐ 361 nhiều khả năng thiếu "/kg".
 
+### Phác đồ QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 142–147)</small>
+
+Chưa có thuốc chữa khỏi; điều trị theo tổn thương cơ quan, kết hợp tấn công và duy trì.
+
+| Tổn thương | Điều trị (Bảng 1.2, QĐ 4416, tr. 143–144) |
+|---|---|
+| **Bệnh phổi kẽ** | Tấn công: **MMF** (tăng dần đến 1,5–3 g/ngày) hoặc **cyclophosphamid TM mỗi tháng × 6 tháng** (ưu tiên hơn đường uống); tocilizumab hoặc azathioprin cũng được xem xét. Duy trì **ít nhất 12–24 tháng** bằng MMF hoặc azathioprin. Ghép tế bào gốc tạo máu khi tiến triển nhanh (không chỉ định khi phổi kẽ nặng); ghép phổi khi nặng không đáp ứng |
+| **Tăng áp động mạch phổi** | Theo phân độ WHO: đối kháng endothelin (ambrisentan, bosentan, macitentan), ức chế PDE-5 (sildenafil, tadalafil), prostacyclin (iloprost, treprostinil, epoprostenol TM khi độ III–IV), riociguat; kháng trị: shunt, ghép phổi |
+| **Cơn kịch phát thận** | **Ức chế men chuyển** (cải thiện sống còn), thêm thuốc hạ áp khác nếu kháng trị; corticoid liều cao làm tăng nguy cơ |
+| **Da** | **Methotrexat** (thể lan tỏa sớm); MMF, AZA, CYC; **D-penicillamin không khuyến cáo**; giãn mạch: laser, IPL; kem dưỡng ẩm |
+| **Khớp** | NSAID; corticoid toàn thân (chú ý tác dụng phụ khi kéo dài) |
+| **Raynaud** | **Nifedipin uống đầu tay**; PDE-5; iloprost TM khi nặng; fluoxetine; cắt giao cảm ngón ± botulinum toxin khi kháng trị |
+| **Loét ngón** | Iloprost TM (loét nặng đang hoạt động); PDE-5; **bosentan** giảm loét mới; cắt giao cảm ngón khi kháng trị |
+| **Dạ dày – ruột** | PPI; prokinetic; kháng sinh phổ rộng ngắt quãng khi quá phát vi khuẩn; loperamid hoặc nhuận tràng |
+| **Calci hóa** | Điều trị nhiễm trùng sớm; phẫu thuật khi nặng, ảnh hưởng vận động |
+
+**Liều thuốc theo QĐ 4416** <small>(QĐ 4416, tr. 145–146)</small>
+
+| Thuốc | Liều |
+|---|---|
+| Corticoid | Prednisolon **5–20 mg/ngày**; cao hơn giai đoạn đầu khi viêm cơ, phổi kẽ, da tiến triển nhanh (thận trọng bệnh thận cấp); ổn định: 5–10 mg duy trì |
+| Cyclophosphamid | TM **500–750 mg/m² mỗi tháng × 6 tháng**; uống 50–150 mg/ngày tăng dần đến 1,5–2,5 mg/kg/ngày trong 12 tháng |
+| MMF | 1,5–3 g/ngày: 500 mg × 2 → 1,5 g × 2; CTM sau 1–2 tuần |
+| Azathioprin | 1–3 mg/kg/ngày (bắt đầu 1 mg/kg/ngày tháng đầu); hay dùng sau truyền CYC cho phổi kẽ |
+| Methotrexat | 10–25 mg/tuần (da, khớp, cơ); thận trọng phổi tiến triển |
+| Cyclosporin A | 50–100 mg/ngày (ít dùng) |
+| Chẹn kênh canxi | **Nifedipin tối đa 240 mg/ngày**, diltiazem ≤ 720 mg/ngày, amlodipin ≤ 20 mg/ngày |
+| Bosentan | 125–250 mg/ngày |
+| Sildenafil | Không quá 10–20 mg × 3 lần/ngày |
+| Tocilizumab | 162 mg tiêm dưới da mỗi tuần |
+| PPI | Liều chuẩn: esomeprazol 40, lansoprazol 30, pantoprazol 40, omeprazol 20, rabeprazol 20 mg/ngày; tối đa gấp đôi |
+| NSAID | Diclofenac 50–100, meloxicam 7,5–15, celecoxib 200 mg/ngày |
+| Colchicin | 1 mg/ngày (calci hóa da, đau khớp) |
+
+- Oxy khi PaO₂ < 60 mmHg hoặc SpO₂ < 91%; lọc huyết tương khi tiến triển nặng. Theo dõi mỗi 1–3 tháng; **ANA, anti-Scl-70 mỗi 6 tháng** hoặc khi bệnh hoạt động <small>(QĐ 4416, tr. 146–147)</small>.
+
+!!! note "Khác biệt QĐ 4416 so với QĐ 3592"
+    - **Nifedipin tối đa:** QĐ 4416 **240 mg/ngày**, amlodipin **20 mg/ngày**; QĐ 3592 nifedipin **≤ 120 mg/ngày**, amlodipin **≤ 10 mg/ngày**.
+    - **Sildenafil:** QĐ 4416 không quá **10–20 mg × 3 lần/ngày**; QĐ 3592 **20–50 mg/lần**, có thể 60–100 mg/ngày.
+    - **D-penicillamin:** QĐ 4416 **không khuyến cáo**; QĐ 3592 còn ghi liều. **Cyclosporin:** QĐ 4416 50–100 mg/ngày; QĐ 3592 2–5 mg/kg/24h.
+    - Áp dụng theo QĐ 3592 (mới hơn) khi khác nhau.
+
 ## 5. Quản lý và phòng bệnh <small>(tr. 125–127)</small>
 
 **Theo dõi mỗi 1–3 tháng:** CTM, máu lắng; gan, thận, men cơ, lipid, albumin; nước tiểu; FVC, DLCO khi có ILD; siêu âm tim khi có PAH; soi mao mạch nếp gấp móng; ANA, Scl-70, centromere mỗi 6 tháng hoặc khi bệnh hoạt động; tác dụng phụ thuốc.
@@ -218,6 +270,8 @@ title: Xơ cứng bì hệ thống
 **Nguồn:** bài "Xơ cứng bì hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
 
 **Nguồn bổ sung:** bài "Bệnh xơ cứng bì toàn thể" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014** (gộp ngày 07/12/2026). Số trang "(QĐ 361, tr. …)" là số trang trong file PDF 218 trang, trùng số trang in (tr. 24–29).
+
+**Nguồn bổ sung:** bài "Bệnh xơ cứng bì hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số 474 trang; "(QĐ 4416, tr. …)" = trang PDF, trùng số in; bài ở tr. 139–147).
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 

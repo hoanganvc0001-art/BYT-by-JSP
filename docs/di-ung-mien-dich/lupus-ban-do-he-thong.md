@@ -4,8 +4,8 @@ title: Lupus ban đỏ hệ thống
 
 # Lupus ban đỏ hệ thống
 
-!!! warning "Bài gộp từ 2 văn bản"
-    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Bệnh lupus ban đỏ hệ thống" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp: phần còn giá trị (phân loại thể, sinh thiết, tiến triển, thuốc gây lupus) và phác đồ cũ để đối chiếu. **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)" là của QĐ 361; còn lại là của QĐ 3592.
+!!! warning "Bài gộp từ 3 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Bệnh lupus ban đỏ hệ thống" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp: phần còn giá trị (phân loại thể, sinh thiết, tiến triển, thuốc gây lupus) và phác đồ cũ để đối chiếu; và của **QĐ 4416/QĐ-BYT (06/12/2023)** về Da liễu: tổn thương da, BILAG, sơ đồ điều trị theo mức độ. **Khi khác nhau, theo QĐ 3592** (mới nhất). Số trang "(QĐ 361, tr. …)", "(QĐ 4416, tr. …)" là của văn bản đó; còn lại là của QĐ 3592.
 
 !!! tomtat "Tóm tắt 30 giây"
     - Bệnh tự miễn, **nữ/nam 9:1**, hay gặp **15–44 tuổi**; tổn thương thận khoảng **30%**, là biến chứng nguy hiểm nhất <small>(tr. 97)</small>.
@@ -69,6 +69,20 @@ title: Lupus ban đỏ hệ thống
 
 !!! note "Ghi chú đối chiếu"
     Tỷ lệ sống "trung bình 5–10 năm" của thể bán cấp là số liệu trong văn bản 2014 <small>(QĐ 361, tr. 22)</small>; QĐ 3592 không nêu con số này.
+
+### Tổn thương da, niêm mạc, tóc theo QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 118–119)</small>
+
+| Nhóm | Biểu hiện |
+|---|---|
+| **Đặc hiệu, cấp tính** | **Ban cánh bướm** hai má, hơi phù, tồn tại nhiều tuần–tháng; dát đỏ lan tỏa ở tay, chân (thân mình ít hơn); **nhạy cảm ánh nắng**; hiếm: ban cấp dạng hoại tử thượng bì |
+| **Đặc hiệu, bán cấp** | Dát sẩn bong vảy **dạng vảy nến** ở ngực, lưng, cánh tay; mảng **hình nhẫn, hình vòng**, trung tâm không vảy; hiếm: bọng nước căng, dạng hoại tử thượng bì |
+| **Đặc hiệu, mạn tính** | **Lupus dạng đĩa** khu trú hoặc lan tỏa: mảng đỏ có vảy, sẩn sừng nang lông, lành để lại tăng sắc tố, sẹo trắng, teo da trung tâm. Ít gặp: thể phì đại, lupus profundus, viêm mô mỡ, lupus tumidus, lupus dạng cước |
+| **Không đặc hiệu** | Sẩn phù, ban xuất huyết, viêm mạch gây xuất huyết, loét, hoại tử, viêm mạch dạng mạng lưới, lắng đọng canxi, Raynaud, bọng nước |
+| **Niêm mạc** | Môi, miệng, mũi, sinh dục; **hay nhất ở khẩu cái cứng**: dát đỏ, xuất huyết, trợt, loét, **thường không đau** |
+| **Tóc** | Rụng không sẹo (kiểu rừng thưa hoặc lan tỏa), mọc lại khi lui bệnh; rụng có sẹo mất nang tóc, không mọc lại |
+
+- **Sinh thiết da** quan trọng để chẩn đoán tổn thương da đặc hiệu; soi mao mạch nền móng có thể thấy giãn mạch <small>(QĐ 4416, tr. 120)</small>.
+- Phân biệt thêm (góc nhìn da liễu): viêm da do ánh nắng, viêm da tiếp xúc dị ứng, viêm bì cơ, hội chứng trùng lắp, **bệnh phong**, dị ứng thuốc, bệnh máu biểu hiện ở da, Behçet <small>(QĐ 4416, tr. 125)</small>.
 
 ## 3. Chẩn đoán
 
@@ -144,6 +158,10 @@ Giai đoạn khởi phát chưa đủ tiêu chuẩn: theo dõi định kỳ côn
 
 !!! note "Ghi chú"
     Điểm từng dấu hiệu lấy theo Bảng 4 tr. 103–104. Văn bản dùng 2 cách chia mức độ: theo bảng trên (tr. 105) và **nhẹ ≤ 6, trung bình 7–12, nặng > 12** khi chọn phác đồ (Sơ đồ 1, 2).
+
+### Chỉ số BILAG theo QĐ 4416/2023 <small>(QĐ 4416, tr. 123–125)</small>
+
+QĐ 4416 dùng **SLEDAI** (bản Bombardier 1992: 24 dấu hiệu, tối đa 105 điểm, đánh giá trong 10 ngày; < 6 nhẹ, 6–12 trung bình, > 12 nặng) và/hoặc **BILAG 2004**: chấm hoạt động bệnh trong 4 tuần so với 4 tuần trước, 97 mục thuộc 9 hệ cơ quan, xếp **A** (nặng), **B** (trung bình), **C** (nhẹ), **D** (không hoạt động nhưng từng bị ảnh hưởng), **E** (không tổn thương hệ thống). Bảng 97 mục BILAG xem văn bản gốc (QĐ 4416, tr. 124–125).
 
 ## 4. Điều trị
 
@@ -248,6 +266,39 @@ Không đáp ứng HCQ (± GC) hoặc không giảm được GC → thêm MTX, A
     - **Rituximab:** QĐ 3592 375 mg/m²/tuần × 4 hoặc 2 liều cách 2 tuần; QĐ 361 500–1000 mg/lần × 2, mỗi năm 1 đợt.
     - Chỉ QĐ 3592 có **belimumab, anifrolumab, tacrolimus, voclosporin**, phân loại viêm thận và SLEDAI-2K. Chỉ QĐ 361 nêu **NSAID, dapsone, thalidomide, mesna**.
 
+### Phác đồ QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 125–129)</small>
+
+[![Sơ đồ điều trị lupus ban đỏ hệ thống không có tổn thương thận (QĐ 4416)](../assets/da-lieu/lupus-4416-khong-than.png){ .byt-img loading=lazy width=1068 height=528 }](../assets/da-lieu/lupus-4416-khong-than.png){ target=_blank }
+<small>Sơ đồ điều trị lupus không tổn thương thận, hình gốc (QĐ 4416, tr. 126)</small>
+
+| Mức độ (không tổn thương thận) | Tiêu chí <small>(QĐ 4416, tr. 126)</small> |
+|---|---|
+| Nhẹ | Triệu chứng toàn thân, viêm khớp nhẹ, ban da **≤ 9% BSA**, tiểu cầu 50–100 G/L; **SLEDAI ≤ 6**; BILAG C hoặc ≤ 1 BILAG B |
+| Trung bình | Viêm khớp giống VKDT, ban da 9–18% BSA, viêm mạch da ≤ 18% BSA, tiểu cầu 20–50 G/L; **SLEDAI 7–12**; ≥ 2 BILAG B |
+| Nặng | Tổn thương cơ quan chính (thận, thần kinh, mạch máu, tiểu cầu < 20 G/L); **SLEDAI > 12**; ≥ 1 BILAG A |
+
+**Corticosteroid** (liều tương đương methylprednisolon) <small>(QĐ 4416, tr. 127)</small>
+
+| Mức độ | Liều |
+|---|---|
+| Nặng, đe dọa nội tạng | **250–1000 mg/ngày × 1–3 ngày**, sau đó 0,5–1 mg/kg |
+| Trung bình | 0,3–0,5 mg/kg |
+| Nhẹ | Khởi đầu 7,5 mg/ngày – 0,3 mg/kg |
+
+- Giảm liều: **mỗi 2 tuần** khi liều > 0,5 mg/kg, sau đó mỗi 4 tuần; duy trì giảm xuống **< 7,5 mg/ngày prednison**, rồi giảm chậm mỗi 2–3 tháng; ngừng khi có thể.
+- **HCQ cho mọi bệnh nhân** (trừ chống chỉ định), **không quá 5 mg/kg**; khám mắt (thị trường và/hoặc OCT) **lúc đầu, sau 5 năm, rồi hằng năm** nếu không có yếu tố nguy cơ võng mạc <small>(QĐ 4416, tr. 127–128)</small>.
+- Ức chế miễn dịch (MTX, AZA, MMF) khi không đáp ứng HCQ ± corticoid hoặc không giảm được corticoid; dùng sớm khi đe dọa cơ quan. **CYC** khi tổn thương nặng, đe dọa tính mạng. **Belimumab** khi đáp ứng không hoàn toàn; **rituximab** khi kéo dài, đe dọa cơ quan hoặc không dung nạp ức chế miễn dịch. **CNI** là lựa chọn hàng hai chủ yếu ở viêm thận màng, bệnh tế bào chân giả, tăng sinh có hội chứng thận hư kháng trị <small>(QĐ 4416, tr. 128)</small>.
+- **Tổn thương thận** (sinh thiết; không sinh thiết được mà protein niệu > 0,5 g/24h vẫn điều trị như thận lupus): khởi đầu corticoid + MMF hoặc CYC; duy trì MMF, AZA hoặc tacrolimus (**trung bình 5 năm**); dai dẳng, tái phát: rituximab; ức chế men chuyển giảm protein niệu <small>(QĐ 4416, tr. 126–127)</small>.
+- **Tổn thương da:** **chống nắng**; **corticoid bôi và ức chế calcineurin bôi là đầu tay** cho tổn thương cấp, bán cấp, mạn; corticoid toàn thân + HCQ giúp ổn định nhanh; kháng trị: methotrexat, retinoid, dapson, MMF <small>(QĐ 4416, tr. 127)</small>.
+- **Huyết học:** tiểu cầu **< 30 G/L**: corticoid liều cao/trung bình + ức chế miễn dịch; IVIG hoặc rituximab khi không đáp ứng hoặc để tránh dùng corticoid kéo dài. Đau khớp: NSAID (diclofenac, meloxicam, celecoxib) <small>(QĐ 4416, tr. 127)</small>.
+- Hỗ trợ: giáo dục bệnh nhân, điều trị dứt điểm nhiễm trùng, chống nắng, bổ sung calci; có kháng thể kháng phospholipid: ức chế ngưng tập tiểu cầu, chống đông <small>(QĐ 4416, tr. 128)</small>.
+
+!!! note "Khác biệt QĐ 4416 so với QĐ 3592"
+    - **Khám mắt khi dùng HCQ:** QĐ 4416 lúc đầu, sau 5 năm rồi hằng năm; QĐ 3592 trước điều trị và **6 tháng/lần**.
+    - **Corticoid duy trì:** QĐ 4416 đích **< 7,5 mg/ngày**; QĐ 3592 đích **≤ 5 mg/ngày**.
+    - **Duy trì viêm thận:** QĐ 4416 trung bình **5 năm**; QĐ 3592 **≥ 36 tháng**.
+    - Áp dụng theo QĐ 3592 (mới hơn) khi khác nhau.
+
 ## 5. Quản lý, theo dõi và phòng bệnh <small>(tr. 112–113)</small>
 
 **Theo dõi mỗi 1–3 tháng:**
@@ -270,6 +321,12 @@ Không đáp ứng HCQ (± GC) hoặc không giảm được GC → thêm MTX, A
 - **Thận trọng các thuốc dễ gây mẫn cảm** (hội chứng giả lupus): procainamide, hydralazine, minocycline, diltiazem, penicillamine, INH, quinidine, methyldopa.
 - Đề phòng các đợt nhiễm khuẩn.
 
+**Bổ sung theo QĐ 4416/2023** <small>(QĐ 4416, tr. 129)</small>
+
+- Xét nghiệm mỗi 1–3 tháng; **anti-dsDNA, ANA làm lại mỗi 6 tháng** hoặc khi bệnh hoạt động.
+- Tránh thuốc có thể gây lupus (hydralazin, procainamid, D-penicillamin, minocyclin…) và thuốc gây nhạy cảm ánh sáng.
+- Nên có thai khi bệnh đã ổn định. **Lupus sơ sinh:** xét nghiệm anti-Ro, anti-La ở mẹ, siêu âm tim thai, khám da trẻ sơ sinh.
+
 ## Nguồn và văn bản gốc
 
 <span class="pd-badge pd-ok">Đã đối chiếu với văn bản có chữ ký</span> <span class="pd-badge">Dị ứng – Miễn dịch</span> <span class="pd-badge">Cơ xương khớp</span>
@@ -277,6 +334,8 @@ Không đáp ứng HCQ (± GC) hoặc không giảm được GC → thêm MTX, A
 **Nguồn:** bài "Lupus ban đỏ hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
 
 **Nguồn bổ sung:** bài "Bệnh lupus ban đỏ hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014** (gộp ngày 07/12/2026). Số trang "(QĐ 361, tr. …)" là số trang trong file PDF 218 trang, trùng số trang in.
+
+**Nguồn bổ sung:** bài "Bệnh lupus ban đỏ hệ thống" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số 474 trang; "(QĐ 4416, tr. …)" = trang PDF, trùng số in). Sơ đồ điều trị cắt từ tr. 126.
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 

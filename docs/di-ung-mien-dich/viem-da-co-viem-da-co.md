@@ -5,8 +5,8 @@ title: Viêm da cơ, viêm đa cơ
 # Viêm da cơ, viêm đa cơ
 
 
-!!! warning "Bài gộp từ 2 văn bản"
-    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Viêm da cơ và viêm đa cơ" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp: phần còn giá trị và phác đồ cũ để đối chiếu. **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)" là của QĐ 361; còn lại là của QĐ 3592.
+!!! warning "Bài gộp từ 3 văn bản"
+    **Khung chính: QĐ 3592/QĐ-BYT (20/11/2026)** về Dị ứng – Miễn dịch lâm sàng. Bổ sung bài "Viêm da cơ và viêm đa cơ" của **QĐ 361/QĐ-BYT (25/01/2014)** về Cơ xương khớp (phần còn giá trị và phác đồ cũ để đối chiếu) và bài "Viêm da cơ" của **QĐ 4416/QĐ-BYT (06/12/2023)** về Da liễu (tổn thương da, thể bệnh, phác đồ da liễu). **Khi khác nhau, theo QĐ 3592.** Số trang "(QĐ 361, tr. …)", "(QĐ 4416, tr. …)" là của văn bản đó; còn lại là của QĐ 3592.
 
 !!! tomtat "Tóm tắt 30 giây"
     - Viêm cơ tự miễn: **yếu cơ gốc chi đối xứng**, dấu hiệu ghế đẩu (+), thường không đau; viêm da cơ có thêm **ban Heliotrope, sẩn/dấu hiệu Gottron** <small>(tr. 128)</small>.
@@ -81,6 +81,14 @@ title: Viêm da cơ, viêm đa cơ
 - **Ung thư kèm theo** tùy tuổi: hay gặp **buồng trứng** (nữ), phổi, dạ dày, gan <small>(QĐ 361, tr. 36)</small>.
 - **CK** tăng trước yếu cơ vài tuần đến vài tháng; có thể **không tăng** khi teo cơ nhiều giai đoạn muộn, giai đoạn sớm (nhất là viêm da cơ), hoặc kết hợp ung thư <small>(QĐ 361, tr. 37)</small>.
 - **Sinh thiết da:** teo da, thoái hóa và hóa lỏng lớp tế bào đáy, thâm nhiễm lympho, mô bào quanh mạch. **Kháng thể:** anti-Jo-1 khoảng **20%**, anti-Mi-2 **5–10%** viêm da cơ; ít gặp anti-SRP, anti-CADM-140, anti-SAE, anti-p155/140 <small>(QĐ 361, tr. 37)</small>.
+
+### Bổ sung theo QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 130–133)</small>
+
+- Tỷ lệ **1/100.000**, chủ yếu nữ; **2 đỉnh tuổi**: trẻ em trung bình 6–7 tuổi, người lớn 40–60 tuổi. Yếu tố liên quan: HLA-DR3, HLA-B8, HLA-DQA1; nhiễm Coxsackie B, Echovirus, *S. pyogenes*; bệnh ác tính ở người lớn tuổi.
+- **Da:** Heliotrope; dát đỏ tím vùng hở: **dấu chữ V** (tam giác cổ áo), **dấu khăn choàng** (lưng), **dấu Holster** (đùi); sẩn Gottron (mu khớp ngón, bàn tay, khuỷu, gối, mắt cá) và dấu Gottron (khi là dát); **giãn mạch quanh móng**, có thể xuất huyết; **calci hóa da** (hạt cứng, có thể vỡ loét, có khi chỉ thấy trên X-quang); **bàn tay thợ cơ khí**; **poikiloderma** (tăng giảm sắc tố lẫn lộn ở lưng, cổ áo, ngực); tổn thương không điển hình giống lichen phẳng, viêm da ánh nắng, lupus.
+- Ung thư kèm theo tùy tuổi: hay gặp **buồng trứng** (nữ), ngoài ra phổi, dạ dày, gan.
+- Kháng thể thêm: anti-PL-7, PL-1, Ku, Mi-2, SRP, CADM-140, MDA5. Sinh thiết da: viêm da không đặc hiệu, thoái hóa lỏng lớp đáy, lắng đọng mucin. Soi mao mạch nền móng bằng dermoscopy.
+- **Thể bệnh** <small>(QĐ 4416, tr. 135–136)</small>: người lớn: cổ điển (kèm bệnh ác tính; trong hội chứng trùng lắp với bệnh mô liên kết hỗn hợp) và không điển hình (không viêm cơ, tổn thương cơ dưới lâm sàng, sau tổn thương cơ); trẻ em: cổ điển và không điển hình.
 
 ## 3. Chẩn đoán
 
@@ -212,6 +220,25 @@ Bệnh da nhạy cảm ánh sáng (viêm da ánh sáng, lupus); viêm da tiếp 
     - **IVIg:** QĐ 3592 **2 g/kg/tháng**, chỉ định sớm khi khó nuốt; QĐ 361 1–2 g/kg mỗi 4 tuần, chỉ khi không đáp ứng.
     - Chỉ QĐ 3592 có **MMF (ưu tiên khi phổi kẽ), tacrolimus, rituximab, JAKi**, EULAR/ACR 2017 và phân nhóm theo kháng thể.
 
+### Phác đồ QĐ 4416/2023 (Da liễu) <small>(QĐ 4416, tr. 136–138)</small>
+
+**Nguyên tắc:** thuốc kết hợp **phục hồi chức năng cơ**; điều trị theo tổn thương cơ quan; điều trị đồng thời bệnh ác tính.
+
+| Tổn thương | Điều trị theo QĐ 4416 |
+|---|---|
+| **Cơ** | Prednisolon **1–2 mg/kg/ngày**, đáp ứng trong 4–6 tuần rồi giảm mỗi 2–4 tuần (theo dõi men cơ). Nặng: **methylprednisolon TM 500 mg/ngày × 3–5 ngày** + ức chế miễn dịch: azathioprin 50 mg/ngày → 2–3 mg/kg/ngày trong 2 tuần (≤ 200 mg/ngày); **MTX 10–25 mg/tuần** + acid folic 5 mg/tuần (sau MTX 12 giờ); **IVIG 0,4 g/kg × 5 ngày**. Dai dẳng: cyclosporin A 2,5–5 mg/kg/ngày, MMF 2 g/ngày chia 2, tacrolimus 0,1 mg/kg/ngày; rituximab khi thất bại |
+| **Da** | Tránh nắng, corticoid bôi, **ức chế calcineurin bôi duy trì**. Toàn thân: **ưu tiên kháng sốt rét tổng hợp (HCQ hoặc quinacrin)**; không cải thiện: thêm corticoid ± MTX, MMF, AZA; nặng, rộng, ngứa nhiều: IVIG hoặc rituximab |
+| **Phổi kẽ tiến triển nhanh** | Tấn công: CYC uống 1–2 mg/kg/ngày hoặc **TM 0,5–1 g/m² mỗi 4 tuần × 4–6 đợt**, hoặc methylprednisolon **500–1500 mg/ngày × 1–3 ngày**, hoặc IVIG 0,4 g/kg × 5 ngày, hoặc rituximab 1 g cách 2 tuần, hoặc ức chế calcineurin. Duy trì **MMF 1,5–3 g/ngày**. Nhẹ hơn: AZA, MMF hoặc tacrolimus |
+| **Mạch máu** | Corticoid toàn thân; kém đáp ứng: rituximab (không hiệu quả với loét). Loét do mạch máu: dùng sớm nifedipin, sildenafil, bosentan, thuốc nhóm prostaglandin |
+| **Calci hóa** | Ít đáp ứng ức chế miễn dịch; **trẻ em ưu tiên IVIG sớm** |
+| **Kháng trị** | **Ruxolitinib** (kháng ức chế miễn dịch khác); **tofacitinib** giảm tổn thương da và calci hóa |
+
+- Theo dõi mỗi 1–3 tháng (máu, men cơ, gan thận, nước tiểu, hình ảnh khi nghi tổn thương); **ANA mỗi 6 tháng**; tầm soát ác tính định kỳ (siêu âm tuyến giáp, vú, X-quang ngực…). **Người lớn: tầm soát ung thư hằng năm** <small>(QĐ 4416, tr. 138)</small>.
+
+!!! note "Ghi chú về văn bản gốc và khác biệt"
+    - QĐ 4416 ghi IVIG "0,4g/kg trong 5 ngày, tổng liều là" rồi **bỏ trống** (lỗi in) <small>(QĐ 4416, tr. 137)</small>; 0,4 g/kg × 5 ngày tương ứng 2 g/kg, như liều IVIg 2 g/kg của QĐ 3592.
+    - Corticoid khởi đầu: QĐ 4416 **1–2 mg/kg/ngày**; QĐ 3592 **0,5–2 mg/kg/ngày**. Pulse: QĐ 4416 **500 mg × 3–5 ngày**; QĐ 3592 **500–1000 mg × 3 ngày**. MTX: QĐ 4416 **10–25 mg/tuần**; QĐ 3592 **15–25 mg/tuần**. Áp dụng theo QĐ 3592 khi khác nhau.
+
 ## 5. Quản lý, sàng lọc ung thư, phòng bệnh <small>(tr. 142–143)</small>
 
 **Theo dõi mỗi 1–3 tháng:** CTM, máu lắng, **CK**, gan, thận, lipid, nước tiểu; **ferritin, IL-6 hằng tháng** khi ILD tiến triển; **đi bộ 6 phút mỗi 3 tháng**; **HRCT và chức năng hô hấp mỗi 3–6 tháng** trong năm đầu; ANA, anti-Jo-1 mỗi 3–6 tháng; tác dụng phụ thuốc.
@@ -238,6 +265,8 @@ Bệnh da nhạy cảm ánh sáng (viêm da ánh sáng, lupus); viêm da tiếp 
 **Nguồn:** bài "Viêm da cơ, viêm đa cơ" trong Hướng dẫn chẩn đoán và điều trị các bệnh về Dị ứng – Miễn dịch lâm sàng, **QĐ 3592/QĐ-BYT ngày 20/11/2026**, thay thế QĐ 3942/QĐ-BYT ngày 02/10/2014. Đối chiếu ngày 07/12/2026.
 
 **Nguồn bổ sung:** bài "Viêm da cơ và viêm đa cơ" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014** (gộp ngày 07/12/2026). Số trang "(QĐ 361, tr. …)" là số trang trong file PDF 218 trang, trùng số trang in (tr. 35–41).
+
+**Nguồn bổ sung:** bài "Viêm da cơ" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số 474 trang; "(QĐ 4416, tr. …)" = trang PDF, trùng số in; bài ở tr. 130–138).
 
 [Mở văn bản gốc](https://luatvietnam.vn/y-te/quyet-dinh-3592-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-di-ung-mien-dich-lam-sang-457402-d1.html){ .md-button .md-button--primary target=_blank }
 
