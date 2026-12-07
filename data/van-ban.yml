@@ -577,6 +577,10 @@
     - "Ghép tế bào gốc tự thân | ghép tủy"
     - "Ghép tế bào gốc đồng loài | ghép tủy"
   chi_tiet_map:
+    "U lympho không Hodgkin": huyet-hoc/u-lympho-khong-hodgkin.md
+    "U lympho Hodgkin": huyet-hoc/u-lympho-hodgkin.md
+    "Hội chứng rối loạn sinh tủy": huyet-hoc/hoi-chung-roi-loan-sinh-tuy.md
+    "Xơ tủy nguyên phát": huyet-hoc/xo-tuy-nguyen-phat.md
     "Tăng tiểu cầu tiên phát": huyet-hoc/tang-tieu-cau-tien-phat.md
     "Đa hồng cầu nguyên phát": huyet-hoc/da-hong-cau-nguyen-phat.md
     "Lơ xê mi tủy-mono mạn": huyet-hoc/lo-xe-mi-tuy-mono-man.md
