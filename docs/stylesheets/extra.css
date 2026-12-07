@@ -338,3 +338,50 @@ body:not(.pd-ts-home) .md-header label[for="__search"] { display:none; }
 [data-md-color-scheme="slate"] .pd-ck-nt{background:#221B3D;color:#CFC3F5;border-color:#5A4A9A}
 [data-md-color-scheme="slate"] .pd-ck-du{background:#35182A;color:#F5C2D7;border-color:#8E3E64}
 [data-md-color-scheme="slate"] .pd-ck-hh{background:#13263D;color:#BFD9F3;border-color:#2E4E72}
+
+/* ===== Ô tìm kiếm kiểu mới (07/12/2026) ===== */
+.pd-ts { padding:0 .8rem .65rem; }
+.pd-ts-row { display:flex; align-items:center; gap:.5rem; }
+.pd-ts-box { flex:1; min-width:0; height:46px; gap:.55rem; padding:0 .45rem 0 .95rem; border-radius:14px; border:1px solid #C9DDF2;
+  background:#fff; box-shadow:0 1px 2px rgba(4,44,83,.06), 0 4px 14px rgba(4,44,83,.06); transition:border-color .15s, box-shadow .15s; }
+.pd-ts-on .pd-ts-box { border-color:#378ADD; box-shadow:0 0 0 4px rgba(55,138,221,.18); }
+.pd-ts-box svg { width:20px; height:20px; fill:none; stroke:#5B86B3; flex:none; }
+.pd-ts-on .pd-ts-box svg { stroke:#185FA5; }
+.pd-ts-box input { font-size:16.5px; font-weight:400; }
+.pd-ts-box input::-webkit-search-cancel-button { -webkit-appearance:none; display:none; }
+.pd-ts-box input::placeholder { color:#7A9CC0; }
+.pd-ts-x { flex:none; width:28px; height:28px; border:0; border-radius:50%; background:#E3EDF7; color:#47698E; font-size:19px; line-height:28px; padding:0; cursor:pointer; }
+.pd-ts-cancel { display:none; border:0; background:none; color:#185FA5; font-size:15.5px; font-weight:500; padding:.3rem .1rem; cursor:pointer; }
+.pd-ts-on .pd-ts-cancel { display:block; }
+.pd-ts-list { top:calc(100% + .1rem); border:1px solid #DCE8F5; border-radius:16px; padding:.3rem 0; box-shadow:0 12px 32px rgba(4,44,83,.16); }
+.pd-ts-head { padding:.45rem 1rem .25rem; font-size:.66rem; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:#7A9CC0; }
+.pd-ts-item { display:flex; align-items:center; gap:.7rem; padding:.55rem 1rem; border-bottom:0; }
+.pd-ts-item + .pd-ts-item { border-top:1px solid #EEF4FA; }
+.pd-ts-item:active, .pd-ts-item:hover { background:#F3F8FD; }
+.pd-ts-txt { flex:1; min-width:0; }
+.pd-ts-name mark { background:none; color:#0F766E; font-weight:700; padding:0; }
+.pd-ts-ck { display:block; font-size:12px; color:#7A9CC0; margin-top:.05rem; }
+.pd-ts-dot { flex:none; width:9px; height:9px; border-radius:50%; background:#85B7EB; }
+.pd-ts-tn { background:#14A08F; } .pd-ts-nt { background:#8B73D6; } .pd-ts-du { background:#E07AA6; }
+.pd-ts-go { flex:none; color:#A9C3DE; font-size:1.3rem; line-height:1; }
+.pd-ts-more { margin:.3rem .5rem .2rem; border-radius:10px; text-align:center; background:#EEF5FC; }
+/* Trang chủ: cùng kiểu */
+.pd-home #pd-q { height:52px; border-radius:16px; border:1px solid #C9DDF2; box-shadow:0 1px 2px rgba(4,44,83,.06), 0 6px 18px rgba(4,44,83,.08);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235B86B3' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E");
+  background-size:20px; }
+.pd-home #pd-q:focus { border-color:#378ADD; box-shadow:0 0 0 4px rgba(55,138,221,.18); }
+.pd-home #pd-q::placeholder { color:#7A9CC0; }
+/* Tối */
+[data-md-color-scheme="slate"] .pd-ts-box { background:#132A42; border-color:#24456A; box-shadow:none; }
+[data-md-color-scheme="slate"] .pd-ts-on .pd-ts-box { border-color:#6FAEEB; box-shadow:0 0 0 4px rgba(111,174,235,.2); }
+[data-md-color-scheme="slate"] .pd-ts-box svg { stroke:#8FB2D6; fill:none; }
+[data-md-color-scheme="slate"] .pd-ts-x { background:#24456A; color:#CFE2F5; }
+[data-md-color-scheme="slate"] .pd-ts-cancel { color:#8DC0F2; }
+[data-md-color-scheme="slate"] .pd-ts-list { background:#132A42; border-color:#24456A; box-shadow:0 12px 32px rgba(0,0,0,.45); }
+[data-md-color-scheme="slate"] .pd-ts-item + .pd-ts-item { border-top-color:#1C3654; }
+[data-md-color-scheme="slate"] .pd-ts-item:hover { background:#17324F; }
+[data-md-color-scheme="slate"] .pd-ts-name mark { color:#6FDCC8; }
+[data-md-color-scheme="slate"] .pd-ts-ck, [data-md-color-scheme="slate"] .pd-ts-head { color:#8FB2D6; }
+[data-md-color-scheme="slate"] .pd-ts-more { background:#0F2236; }
+[data-md-color-scheme="slate"] .pd-home #pd-q { background-color:#132A42; border-color:#24456A; box-shadow:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238FB2D6' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E"); }
