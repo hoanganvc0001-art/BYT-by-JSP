@@ -664,6 +664,13 @@
     "Viêm mạch ANCA": di-ung-mien-dich/viem-mach-anca.md
     "Viêm gan tự miễn": di-ung-mien-dich/viem-gan-tu-mien.md
     "Hội chứng Sjögren": di-ung-mien-dich/hoi-chung-sjogren.md
+    "Bệnh mô liên kết hỗn hợp": di-ung-mien-dich/benh-mo-lien-ket-hon-hop.md
+    "Phương pháp chẩn đoán bệnh dị ứng và tự miễn": di-ung-mien-dich/phuong-phap-chan-doan.md
+    "Thuốc kháng histamine H1 trong bệnh dị ứng": di-ung-mien-dich/khang-histamin-h1.md
+    "Glucocorticoid trong bệnh dị ứng – tự miễn": di-ung-mien-dich/glucocorticoid.md
+    "Thuốc ức chế miễn dịch trong bệnh dị ứng và tự miễn": di-ung-mien-dich/thuoc-uc-che-mien-dich.md
+    "Tiêm phòng vắc xin ở người bệnh tự miễn": di-ung-mien-dich/vac-xin-benh-tu-mien.md
+    "Liệu pháp miễn dịch đặc hiệu dị nguyên": di-ung-mien-dich/lieu-phap-mien-dich-dac-hieu.md
   benh:
     - "Dị ứng thuốc | SJS, TEN, DRESS, AGEP, phản vệ do thuốc, Stevens-Johnson, Lyell"
     - "Cơn hen phế quản cấp | hen cấp, cơn hen, asthma exacerbation"
@@ -684,12 +691,12 @@
     - "Viêm mạch ANCA | GPA, MPA, EGPA, Wegener, Churg-Strauss, PR3, MPO, c-ANCA, p-ANCA, hoi chung phoi than"
     - "Viêm gan tự miễn | AIH, autoimmune hepatitis, IAIHG, anti-SMA, anti-LKM1, IgG tang"
     - "Hội chứng Sjögren | Sjogren, khô mắt khô miệng, kho mat kho mieng, SSA, Ro60, ESSDAI, Schirmer"
-    - "Bệnh mô liên kết hỗn hợp | MCTD"
-    - "Phương pháp chẩn đoán bệnh dị ứng và tự miễn | test da, IgE đặc hiệu, ANA"
+    - "Bệnh mô liên kết hỗn hợp | MCTD, U1RNP, Sharp, Alarcon"
+    - "Phương pháp chẩn đoán bệnh dị ứng và tự miễn | test da, test lẩy da, test áp, test kích thích, IgE đặc hiệu, ANA, tự kháng thể"
     - "Thuốc kháng histamine H1 trong bệnh dị ứng | kháng histamin"
     - "Glucocorticoid trong bệnh dị ứng – tự miễn | corticoid"
-    - "Thuốc ức chế miễn dịch trong bệnh dị ứng và tự miễn | methotrexat, cyclosporin"
-    - "Tiêm phòng vắc xin ở người bệnh tự miễn | vắc xin tự miễn"
+    - "Thuốc ức chế miễn dịch trong bệnh dị ứng và tự miễn | methotrexat, cyclosporin, cyclophosphamid, azathioprin, mycophenolat, rituximab"
+    - "Tiêm phòng vắc xin ở người bệnh tự miễn | vắc xin tự miễn, tiêm chủng, ức chế miễn dịch"
     - "Liệu pháp miễn dịch đặc hiệu dị nguyên | SLIT, SCIT, giảm mẫn cảm"
 - so: 51/2017/TT-BYT
   ngay: 29/12/2017
