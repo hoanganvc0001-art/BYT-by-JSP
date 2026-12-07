@@ -432,14 +432,14 @@ Mọi ca thất bại: **lấy lam máu xét nghiệm lại**, rồi:
 
 <span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
 
-**Nguồn chính (mục 1–7):** Hướng dẫn chẩn đoán, điều trị và phòng bệnh sốt rét, **QĐ 2699/QĐ-BYT ngày 26/06/2020** (Bộ Y tế). Đối chiếu với file PDF toàn văn 30 trang ngày 07/12/2026; bản này là bản đăng công khai, để trống số và ngày ở đầu văn bản (ghi "tháng 6 năm 2020").
+**Nguồn chính (mục 1–7):** Hướng dẫn chẩn đoán, điều trị và phòng bệnh sốt rét, **QĐ 2699/QĐ-BYT ngày 26/06/2020** (Bộ Y tế). Đối chiếu ngày 07/12/2026 với file PDF toàn văn 30 trang và bản có quyết định ban hành đã ký (31 trang, xác nhận số 2699/QĐ-BYT ngày 26/06/2020, thay thế QĐ 4845/QĐ-BYT ngày 08/09/2016).
 
 **Mục 8:** bài "Bệnh sốt rét kháng thuốc" trong Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm, **QĐ 5642/QĐ-BYT ngày 31/12/2015**. Đối chiếu ngày 07/12/2026.
 
 [Mở văn bản gốc QĐ 5642 (mục 8)](https://kcb.vn/upload/2005611/20210723//Truyen-nhiem-1.pdf){ .md-button .md-button--primary target=_blank }
 
 !!! note "Về số trang"
-    **Mục 1–7 (QĐ 2699):** số trang (tr. …) là số trang in trong văn bản, trùng số trang file PDF 30 trang.
+    **Mục 1–7 (QĐ 2699):** số trang (tr. …) là số trang in trong văn bản, trùng số trang file PDF 30 trang; trong bản có quyết định ký (31 trang), cộng thêm 1.
 
     **Mục 8 (QĐ 5642):** Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
 

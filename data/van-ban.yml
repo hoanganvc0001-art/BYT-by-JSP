@@ -52,7 +52,7 @@
   xm: true
   thay: ["3310/QĐ-BYT (29/07/2019)"]
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-1740-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-viem-gan-vi-rut-b-437918-d1.html
-  benh: ["Viêm gan vi rút B | HBV, viêm gan B, VGB"]
+  benh: ["Viêm gan vi rút B | HBV, viêm gan B, VGB, HBsAg, tenofovir, TDF, TAF, entecavir, lây truyền mẹ con, HBIG"]
 - so: 2855/QĐ-BYT
   moi: true
   chi_tiet: truyen-nhiem/viem-gan-c.md
@@ -82,13 +82,14 @@
   xm: false
   benh: ["Viêm gan vi rút E | HEV, viêm gan E"]
 - so: 493/QĐ-BYT
+  chi_tiet: truyen-nhiem/nipah.md
   moi: true
   ngay: 13/02/2026
   ten: Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Nipah
   ck: Truyền nhiễm
   xm: true
   nguon: https://luatvietnam.vn/y-te/quyet-dinh-493-qd-byt-2026-huong-dan-chan-doan-va-dieu-tri-benh-do-vi-rut-nipah-426556-d1.html
-  benh: ["Bệnh do vi rút Nipah | Nipah"]
+  benh: ["Bệnh do vi rút Nipah | Nipah, NiV, henipavirus, viêm não Nipah, dơi ăn quả"]
 - so: 5642/QĐ-BYT
   chi_tiet_map:
     "Viêm não do vi rút Herpes simplex": truyen-nhiem/viem-nao-herpes.md
@@ -190,7 +191,7 @@
   ck: Truyền nhiễm
   xm: true
   nguon: https://thuviennhadat.vn/van-ban-phap-luat-viet-nam/quyet-dinh-162-qd-byt-2024-tai-lieu-huo%CC%81ng-da%CC%83n-chan-doan-dieu-tri-va-du-phong-benh-lao-596460.html
-  benh: ["Lao | tuberculosis, TB, lao phổi, lao tiềm ẩn"]
+  benh: ["Lao | tuberculosis, TB, lao phổi, lao ngoài phổi, lao tiềm ẩn, lao màng não, lao đa kháng, MDR, BPaLM, GeneXpert, Xpert, 3HP, NTM"]
 - so: 3875/QĐ-BYT
   ngay: 07/09/2020
   ten: Hướng dẫn tạm thời chẩn đoán, điều trị ngộ độc Botulinum
@@ -211,14 +212,14 @@
   xm: false
   benh: ["Bệnh do vi rút Zika | Zika"]
 - so: 1505/QĐ-BYT
+  chi_tiet: truyen-nhiem/ebola.md
   moi: true
   thay: ["4600/QĐ-BYT (05/11/2014)"]
   ngay: 25/05/2026
   ten: Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Ebola
   ck: Truyền nhiễm
-  xm: false
-  ghi_chu: "Số QĐ và ngày lấy theo tin Bộ Y tế đăng trên báo (05/2026); bài báo nói hướng dẫn cập nhật so với quyết định năm 2014. Chưa có PDF gốc để đối chiếu, nội dung chưa nhập."
-  benh: ["Bệnh do vi rút Ebola | Ebola"]
+  xm: true
+  benh: ["Bệnh do vi rút Ebola | Ebola, EBOV, sốt xuất huyết Ebola, filovirus, INMAZEB, EBANGA, Ervebo"]
 - so: 3014/QĐ-BYT
   ngay: 13/08/2014
   ten: Hướng dẫn chẩn đoán, điều trị hội chứng viêm đường hô hấp vùng Trung Đông do vi rút Corona (MERS-CoV)
