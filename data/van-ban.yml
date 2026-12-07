@@ -164,8 +164,32 @@
   ngay: 31/12/2021
   ten: Hướng dẫn điều trị và chăm sóc HIV/AIDS
   ck: Truyền nhiễm
-  xm: false
-  benh: ["HIV/AIDS | HIV, AIDS, ARV"]
+  moi: true
+  xm: true
+  chi_tiet_map:
+    "HIV – Xét nghiệm và chẩn đoán": truyen-nhiem/hiv-chan-doan.md
+    "HIV – Dự phòng trước và sau phơi nhiễm (PrEP, PEP)": truyen-nhiem/hiv-prep-pep.md
+    "HIV – Điều trị ARV": truyen-nhiem/hiv-dieu-tri-arv.md
+    "HIV – Bệnh HIV tiến triển và nhiễm trùng cơ hội": truyen-nhiem/hiv-tien-trien.md
+    "HIV – Dự phòng co-trimoxazole và quản lý lao": truyen-nhiem/hiv-du-phong-ctx-lao.md
+    "HIV – Đồng nhiễm viêm gan B, viêm gan C": truyen-nhiem/hiv-viem-gan-b-c.md
+    "HIV – Nhiễm trùng lây truyền qua đường tình dục": truyen-nhiem/hiv-nhiem-trung-ltqdtd.md
+    "HIV – Bệnh da, niêm mạc": truyen-nhiem/hiv-benh-da-niem-mac.md
+    "HIV – Chăm sóc giảm nhẹ": truyen-nhiem/hiv-cham-soc-giam-nhe.md
+    "HIV – Bệnh không lây nhiễm, sàng lọc ung thư": truyen-nhiem/hiv-benh-khong-lay-nhiem.md
+    "HIV – Tiêm chủng": truyen-nhiem/hiv-tiem-chung.md
+  benh:
+    - "HIV – Xét nghiệm và chẩn đoán | HIV, AIDS, xét nghiệm HIV, chẩn đoán sớm trẻ, PCR, giai đoạn lâm sàng"
+    - "HIV – Dự phòng trước và sau phơi nhiễm (PrEP, PEP) | PrEP, PEP, phơi nhiễm, dự phòng HIV"
+    - "HIV – Điều trị ARV | ARV, TLD, dolutegravir, thất bại điều trị, tải lượng, lây truyền mẹ con, IRIS"
+    - "HIV – Bệnh HIV tiến triển và nhiễm trùng cơ hội | NTCH, cryptococcus, CrAg, PCP, pneumocystis, histoplasma, talaromyces, penicillium, toxoplasma, MAC, CMV, candida"
+    - "HIV – Dự phòng co-trimoxazole và quản lý lao | CTX, co-trimoxazole, lao tiềm ẩn, 3HP, 6H, HIV lao"
+    - "HIV – Đồng nhiễm viêm gan B, viêm gan C | HBV, HCV, DAA, sofosbuvir, đồng nhiễm"
+    - "HIV – Nhiễm trùng lây truyền qua đường tình dục | STI, LTQĐTD, lậu, chlamydia, giang mai, herpes sinh dục, tiết dịch"
+    - "HIV – Bệnh da, niêm mạc | zona, ghẻ, u mềm lây, sarcoma Kaposi, phát ban"
+    - "HIV – Chăm sóc giảm nhẹ | giảm đau, chăm sóc cuối đời"
+    - "HIV – Bệnh không lây nhiễm, sàng lọc ung thư | PHQ-4, trầm cảm, ung thư cổ tử cung, HPV, lipid, đái tháo đường"
+    - "HIV – Tiêm chủng | vắc xin, BCG, tiêm chủng HIV"
 - so: 162/QĐ-BYT
   chi_tiet: truyen-nhiem/lao.md
   moi: true
@@ -194,11 +218,14 @@
   ck: Truyền nhiễm
   xm: false
   benh: ["Bệnh do vi rút Zika | Zika"]
-- so: 4600/QĐ-BYT
-  ngay: 05/11/2014
-  ten: Hướng dẫn chẩn đoán, điều trị bệnh do vi rút Ebola
+- so: 1505/QĐ-BYT
+  moi: true
+  thay: ["4600/QĐ-BYT (05/11/2014)"]
+  ngay: 25/05/2026
+  ten: Hướng dẫn chẩn đoán và điều trị bệnh do vi rút Ebola
   ck: Truyền nhiễm
   xm: false
+  ghi_chu: "Số QĐ và ngày lấy theo tin Bộ Y tế đăng trên báo (05/2026); bài báo nói hướng dẫn cập nhật so với quyết định năm 2014. Chưa có PDF gốc để đối chiếu, nội dung chưa nhập."
   benh: ["Bệnh do vi rút Ebola | Ebola"]
 - so: 3014/QĐ-BYT
   ngay: 13/08/2014
