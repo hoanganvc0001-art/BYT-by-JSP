@@ -2510,13 +2510,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-khop-dang-thap/",
 "ten": "Viêm khớp dạng thấp",
 "kw": [
 "VKDT",
 "RA"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2525,10 +2525,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/benh-still-nguoi-lon/",
 "ten": "Bệnh Still ở người lớn",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2537,10 +2537,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-mang-hoat-dich-khop-goi/",
 "ten": "Viêm màng hoạt dịch khớp gối mạn tính không đặc hiệu",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2549,13 +2549,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-cot-song-dinh-khop/",
 "ten": "Viêm cột sống dính khớp",
 "kw": [
 "VCSDK",
 "AS"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2564,10 +2564,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-khop-phan-ung/",
 "ten": "Viêm khớp phản ứng",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2576,10 +2576,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-khop-vay-nen/",
 "ten": "Viêm khớp vảy nến",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2588,10 +2588,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-khop-thieu-nien-the-da-khop/",
 "ten": "Viêm khớp thiếu niên tự phát thể đa khớp",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2600,10 +2600,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-khop-thieu-nien-the-viem-cot-song-dinh-khop/",
 "ten": "Viêm khớp thiếu niên tự phát thể viêm cột sống dính khớp",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2612,10 +2612,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-khop-thieu-nien-the-he-thong/",
 "ten": "Viêm khớp thiếu niên tự phát thể hệ thống",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2624,10 +2624,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-khop-thieu-nien-the-vay-nen/",
 "ten": "Viêm khớp thiếu niên tự phát thể viêm khớp vảy nến",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2636,10 +2636,10 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/viem-mang-hoat-dich-khop-hang-thoang-qua/",
 "ten": "Viêm màng hoạt dịch khớp háng thoáng qua",
 "kw": [],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
@@ -2648,13 +2648,13 @@
 "xm": true,
 "moi": false,
 "van_ban": "Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp",
-"url": "van-ban/361-qd-byt-2014/",
+"url": "co-xuong-khop/gut/",
 "ten": "Gút",
 "kw": [
 "gout",
 "acid uric"
 ],
-"noi_dung": false
+"noi_dung": true
 },
 {
 "so": "361/QĐ-BYT",
