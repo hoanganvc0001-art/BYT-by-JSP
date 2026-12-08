@@ -694,6 +694,12 @@
   xm: true
   ghi_chu: Đã đối chiếu số QĐ, ngày và mục lục với file PDF (218 trang) người dùng cung cấp 06/12/2026. Chưa xác minh có bản mới hơn cho từng bệnh. Lupus (tr. 18–23), xơ cứng bì (tr. 24–29), viêm da cơ (tr. 35–41) đã gộp vào các bài tương ứng (khung QĐ 3592/2026).
   chi_tiet_map:
+    "Viêm khớp vảy nến": co-xuong-khop/viem-khop-vay-nen.md
+    "Viêm khớp phản ứng": co-xuong-khop/viem-khop-phan-ung.md
+    "Viêm cột sống dính khớp": co-xuong-khop/viem-cot-song-dinh-khop.md
+    "Viêm màng hoạt dịch khớp gối mạn tính không đặc hiệu": co-xuong-khop/viem-mang-hoat-dich-khop-goi.md
+    "Bệnh Still ở người lớn": co-xuong-khop/benh-still-nguoi-lon.md
+    "Viêm khớp dạng thấp": co-xuong-khop/viem-khop-dang-thap.md
     "Lupus ban đỏ hệ thống (cơ xương khớp)": di-ung-mien-dich/lupus-ban-do-he-thong.md
     "Xơ cứng bì toàn thể": di-ung-mien-dich/xo-cung-bi-he-thong.md
     "Viêm da cơ và viêm đa cơ": di-ung-mien-dich/viem-da-co-viem-da-co.md

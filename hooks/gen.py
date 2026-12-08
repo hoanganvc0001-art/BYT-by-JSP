@@ -231,4 +231,5 @@ CK_NHAN = {
     "ky-sinh-trung": ("tn", "Ký sinh trùng"),
     "chong-doc": ("hh", "Hồi sức – Chống độc"),
     "da-lieu": ("hh", "Da liễu"),
+    "co-xuong-khop": ("hh", "Cơ xương khớp"),
 }
