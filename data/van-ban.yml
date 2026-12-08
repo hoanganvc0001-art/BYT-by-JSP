@@ -694,6 +694,12 @@
   xm: true
   ghi_chu: Đã đối chiếu số QĐ, ngày và mục lục với file PDF (218 trang) người dùng cung cấp 06/12/2026. Chưa xác minh có bản mới hơn cho từng bệnh. Lupus (tr. 18–23), xơ cứng bì (tr. 24–29), viêm da cơ (tr. 35–41) đã gộp vào các bài tương ứng (khung QĐ 3592/2026).
   chi_tiet_map:
+    "Ung thư di căn xương": co-xuong-khop/ung-thu-di-can-xuong.md
+    "Loạn sản xơ xương": co-xuong-khop/loan-san-xo-xuong.md
+    "U xương dạng xương": co-xuong-khop/u-xuong-dang-xuong.md
+    "U tế bào khổng lồ": co-xuong-khop/u-te-bao-khong-lo.md
+    "Hoại tử vô mạch chỏm xương đùi": co-xuong-khop/hoai-tu-vo-mach-chom-xuong-dui.md
+    "Loãng xương": co-xuong-khop/loang-xuong.md
     "Viêm lồi cầu ngoài xương cánh tay": co-xuong-khop/viem-loi-cau-ngoai-xuong-canh-tay.md
     "Viêm gân gấp ngón tay (ngón tay lò xo)": co-xuong-khop/ngon-tay-lo-xo.md
     "Viêm gân vùng mỏm trâm quay cổ tay": co-xuong-khop/viem-gan-vung-mom-tram-quay.md
