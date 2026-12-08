@@ -111,4 +111,5 @@ Bệnh nhân có bệnh lý **viêm khớp và/hoặc cột sống**, **từ 3 �
 
 !!! warning "Ghi chú khi đối chiếu"
     - Văn bản gọi tiêu chuẩn là "CLASPAR" ở tr. 60 và "CASPAR" trong sơ đồ tr. 63; cùng là tiêu chuẩn CASPAR (ClASsification criteria for Psoriatic ARthritis).
+    - Độ nhạy, độ đặc hiệu CASPAR: tr. 60 ghi độ nhạy 98,7%, độ đặc hiệu 91,4%; bài [viêm khớp thiếu niên thể vảy nến](viem-khop-thieu-nien-the-vay-nen.md) (tr. 81) ghi ngược lại (đặc hiệu 98,7%, nhạy 91,4%).
     - Tỷ lệ các thể viêm khớp (80%, 25%, 10%, 10%, 5%) cộng lại trên 100%, giữ nguyên như văn bản (tr. 59).
