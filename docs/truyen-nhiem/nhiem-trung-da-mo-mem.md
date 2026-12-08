@@ -220,11 +220,77 @@ Phối hợp **1 thuốc nhóm 1 + 1 thuốc nhóm 2**:
     - **Demodex:** permethrin 5% bôi; ivermectin 200 µg/kg liều duy nhất lúc đói; hoặc metronidazol 500 mg/ngày × 15 ngày.
 - Phòng bệnh: vệ sinh, tránh nóng ẩm, hóa chất dầu mỡ; tái phát: làm sạch ổ vi khuẩn (rãnh mũi má, liên mông) <small>(tr. 20)</small>.
 
+## 8. Nhiễm khuẩn da và mô mềm (theo QĐ 361/2014, cơ xương khớp) <small>(QĐ 361, tr. 106–110)</small>
+
+!!! note "Nguồn mục 8"
+    Mục 8 trích bài "Chẩn đoán – điều trị nhiễm khuẩn da và mô mềm" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014**; số trang ghi "(QĐ 361, tr. N)" là trang PDF (= trang in) của văn bản này.
+
+### Phân loại và nguyên nhân <small>(QĐ 361, tr. 106–107)</small>
+
+Phân loại theo **IDSA** gồm 5 loại: nhiễm trùng bề mặt da; nhiễm trùng đơn giản (chốc, viêm quầng, viêm mô tế bào); nhiễm trùng hoại tử; nhiễm trùng liên quan vết cắn thú vật; nhiễm trùng liên quan phẫu thuật và suy giảm miễn dịch.
+
+| Cấu trúc giải phẫu | Loại nhiễm khuẩn | Tác nhân |
+|---|---|---|
+| Thượng bì | Thủy đậu, sởi | Varicella zoster virus, Measles virus |
+| Lớp keratin | Nấm da | *Microsporum, Epidermophyton, Trichophyton* |
+| Biểu bì | Chốc, loét | *Strep. pyogenes, Staphylococcus aureus* |
+| Hạ bì | Viêm quầng | *Strep. pyogenes* |
+| Nang lông | Viêm nang lông, mụn nhọt | *Staphylococcus aureus* |
+| Tuyến bã | Mụn trứng cá | *Propionibacterium acnes* |
+| Mô mỡ dưới da | Viêm mô tế bào | Liên cầu tan huyết nhóm β |
+| Cân mạc | Viêm hoại tử cân mạc | *S. pyogenes* và vi khuẩn yếm khí |
+| Lớp cơ | Viêm cơ và hoại tử cơ | *S. aureus* và *C. perfringens* |
+
+- **Đường vào**: sau tổn thương da (giập, nứt, rách, đâm xuyên, côn trùng hay thú vật cắn), vết thương phẫu thuật, kim tiêm, thủ thuật (thông tiểu, vật liệu thay thế), hoặc không phát hiện tổn thương ban đầu.
+- **Thuận lợi tại chỗ**: hăm do ẩm ướt, nấm da, viêm tắc tĩnh mạch hay bạch huyết, loét tì đè, béo phì. **Toàn thân**: đái tháo đường, HIV, bệnh tự miễn, bệnh ác tính, người già, suy kiệt, dùng kéo dài glucocorticoid, methotrexat, ức chế miễn dịch khác.
+
+### Lâm sàng và phân độ Eron <small>(QĐ 361, tr. 107)</small>
+
+- Tại chỗ: nhẹ có nhọt, mụn mủ, bọng nước, mảng hồng ban rồi đóng vảy, lan ly tâm; sâu hơn (viêm mô tế bào, hoại tử mạc–cơ) sưng nóng đỏ đau, **da như vỏ cam**, ranh giới không rõ; bọng nước, xuất huyết điểm hoặc mảng, vỡ ra làm nhiễm trùng lan rộng, sâu hơn. Hạch vùng có thể có hoặc không.
+- Toàn thân: sốt cao, rét run, mệt mỏi, xanh xao, gầy sút, chán ăn.
+- **Dấu hiệu nặng**: HA tâm thu **< 90 mmHg**; mạch **> 100 hoặc < 60 lần/phút**; nhiệt độ **> 39 °C hoặc < 36,5 °C**.
+
+| Độ Eron | Dấu hiệu toàn thân | Bệnh kèm |
+|---|---|---|
+| I | (−) | (−) |
+| II | (+/−) | (+/−) |
+| III | Nhiễm độc và triệu chứng toàn thân (sốt, mạch nhanh, HA tụt, thở nhanh) | (+/−) |
+| IV | Nhiễm trùng nhiễm độc nặng đe dọa tính mạng (sốc, trụy tim mạch, nhiễm toan, suy hô hấp…) | (+/−) |
+
+### Cận lâm sàng và chẩn đoán <small>(QĐ 361, tr. 107–108)</small>
+
+- Bạch cầu tăng (đa nhân); lắng máu, CRP tăng; cấy máu có thể dương tính; soi tươi, nuôi cấy, kháng sinh đồ máu, dịch tiết, mủ.
+- Siêu âm, CT, MRI: viêm, áp xe dưới da, mô mềm, cơ; **MRI giúp phân biệt viêm xương tủy với hoại tử cơ do kỵ khí**.
+- Tiêu chuẩn vàng là phân lập vi khuẩn, nhưng chỉ khoảng **5%** cấy máu (+) và **20–30%** từ dịch vết thương; chẩn đoán thường dựa lâm sàng tại chỗ, toàn thân, cận lâm sàng và hình ảnh.
+- Phân biệt: ung thư di căn da; viêm da cơ tự miễn; phù nề phần mềm cạnh khớp trong gút cấp.
+
+### Điều trị theo phân độ Eron <small>(QĐ 361, tr. 108–110)</small>
+
+Kháng sinh **ngay trước khi có kháng sinh đồ**, dựa phân độ Eron:
+
+| Độ | Nơi điều trị | Kháng sinh |
+|---|---|---|
+| **I** | Ngoại trú | Uống: dicloxacillin, erythromycin, cephalexin, amoxicillin–clavulanat, clindamycin |
+| **II–III** | Nội trú | Toàn thân: **nafcillin hoặc oxacillin 1–2 g mỗi 4 giờ**; **clindamycin 600 mg mỗi 8 giờ**; **vancomycin 30 mg/kg/ngày chia 2 lần**. MRSA: vancomycin, linezolid, daptomycin |
+| **III–IV** | Hồi sức | Phối hợp kháng sinh, hoặc với meropenem, ertapenem, imipenem; hồi sức tích cực |
+
+- **Đánh giá lại sau 48–72 giờ**, điều chỉnh theo kháng sinh đồ.
+- Hỗ trợ: giảm đau (paracetamol, codein, tramadol…), NSAID khi cần; tại chỗ thay băng, **cắt lọc, dẫn lưu mủ** khi cần; nâng tổng trạng, nước–điện giải, protein, albumin, huyết tương, máu khi cần.
+- Theo dõi sinh tồn, triệu chứng để phát hiện chuyển độ; chức năng gan, thận, bilan viêm thường xuyên.
+- Thời gian tùy dạng lâm sàng, có thể **4–6 tuần**; chuyển uống khi lâm sàng ổn định sau **10–14 ngày**, phù hợp kháng sinh đồ, nhiễm trùng và bệnh kèm được kiểm soát.
+
+[![Sơ đồ điều trị nhiễm trùng da mô mềm theo phân độ Eron](../assets/co-xuong-khop/nhiem-trung-da-mo-mem-so-do.png){ .byt-img loading=lazy width=884 height=1108 }](../assets/co-xuong-khop/nhiem-trung-da-mo-mem-so-do.png){ target=_blank }
+<small class="pd-dai">Sơ đồ điều trị nhiễm trùng da–mô mềm theo phân độ Eron, nguyên hình BYT, đã cắt dòng tiêu đề bị lỗi phông (QĐ 361, tr. 109)</small>
+!!! warning "Ghi chú đối chiếu mục 8"
+    - Sơ đồ (QĐ 361, tr. 109) in "Imirenem", hiểu là imipenem; dòng tiêu đề sơ đồ bị lỗi phông trong PDF nên đã cắt khỏi hình.
+
 ## Nguồn và văn bản gốc
 
 <span class="pd-badge pd-ok">Đã đối chiếu số QĐ, chưa xác minh bản mới nhất</span> <span class="pd-badge">Truyền nhiễm</span>
 
 **Nguồn:** bài "Bệnh nhiễm trùng ở da và mô mềm" trong Hướng dẫn chẩn đoán và điều trị một số bệnh truyền nhiễm, **QĐ 5642/QĐ-BYT ngày 31/12/2015**. Đối chiếu ngày 07/12/2026.
+
+**Mục 8:** bài "Chẩn đoán – điều trị nhiễm khuẩn da và mô mềm" trong Hướng dẫn chẩn đoán và điều trị các bệnh cơ xương khớp, **QĐ 361/QĐ-BYT ngày 25/01/2014** (PDF 218 trang, trang PDF = trang in).
 
 **Mục 5–7:** các bài "Bệnh chốc", "Nhọt, áp xe da", "Viêm nang lông" trong Hướng dẫn chẩn đoán và điều trị các bệnh da liễu, **QĐ 4416/QĐ-BYT ngày 06/12/2023** (PDF có chữ ký số, 474 trang; số trang = trang PDF, trùng số in).
 
@@ -234,4 +300,4 @@ Phối hợp **1 thuốc nhóm 1 + 1 thuốc nhóm 2**:
     Đã đối chiếu với file PDF toàn văn QĐ 5642/QĐ-BYT (bản in NXB Y học 2016, 86 trang, cùng file với nút "Mở văn bản gốc"). Số trang ghi nhỏ trong ngoặc (tr. …) là số trang trong file PDF đó.
 
 !!! warning "Văn bản 2015"
-    Mục 1–4 theo văn bản 2015; mục 5–7 theo văn bản 2023.
+    Mục 1–4 theo văn bản 2015; mục 5–7 theo văn bản 2023; mục 8 theo văn bản 2014.

@@ -694,6 +694,13 @@
   xm: true
   ghi_chu: Đã đối chiếu số QĐ, ngày và mục lục với file PDF (218 trang) người dùng cung cấp 06/12/2026. Chưa xác minh có bản mới hơn cho từng bệnh. Lupus (tr. 18–23), xơ cứng bì (tr. 24–29), viêm da cơ (tr. 35–41) đã gộp vào các bài tương ứng (khung QĐ 3592/2026).
   chi_tiet_map:
+    "Nhược cơ": co-xuong-khop/nhuoc-co.md
+    "Loạn dưỡng cơ tiến triển": co-xuong-khop/loan-duong-co-tien-trien.md
+    "Hồng ban nút (cơ xương khớp)": da-lieu/hong-ban-nut.md
+    "Nhiễm khuẩn da và mô mềm (cơ xương khớp)": truyen-nhiem/nhiem-trung-da-mo-mem.md
+    "Viêm xương tủy nhiễm khuẩn": co-xuong-khop/viem-xuong-tuy-nhiem-khuan.md
+    "Viêm cơ, áp xe cơ nhiễm khuẩn": co-xuong-khop/viem-co-ap-xe-co-nhiem-khuan.md
+    "Viêm khớp nhiễm khuẩn": co-xuong-khop/viem-khop-nhiem-khuan.md
     "Gút": co-xuong-khop/gut.md
     "Viêm màng hoạt dịch khớp háng thoáng qua": co-xuong-khop/viem-mang-hoat-dich-khop-hang-thoang-qua.md
     "Viêm khớp thiếu niên tự phát thể viêm khớp vảy nến": co-xuong-khop/viem-khop-thieu-nien-the-vay-nen.md
