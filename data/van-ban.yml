@@ -694,6 +694,17 @@
   xm: true
   ghi_chu: Đã đối chiếu số QĐ, ngày và mục lục với file PDF (218 trang) người dùng cung cấp 06/12/2026. Chưa xác minh có bản mới hơn cho từng bệnh. Lupus (tr. 18–23), xơ cứng bì (tr. 24–29), viêm da cơ (tr. 35–41) đã gộp vào các bài tương ứng (khung QĐ 3592/2026).
   chi_tiet_map:
+    "Viêm lồi cầu ngoài xương cánh tay": co-xuong-khop/viem-loi-cau-ngoai-xuong-canh-tay.md
+    "Viêm gân gấp ngón tay (ngón tay lò xo)": co-xuong-khop/ngon-tay-lo-xo.md
+    "Viêm gân vùng mỏm trâm quay cổ tay": co-xuong-khop/viem-gan-vung-mom-tram-quay.md
+    "Viêm quanh khớp vai": co-xuong-khop/viem-quanh-khop-vai.md
+    "Hội chứng cổ - vai - cánh tay": co-xuong-khop/hoi-chung-co-vai-canh-tay.md
+    "Thoái hóa cột sống cổ": co-xuong-khop/thoai-hoa-cot-song-co.md
+    "Đau thần kinh tọa": co-xuong-khop/dau-than-kinh-toa.md
+    "Hội chứng đau thắt lưng": co-xuong-khop/hoi-chung-dau-that-lung.md
+    "Thoái hóa cột sống thắt lưng": co-xuong-khop/thoai-hoa-cot-song-that-lung.md
+    "U sụn màng hoạt dịch": co-xuong-khop/u-sun-mang-hoat-dich.md
+    "Thoái hóa khớp gối": co-xuong-khop/thoai-hoa-khop-goi.md
     "Nhược cơ": co-xuong-khop/nhuoc-co.md
     "Loạn dưỡng cơ tiến triển": co-xuong-khop/loan-duong-co-tien-trien.md
     "Hồng ban nút (cơ xương khớp)": da-lieu/hong-ban-nut.md
