@@ -1,7 +1,7 @@
 [
 {
-"so": "2760/QĐ-BYT",
-"ngay": "04/07/2023",
+"so": "3848/QĐ-BYT",
+"ngay": "08/12/2026",
 "ck": "Truyền nhiễm",
 "xm": true,
 "moi": true,
@@ -12,7 +12,9 @@
 "SXH",
 "SXHD",
 "dengue",
-"sốt xuất huyết"
+"sốt xuất huyết",
+"sốc SXHD",
+"NS1"
 ],
 "noi_dung": true
 },
@@ -5697,6 +5699,20 @@
 "nhom": true
 },
 {
+"so": "2760/QĐ-BYT",
+"ngay": "04/07/2023",
+"ck": "Truyền nhiễm",
+"xm": true,
+"van_ban": "Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue",
+"ten": "2760/QĐ-BYT đã bị thay thế",
+"kw": [],
+"url": "van-ban/3848-qd-byt-2026/",
+"noi_dung": false,
+"cu": true,
+"moi": false,
+"ban_moi": "3848/QĐ-BYT (08/12/2026)"
+},
+{
 "so": "3705/QĐ-BYT",
 "ngay": "22/08/2019",
 "ck": "Truyền nhiễm",
@@ -5704,11 +5720,11 @@
 "van_ban": "Hướng dẫn chẩn đoán, điều trị sốt xuất huyết Dengue",
 "ten": "3705/QĐ-BYT đã bị thay thế",
 "kw": [],
-"url": "van-ban/2760-qd-byt-2023/",
+"url": "van-ban/3848-qd-byt-2026/",
 "noi_dung": false,
 "cu": true,
 "moi": false,
-"ban_moi": "2760/QĐ-BYT (04/07/2023)"
+"ban_moi": "3848/QĐ-BYT (08/12/2026)"
 },
 {
 "so": "1003/QĐ-BYT",
